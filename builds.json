@@ -2,6 +2,18 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "71d57b399f32fee564228601d27958bded137dc8",
+      "branch": "dev",
+      "version": "0.1.9.106",
+      "lifetimeBuild": 533,
+      "id": "d799ef817106febadc2c",
+      "staged": "2026-12-20T10:10:18.208Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Company orders",
+      "whereToLook": "Start in a spare slot for the new streets. Your first quest stays optional. Look for the captain by the map table after signing a patrol."
+    },
+    {
+      "channel": "dev",
       "source": "5e3ad090bfd82aeb5af1e47c49bdf2e1170a6673",
       "branch": "dev",
       "version": "0.1.9.104",
