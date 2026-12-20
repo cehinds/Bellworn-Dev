@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "08913e060b4c988d63b108972986ea15245b05c1",
+  "source": "cfc4c6a43ec921a473e6ff9eefe923122080571d",
   "branch": "dev",
-  "version": "0.1.9.108",
-  "lifetimeBuild": 535,
-  "id": "b078c5d6ec6758fb3b0d",
+  "version": "0.1.9.109",
+  "lifetimeBuild": 536,
+  "id": "10867f9d2439a9c1b913",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
   "data": "Web.data.unityweb",
-  "dataBytes": 590865500,
+  "dataBytes": 590866254,
   "parts": [
     "Web.data.unityweb.000.bin",
     "Web.data.unityweb.001.bin",
@@ -60,52 +60,52 @@
     25165824,
     25165824,
     25165824,
-    12051548
+    12052302
   ],
   "partSha256": [
-    "ba013d5f28cadf4d5099a88bdb4bfa79052960bcee90fa4170418cbf70e2df07",
-    "920fe9340904da0efd2adf3fc05c6adb444d0786435a6504e8fe7533045b9726",
-    "c32007eaaa0b9857468e70b2294f396820538eb249b8db28bf86b2eb9c66356f",
-    "fa667e413df53c56e3b490590d97c839c65b23950a662db2cfbf5439f1f2e053",
-    "7d80d943504d2bd672ade82f5f8d1c36e4452432346696153dcbaa83b6439e24",
-    "c0260d4dcfcf1666ec0ba8230d24bef542035cc544aef9824db0e6e5a596e7d8",
-    "096a4aee98d11b40a48d16eb960fa0ca8b5f68ef6d9f38cca2995b3c7f011017",
-    "6b98aa8342931f322082a4113639351c4406e9c5e98339da9093c5abf62175ea",
-    "4d28d14b0062f84e048b8e898c3058e117421de12f9622b1944383e0b69762fa",
-    "86a1ff233f6282becfc79d9e46107191f213e6f16b7f55a5b6c744e5b4485b45",
-    "405f925be59a93c44e10d05b50590fdcc8f3a17d02aff0c86aec94255c2284a3",
-    "e5c304b44e0f4e9f007699fa99e6715bd2d251946302a318729552a05c40459a",
-    "8d57f777535a11662116cd81dae3da5fac53dcfdb8f9d0f2467423a6c43271e1",
-    "8034b4bbe5cd7f143f46528d479507f2b4b9207db79744fef9dd976afca81bca",
-    "7bb9087463d7459e96254fba8bbffe784ec098a2b20c9b1737a5518125fdc8ec",
-    "75550d040908aab0055ac989cef20fe35c53086e14cd553ace569266e6ef40dd",
-    "4fdbac21c116966b4211e04e458536d025e8f1dc0756c4614efcfefaff85e19a",
-    "3db69d663e839e6cf42e14b0cff79cca3eec7c008922a032c3423dc68b3f5166",
-    "bfd2bf89434a444fb1f1dc750c8171c1ef8b0876e2a47dc675a5c20dbfcaa283",
-    "94d60b4c18a33ac16336da7b3e66dc2b37692889f944a76af649df00cd87bd7b",
-    "d0fb809a080b679b71a6292d28e4767ab10f0050572f31084fe9b01b7c4b028a",
-    "90714c4d3897601550edfcc388404d87d3354dc32a52606068fb5abbbfa2fd63",
-    "ddb0547bbb6d8b9cda0688779f2ad87569506a1f6acd473d24a0322a30284e6b",
-    "ca2641ecaca7d359d666c8399b646148bb975492dd2ecb45c64c96fdbce82b59"
+    "1f7c47cb0eafc4508877e0c52240409b24d494418fcb9444e8a6f295e68e6eab",
+    "c0d2c395d4f62c5793bc6a53863d50a8fe6ad0159f8f356f4b829c4440e8e99f",
+    "4f51abad80b39a214b447b2937e6ec0776ca8a8b723fdbd25d58284946eec52a",
+    "2599140d16927c683be5a80b9e5ceef91f12287098a028a3ee85b1b12b5c0bfd",
+    "8fae5059166aae2a9295cc49b4d777308e0a5532c3fadf7689e2eabf52190560",
+    "0fa2045f52414503e8e22a0501aec48628362e7d61f29a3fafe6f9659a5248b1",
+    "4bde90e6df14c8e3223a2f7e250429214b5021b34aec8b01cdfb40e9177410be",
+    "9da5a010a673538af8fb9d9811e4552ae31ac9f2b2ffc6d9adf13ce1f704f62b",
+    "d3e0f6dda0f4adddd433f644ca32325fca6d12e51977666d709f1c0547d02ca1",
+    "eb1708c0beb9d608afaf6832a9e37401cce4e3190440a4500beb303224274186",
+    "b2da2688696876698546681a240e5cc17a07381179b79b4f7c19938f7f38c8c0",
+    "6b15e606bbfe6a09d35480b68397d9c833b92f0c040c2c34c92955e96f2d559f",
+    "f810b826d2a4f2a3c598e4edb72958afaf26b9ab4ab728ca865e2dc4d1ffa5e1",
+    "e0a01fc814197d9069e0da0eab4070948744dd0fb3450420f1c8829fed058b7e",
+    "15cc39c71df40ade7a75517877cfc539de766ba0df65071e8d192e032895be03",
+    "eac8cf415f85e6178bc5abbbb8b08de3aa42a976e6193cd3ad5d34b2f59deaaf",
+    "27eda82c8064b74fda5536bd0bc1a11cf643818c36b1f0ea94bef628d778261f",
+    "76536217e21140275282ede5be7c4829edcf981ccedb82ebd7abb5b24d6c2fa8",
+    "b5064c8470726640c855d5a16c7d239577c5ff34fea16523f088c8544198a5cc",
+    "73602768a6d15997b380c74dc6f5095ac746888365877cfcebce8cf5887332ae",
+    "7b59985ffe029d25c4bf11c12c8f8555a11ed47eed855df3e805da2f7229d1be",
+    "f50abbec9348d66ddb17d43b90d87f5bc4c5c4a7eff30d2ffa93550c34e7d5a1",
+    "bbbd856ad6b51535f492efaeb25436b0b67d14c37f8d5c225df9175ec50a84e8",
+    "5eadff39ea710069f09835a8bf2c65b06e40fb1357613c5e04767d0077d54c7d"
   ],
-  "staged": "2026-12-20T11:11:56.758Z",
+  "staged": "2026-12-20T11:30:54.701Z",
   "downloads": [],
-  "milestone": "Bellhaven · Guild trails and lanterns",
-  "whereToLook": "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days.",
+  "milestone": "Bellhaven · A place by the fire",
+  "whereToLook": "Find a willing neighbor at a celebration. When it rains, look inside the inn. Try Enchanting at your writing desk.",
   "transport": {
     "format": "unity-gzip-v1",
-    "id": "b078c5d6ec6758fb3b0d",
-    "rawSha256": "b8b4eceb62e6d93d48e695d62c9b1df51addf7ff178c6ded8318233304565c1c",
-    "dataBytes": 600364839,
+    "id": "10867f9d2439a9c1b913",
+    "rawSha256": "307459af884eba597e16c4cbc2b9c2a2f29dead0fbeae92fabb36e13669f7743",
+    "dataBytes": 600366171,
     "parts": [
       {
-        "sha256": "12beac3961a50fe8e5508142521670306865e97a4889b4ab43ae812142040288",
-        "bytes": 14844476,
+        "sha256": "a3b4a5d40002a163b0b37eba00d4c9b06d9b4b494b0e3f2d273f1e80ab618b06",
+        "bytes": 14844468,
         "shared": false
       },
       {
-        "sha256": "d8804c5fc9a89879ce1a2e9ecbbc0b034b068234a1444663dab9c254c955040e",
-        "bytes": 6644028,
+        "sha256": "c84826309046d87e3e8b24b896d2bffd28163b4755f22b08c855ea2c1ff1755b",
+        "bytes": 6644025,
         "shared": false
       },
       {
@@ -314,7 +314,7 @@
         "shared": false
       },
       {
-        "sha256": "c3c5ddd3aff0372d837bccdcf07db2fd7ef24bade45d8ffbe832ea2c3b7b4760",
+        "sha256": "b2307041147cc87c47623d01faf11d348ba5cb16aef597c7e5ceb5bd38072675",
         "bytes": 11743095,
         "shared": false
       },
@@ -329,13 +329,13 @@
         "shared": true
       },
       {
-        "sha256": "98113006b55abcab0a630db23d154c65843edec3a2dedf7138411b589ee84e0c",
-        "bytes": 14975534,
+        "sha256": "bf28c36dd34baa4d0019ae4e6b0de56ae3fe7e4abaff151adfcc58e5428302c2",
+        "bytes": 14975671,
         "shared": false
       },
       {
-        "sha256": "557b8419c60104daa3e9d3ef0b6cf46dc9e05d10c0ed6c9d0dc132e6bf06d0a0",
-        "bytes": 1803649,
+        "sha256": "8d0487caa5e75109ba6fb0b63634f08547f779904bfda6bffae20cbfd17dd1c2",
+        "bytes": 1804855,
         "shared": false
       }
     ]
