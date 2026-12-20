@@ -8,9 +8,19 @@
       "lifetimeBuild": 535,
       "id": "b078c5d6ec6758fb3b0d",
       "staged": "2026-12-20T11:11:56.758Z",
-      "downloads": [],
+      "downloads": [
+        "installer",
+        "zip"
+      ],
       "milestone": "Bellhaven · Guild trails and lanterns",
-      "whereToLook": "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days."
+      "whereToLook": "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days.",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.108-535-b078c5d6ec",
+      "downloadVersion": "0.1.9.108 #535",
+      "installerBytes": 636414553,
+      "installerSha256": "b6706bbbcfa9197288f898e99944a5d14356bcc6b3e7aee8cdf86cb853efe8b7",
+      "zipBytes": 601572180,
+      "zipSha256": "afaf00190e8472c6e46b630336f493ab040bdfda35340604e5227b8516c0dcc6"
     },
     {
       "channel": "dev",
