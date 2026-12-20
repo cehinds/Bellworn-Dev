@@ -89,7 +89,10 @@
     "6c583d85aa21fea5db5d4fabc28be29574769ed2f814b637c4208e764e553490"
   ],
   "staged": "2026-12-20T10:49:26.102Z",
-  "downloads": [],
+  "downloads": [
+    "installer",
+    "zip"
+  ],
   "milestone": "Bellhaven · Lodgings and craft",
   "whereToLook": "Claim your room at the guild, put a book on the shelf and try the writing desk. Watch your mana before a long session.",
   "transport": {
@@ -339,5 +342,12 @@
         "shared": false
       }
     ]
-  }
+  },
+  "downloadRepo": "Bellworn-Dev",
+  "downloadTag": "dev-0.1.9.107-534-27b8cfe275",
+  "downloadVersion": "0.1.9.107 #534",
+  "installerBytes": 636400079,
+  "installerSha256": "37414fbb2c0e5e68585b445a74f27c3c4e02e2872e986cb818680b5e8c959308",
+  "zipBytes": 601544745,
+  "zipSha256": "6252ae794dc94dcb888e7148161e1aade7c792a0c9c3fb07cddb7756b54ae38b"
 }
