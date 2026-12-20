@@ -2,6 +2,18 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "f00eca500b5656fa249d7607af0c0a479043a3b5",
+      "branch": "dev",
+      "version": "0.1.9.111",
+      "lifetimeBuild": 538,
+      "id": "dcc6ca76f99a906febbf",
+      "staged": "2026-12-20T19:05:35.771Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Guild signs and care",
+      "whereToLook": "Find the guild and infirmary at the top of the local map. Follow the party marker to the left table, then travel with the company."
+    },
+    {
+      "channel": "dev",
       "source": "75727292fa302ab4ba1038d9e340a1e0e1f1588e",
       "branch": "dev",
       "version": "0.1.9.110",
