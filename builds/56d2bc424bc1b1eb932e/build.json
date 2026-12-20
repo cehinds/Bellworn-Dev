@@ -89,7 +89,10 @@
     "84b0791fa5c9a28dead1ec5dc86f0501054d2ad96df54118122f3167a55bdae9"
   ],
   "staged": "2026-12-20T18:47:28.158Z",
-  "downloads": [],
+  "downloads": [
+    "installer",
+    "zip"
+  ],
   "milestone": "Bellhaven · Infirmaries and safer rest",
   "whereToLook": "Follow Meet your party under Journal and Contracts. Find the healer at the jade cross in the inn. Press M to cycle map views. Look for Dialogue history in the character menu.",
   "transport": {
@@ -339,5 +342,12 @@
         "shared": false
       }
     ]
-  }
+  },
+  "downloadRepo": "Bellworn-Dev",
+  "downloadTag": "dev-0.1.9.110-537-56d2bc424b",
+  "downloadVersion": "0.1.9.110 #537",
+  "installerBytes": 636434016,
+  "installerSha256": "407734e1d2f09b2459f8f618af4a56d5ef325fdf595f493839a5f1db27c8bccf",
+  "zipBytes": 601585132,
+  "zipSha256": "cbb43e8d80706a42e471e81aaa2f9eb439379aba430b19f6205d6ddaada47c0f"
 }
