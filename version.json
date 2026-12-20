@@ -89,7 +89,10 @@
     "5eadff39ea710069f09835a8bf2c65b06e40fb1357613c5e04767d0077d54c7d"
   ],
   "staged": "2026-12-20T11:30:54.701Z",
-  "downloads": [],
+  "downloads": [
+    "installer",
+    "zip"
+  ],
   "milestone": "Bellhaven · A place by the fire",
   "whereToLook": "Find a willing neighbor at a celebration. When it rains, look inside the inn. Try Enchanting at your writing desk.",
   "transport": {
@@ -339,5 +342,12 @@
         "shared": false
       }
     ]
-  }
+  },
+  "downloadRepo": "Bellworn-Dev",
+  "downloadTag": "dev-0.1.9.109-536-10867f9d24",
+  "downloadVersion": "0.1.9.109 #536",
+  "installerBytes": 636417428,
+  "installerSha256": "dd4aee5fd9bb85a91908c637e606e3eaee64edf7c6174ddb47293fdae5dca2aa",
+  "zipBytes": 601577899,
+  "zipSha256": "ce19ccdfdad30173251528b85fc34ffd727903bc27e79f3f5c5b8989c493d1f1"
 }
