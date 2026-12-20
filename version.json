@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "75727292fa302ab4ba1038d9e340a1e0e1f1588e",
+  "source": "f00eca500b5656fa249d7607af0c0a479043a3b5",
   "branch": "dev",
-  "version": "0.1.9.110",
-  "lifetimeBuild": 537,
-  "id": "56d2bc424bc1b1eb932e",
+  "version": "0.1.9.111",
+  "lifetimeBuild": 538,
+  "id": "dcc6ca76f99a906febbf",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
   "data": "Web.data.unityweb",
-  "dataBytes": 590865059,
+  "dataBytes": 590864134,
   "parts": [
     "Web.data.unityweb.000.bin",
     "Web.data.unityweb.001.bin",
@@ -60,55 +60,52 @@
     25165824,
     25165824,
     25165824,
-    12051107
+    12050182
   ],
   "partSha256": [
-    "c73d4f70ac0677ab3fe57b8675c452710003abf1276e0f607061f2ef31a80d04",
-    "01cf80ad6a7b03ef3d62388a6d5c37a60d4b53881ebe899a256a0a6aa0198041",
-    "4184cc6667dd4712bc35aceee196d075eebbc6f8cea157f27aa8b600e9809a93",
-    "286dfed10b9f80f7bc24aab46f4857d1ddbbe820235fa2a67620f589e61b536b",
-    "160037da7db590e6862abd8329b4c5d954bb29b7f94189759eb218308c1f4c7d",
-    "0243957f163f3acac89ff7c01f613fe59317dc4fea3365fe0e5fa432e098c124",
-    "17767fa01094946c37ba8107c2bb44fb605eabd6a7f05cbce0a18c7b66861c35",
-    "5cf702592bfce4e7e30ce865945fcb172c48b02f2ae02cc4b06f34587c40b930",
-    "5b92b29902ce32f4ad68d008f2198df0f389b7cb304d776079c9b4bacc9766e7",
-    "ad9e8680490e889f6520a7442447f0577d58107a313cfeef1b6fd912df46ffc2",
-    "deb49594061bd7819a1b4ec3cf52813c3b2b6501c897cb81a84ef5ae8a5cf853",
-    "66807ce5e9eed1866beebf4afbce98c56722ebadfe44baf8993ae34cd3998ca3",
-    "6ff54ed09e6433c837fe595b0fa7980eebdd5387bade73a2a1278756813ca296",
-    "ae7fac559520373eb1218a1f0863bd9ea3cfe75a394c8f881b3b24059a7f41f5",
-    "64250bf69d5cb298b13a9cad1b1f83e688b05b250970c2230a9690dd5726b700",
-    "39791f810598d6203410306b7add8aa0aafd9e5a3dfcc182c15af1eea00040d2",
-    "e188f750bd80a7fd99e7e671069c9c36c69345c6cd65c625782c5c6067abfb8d",
-    "d7a997327bfbf88b40fe5a320cde0762d27df333e7d02bc7377bcac273aa88fa",
-    "dfdf6a8e5d2deabdc91d2ae3a2eb0bb3ac9b746693b4d492a9323079d3d2082b",
-    "409df590468157b1b1903ec38b14464ef69d3548bdad4000855fe6e99432db08",
-    "d0d6c838b4fd253ecb5c45d459ceaa544cfc9ded97cfe91c0d728d65da0d93bf",
-    "6b7ec2680a1f811287402626fd3ab0221762b13fed34a451e4f554beee8c4cb3",
-    "0d5f0fd9499d9b7f3c804f9fe45c9c400cae70c6982345c26933c45c20117ab2",
-    "84b0791fa5c9a28dead1ec5dc86f0501054d2ad96df54118122f3167a55bdae9"
+    "27536084124f0c7dd7fe7d5375216ebf3da9a6f4900fef4758f80e3b36dce817",
+    "36501e5731bdf12f79e1519b7caed08428cb9099562da13bbac366186fd7ee3f",
+    "5c7667d54420ee86679fc677a1ca3ef7cc2431bda4f431c1f749e07046c9ad55",
+    "085b22e3a1c29edde27ab74decf4c18ebe27658b55911787b08cdea2a40085a7",
+    "25a46724f123c814153b25e0fc4141d4ffc0f88ec63b43cbfc282e1caf968b68",
+    "9b42d8747bb011519a31aac00da2a828dedf9f151a50d09c96ad822ab2af7d3c",
+    "57bf6bdeb61e686d296ecf0f1eae31dac17e079280812ad57fe26685bcf43bc9",
+    "bdab2e53affd31e54c536c0d7056d90e32c5c5526f171e192726c3a614bf4e0f",
+    "40dec5bf8b45f1b5fa5ac7911c43a2aef9963497802c1c22b05d4a3997af2f74",
+    "a65c805e101ee55dd7b86f0dc4ccb562ca36c9041985b3c3c19d4bd6e1786425",
+    "57f84352d217e7debbae0f21b43a31cb347d7e6b3e7774f0bcce457c31a80243",
+    "6b3fe9675ab8246ac38740eec21693b2b3c14b4374fe98233121ed119516a8ed",
+    "f0a2e025cea3c61070179293114c606430ab4d033684cb1f83cb40e00405a8f1",
+    "bc8279bb2487a1133ff821eb8eebf4858aefc66fc476ac49e9f9280b377dcd4a",
+    "05b5d69aea806884b59df8dfc298e015d75d5e7af67558cb8e115936201b80fe",
+    "a6fa752aca8bb6fd123c83eea9bd63bdf44e73558f3d158722f769234e906ea6",
+    "372d3b0357a3f3872d8b8a521f4b03911ce77ea8c12b718c73d19919b4026563",
+    "6e480d3fdfa6b6bf34cf728d1cc3b7bebe36c796b1c2d45d9bf354ebe3975957",
+    "278c9e192f3ed4b77693418e1f1957cb513d3610de187ff59c48fa7f66760b00",
+    "f0881a86018fc252c59e85ca1972301664510f05c825346c06d855459001964b",
+    "cf02cd20c063eaadc7ed2e3ff3ea8e9f3bcdc040a554b0fbb5d298c2aea310a0",
+    "24dbb29fae7d79e4d6a3e352d7ecc57c6eb04311b15570cd1dc2c5c55b9303c3",
+    "6e194866c9cadcd05e130d6c029875049dd8635b386d81a927cdad60709c86b2",
+    "4a1fbc2bfaab3dbe5f194aafbbbf2d0ad1116bfb86bb1006885f13be59f2a466"
   ],
-  "staged": "2026-12-20T18:47:28.158Z",
-  "downloads": [
-    "installer",
-    "zip"
-  ],
-  "milestone": "Bellhaven · Infirmaries and safer rest",
-  "whereToLook": "Follow Meet your party under Journal and Contracts. Find the healer at the jade cross in the inn. Press M to cycle map views. Look for Dialogue history in the character menu.",
+  "staged": "2026-12-20T19:05:35.771Z",
+  "downloads": [],
+  "milestone": "Bellhaven · Guild signs and care",
+  "whereToLook": "Find the guild and infirmary at the top of the local map. Follow the party marker to the left table, then travel with the company.",
   "transport": {
     "format": "unity-gzip-v1",
-    "id": "56d2bc424bc1b1eb932e",
-    "rawSha256": "f7a82186d242835ddadeb968c0219f03383e4ebadb1d4fd731e95ddcea090183",
-    "dataBytes": 600373415,
+    "id": "dcc6ca76f99a906febbf",
+    "rawSha256": "0ee0fd62553654bc49b32070e29f581fbf6f860f635d2b3c952c37318cc0c6bb",
+    "dataBytes": 600373595,
     "parts": [
       {
-        "sha256": "349d7b3883afe783e1bce036f9704230823e7ac3c62e2fbeeb9c0e4b91937bc6",
-        "bytes": 14844612,
+        "sha256": "40c5fb12e1b3ff26d8fdc47c1b17f60bf331b0e379dacfb51e333661df7bb35f",
+        "bytes": 14844603,
         "shared": false
       },
       {
-        "sha256": "abe3e50b726105e9751343a8e47b69a5c169554c4352faeb79b0a47f8dc27659",
-        "bytes": 6643851,
+        "sha256": "939ca150a73a8c2a08628a04fdc83598b5925f388a5c67d0a9b1e43cbb70a824",
+        "bytes": 6643859,
         "shared": false
       },
       {
@@ -317,8 +314,8 @@
         "shared": false
       },
       {
-        "sha256": "3eb2843a036e84ffaeedabf471b5bfc86c4a554dd8ee2a37ebd1fa34a462f39c",
-        "bytes": 11743090,
+        "sha256": "008fd6ea839c276d04706fbefa4439887fb1805d83e1af882baed7eefc5c052b",
+        "bytes": 11743089,
         "shared": false
       },
       {
@@ -332,22 +329,15 @@
         "shared": true
       },
       {
-        "sha256": "0ae940d1a2405272b0bdca3261c63c3cf8c7a1625e1cf86adada443242a8125f",
-        "bytes": 14975561,
+        "sha256": "cf7b17bfb9b6df08e39fd14bb3d684a37fe083798363ec97244d42c056f6a10c",
+        "bytes": 14975578,
         "shared": false
       },
       {
-        "sha256": "e20687dbb11f9ab6fa0ecd1f5e0ef091c6eeec7ab62143db3b47cdb690db9733",
-        "bytes": 1808645,
+        "sha256": "47512864580f26b468e9a108d85e9f032e736a5c92768866118b60aed08c90e6",
+        "bytes": 1808810,
         "shared": false
       }
     ]
-  },
-  "downloadRepo": "Bellworn-Dev",
-  "downloadTag": "dev-0.1.9.110-537-56d2bc424b",
-  "downloadVersion": "0.1.9.110 #537",
-  "installerBytes": 636434016,
-  "installerSha256": "407734e1d2f09b2459f8f618af4a56d5ef325fdf595f493839a5f1db27c8bccf",
-  "zipBytes": 601585132,
-  "zipSha256": "cbb43e8d80706a42e471e81aaa2f9eb439379aba430b19f6205d6ddaada47c0f"
+  }
 }
