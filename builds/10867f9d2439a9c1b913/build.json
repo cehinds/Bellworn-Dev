@@ -341,7 +341,8 @@
         "bytes": 1804855,
         "shared": false
       }
-    ]
+    ],
+    "archiveCommit": "ee6c1755bf4ce4392a18d495399c395a4a3a0e85"
   },
   "downloadRepo": "Bellworn-Dev",
   "downloadTag": "dev-0.1.9.109-536-10867f9d24",
