@@ -2,15 +2,15 @@
   "builds": [
     {
       "channel": "dev",
-      "source": "f0f256655c98122d75ddf51e6dafc60b287a8c07",
+      "source": "b164fe74cfb82af8e90c3f9b781252dd01ac4a47",
       "branch": "dev",
-      "version": "0.1.9.122",
-      "lifetimeBuild": 549,
-      "id": "6ce66f1aae5c1e2db509",
-      "staged": "2026-12-21T16:04:39.903Z",
+      "version": "0.1.9.127",
+      "lifetimeBuild": 554,
+      "id": "e3e76a88b7721641f37c",
+      "staged": "2026-12-21T18:27:21.441Z",
       "downloads": [],
-      "milestone": "Bellhaven · ATB combat engine, vertical portrait turn rail & auto-combat memory",
-      "whereToLook": "Enter combat for the ATB engine, vertical right portrait turn rail, live Dev combat config, and fixed out-of-combat LS auto-combat & Y select-mode return state."
+      "milestone": "Bellhaven \u00b7 WebGL dictionary hotfix, dialog overlap & adventurer fixes",
+      "whereToLook": "Enter Bellhaven, rest at the guild loft, and return to town; includes WebGL StringComparer.Ordinal hotfix, world dialog layout fixes, and adventurer interaction fixes."
     },
     {
       "channel": "dev",
@@ -21,7 +21,7 @@
       "id": "dcc6ca76f99a906febbf",
       "staged": "2026-12-20T19:05:35.771Z",
       "downloads": [],
-      "milestone": "Bellhaven · Guild signs and care",
+      "milestone": "Bellhaven \u00b7 Guild signs and care",
       "whereToLook": "Find the guild and infirmary at the top of the local map. Follow the party marker to the left table, then travel with the company."
     },
     {
@@ -36,7 +36,7 @@
         "installer",
         "zip"
       ],
-      "milestone": "Bellhaven · Infirmaries and safer rest",
+      "milestone": "Bellhaven \u00b7 Infirmaries and safer rest",
       "whereToLook": "Follow Meet your party under Journal and Contracts. Find the healer at the jade cross in the inn. Press M to cycle map views. Look for Dialogue history in the character menu.",
       "downloadRepo": "Bellworn-Dev",
       "downloadTag": "dev-0.1.9.110-537-56d2bc424b",
@@ -58,7 +58,7 @@
         "installer",
         "zip"
       ],
-      "milestone": "Bellhaven · A place by the fire",
+      "milestone": "Bellhaven \u00b7 A place by the fire",
       "whereToLook": "Find a willing neighbor at a celebration. When it rains, look inside the inn. Try Enchanting at your writing desk.",
       "downloadRepo": "Bellworn-Dev",
       "downloadTag": "dev-0.1.9.109-536-10867f9d24",
@@ -80,7 +80,7 @@
         "installer",
         "zip"
       ],
-      "milestone": "Bellhaven · Guild trails and lanterns",
+      "milestone": "Bellhaven \u00b7 Guild trails and lanterns",
       "whereToLook": "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days.",
       "downloadRepo": "Bellworn-Dev",
       "downloadTag": "dev-0.1.9.108-535-b078c5d6ec",
@@ -102,7 +102,7 @@
         "installer",
         "zip"
       ],
-      "milestone": "Bellhaven · Lodgings and craft",
+      "milestone": "Bellhaven \u00b7 Lodgings and craft",
       "whereToLook": "Claim your room at the guild, put a book on the shelf and try the writing desk. Watch your mana before a long session.",
       "downloadRepo": "Bellworn-Dev",
       "downloadTag": "dev-0.1.9.107-534-27b8cfe275",
@@ -121,7 +121,7 @@
       "id": "d799ef817106febadc2c",
       "staged": "2026-12-20T10:10:18.208Z",
       "downloads": [],
-      "milestone": "Bellhaven · Company orders",
+      "milestone": "Bellhaven \u00b7 Company orders",
       "whereToLook": "Start in a spare slot for the new streets. Your first quest stays optional. Look for the captain by the map table after signing a patrol."
     },
     {
@@ -133,8 +133,8 @@
       "id": "77c0a5204b5474f7cc47",
       "staged": "2026-12-20T09:36:34.251Z",
       "downloads": [],
-      "milestone": "Bellhaven · the roads are open",
-      "whereToLook": "Leave town from the start. Free maps are on the guild’s left table and at the inn. Settings includes four zoom levels."
+      "milestone": "Bellhaven \u00b7 the roads are open",
+      "whereToLook": "Leave town from the start. Free maps are on the guild\u2019s left table and at the inn. Settings includes four zoom levels."
     },
     {
       "channel": "dev",
