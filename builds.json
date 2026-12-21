@@ -2,15 +2,15 @@
   "builds": [
     {
       "channel": "dev",
-      "source": "9c73ea8fbe89d6a53c61c77c0dcf71ed26870820",
+      "source": "825067975e3fac6f1a34f7382de7d24d5067aeb8",
       "branch": "dev",
-      "version": "0.1.9.117",
-      "lifetimeBuild": 544,
-      "id": "b2223944d8885b47c848",
-      "staged": "2026-12-21T08:09:03.199Z",
+      "version": "0.1.9.119",
+      "lifetimeBuild": 546,
+      "id": "bfa993033b9d35b0406e",
+      "staged": "2026-12-21T14:59:49.376Z",
       "downloads": [],
-      "milestone": "Bellhaven · 3D characters, autonomous ally turns & combat visuals",
-      "whereToLook": "Enter combat to see upgraded 3D characters, the minimal ally HUD, and autonomous ally card turns; press M for continents, cities, and dungeons."
+      "milestone": "Bellhaven · 1d20+Agility initiative, Spotlight Carousel & ally auto-play hand",
+      "whereToLook": "Enter combat for 1d20+Agility turn order, Spotlight Carousel party rotation, restored fighter sprites, ally auto-play card hand, and feathered HUD."
     },
     {
       "channel": "dev",
