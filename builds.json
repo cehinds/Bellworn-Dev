@@ -2,6 +2,18 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5002ab64dc8a67105528be6c098b12deac5c26ba",
+      "branch": "feature/bellhaven-neon-art",
+      "version": "0.1.9.111",
+      "lifetimeBuild": 538,
+      "id": "22ac0e973adcea2b745a",
+      "staged": "2026-12-21T04:16:02.714Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Unity 6.7.1 art, portraits, modular gear & NPC rigs",
+      "whereToLook": "Walk the guild hall, square, bakery and your room to see 3D hybrid portraits with location backdrops, modular 3D equipment, 22-animation NPC rigs, oblique world dioramas and hotfixed proximity prompts."
+    },
+    {
+      "channel": "dev",
       "source": "f00eca500b5656fa249d7607af0c0a479043a3b5",
       "branch": "dev",
       "version": "0.1.9.111",
