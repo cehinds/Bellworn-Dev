@@ -2,15 +2,15 @@
   "builds": [
     {
       "channel": "dev",
-      "source": "825067975e3fac6f1a34f7382de7d24d5067aeb8",
+      "source": "f0f256655c98122d75ddf51e6dafc60b287a8c07",
       "branch": "dev",
-      "version": "0.1.9.119",
-      "lifetimeBuild": 546,
-      "id": "bfa993033b9d35b0406e",
-      "staged": "2026-12-21T14:59:49.376Z",
+      "version": "0.1.9.122",
+      "lifetimeBuild": 549,
+      "id": "6ce66f1aae5c1e2db509",
+      "staged": "2026-12-21T16:04:39.903Z",
       "downloads": [],
-      "milestone": "Bellhaven · 1d20+Agility initiative, Spotlight Carousel & ally auto-play hand",
-      "whereToLook": "Enter combat for 1d20+Agility turn order, Spotlight Carousel party rotation, restored fighter sprites, ally auto-play card hand, and feathered HUD."
+      "milestone": "Bellhaven · ATB combat engine, vertical portrait turn rail & auto-combat memory",
+      "whereToLook": "Enter combat for the ATB engine, vertical right portrait turn rail, live Dev combat config, and fixed out-of-combat LS auto-combat & Y select-mode return state."
     },
     {
       "channel": "dev",
