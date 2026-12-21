@@ -2,15 +2,15 @@
   "builds": [
     {
       "channel": "dev",
-      "source": "a2f71cd86d2472cd914667580441bca03f9e9998",
+      "source": "9c73ea8fbe89d6a53c61c77c0dcf71ed26870820",
       "branch": "dev",
-      "version": "0.1.9.114",
-      "lifetimeBuild": 541,
-      "id": "b07bdb809bfb5eb0543d",
-      "staged": "2026-12-21T06:50:35.035Z",
+      "version": "0.1.9.117",
+      "lifetimeBuild": 544,
+      "id": "b2223944d8885b47c848",
+      "staged": "2026-12-21T08:09:03.199Z",
       "downloads": [],
-      "milestone": "Bellhaven · Procedural continents, cities, dungeons & World Studio",
-      "whereToLook": "Press M for the new Continent map: explore nations, sail ferries, enter procedural cities & dungeons with biome art."
+      "milestone": "Bellhaven · 3D characters, autonomous ally turns & combat visuals",
+      "whereToLook": "Enter combat to see upgraded 3D characters, the minimal ally HUD, and autonomous ally card turns; press M for continents, cities, and dungeons."
     },
     {
       "channel": "dev",
