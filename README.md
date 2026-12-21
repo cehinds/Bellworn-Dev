@@ -1,9 +1,9 @@
 # Bellworn · Dev
 
-[Play Bellhaven](https://cehinds.github.io/Bellworn-Web/dev/?build=22ac0e973adcea2b745a) · [Launcher and downloads](https://cehinds.github.io/Bellworn-Web/)
+[Play Bellhaven](https://cehinds.github.io/Bellworn-Web/dev/?build=9b523b3f4e9dbde23414) · [Launcher and downloads](https://cehinds.github.io/Bellworn-Web/)
 
 Start in a spare slot to see the new streets. You can meet the guild steward or leave immediately. The journal keeps your invitation. Take a free map from the left table or the inn.
 
-Walk the guild hall, square, bakery and room for 3D portraits, modular gear, 22-anim NPCs, dioramas and fixed prompts.
+Meet your Fighter/Healer/Rogue party in town & battle, test zoomed skill tree, Auto button, and Y controller select.
 
-Build 0.1.9.112 #539 · 22ac0e973adcea2b745a
+Build 0.1.9.113 #540 · 9b523b3f4e9dbde23414
