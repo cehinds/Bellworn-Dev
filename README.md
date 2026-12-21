@@ -4,6 +4,6 @@
 
 Start in a spare slot to see the new streets. You can meet the guild steward or leave immediately. The journal keeps your invitation. Take a free map from the left table or the inn.
 
-Walk the guild hall, square, bakery and your room to see 3D hybrid portraits with location backdrops, modular 3D equipment, 22-animation NPC rigs, oblique world dioramas and hotfixed proximity prompts.
+Walk the guild hall, square, bakery and room for 3D portraits, modular gear, 22-anim NPCs, dioramas and fixed prompts.
 
-Build 0.1.9.111 #538 · 22ac0e973adcea2b745a
+Build 0.1.9.112 #539 · 22ac0e973adcea2b745a
