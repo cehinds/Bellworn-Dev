@@ -1,0 +1,39 @@
+{
+  "hair": ["Crop", "Short", "Parted", "Tousled", "Long", "Wavy", "Bun", "Braids", "Tail", "Tucked", "Topknot", "Balding"],
+  "faces": 16,
+  "beards": ["Short", "Full", "Moustache", "Braided"],
+  "hairMen": ["Crop", "Short", "Parted", "Tousled", "Tail", "Tucked", "Topknot"],
+  "hairMenOld": ["Crop", "Short", "Parted", "Tucked", "Tail", "Balding", "Balding"],
+  "hairMenBearded": ["Crop", "Short", "Parted", "Tousled", "Tail", "Topknot"],
+  "hairMenBeardedOld": ["Short", "Parted", "Tousled", "Tucked", "Balding", "Balding"],
+  "hairWomen": ["Long", "Wavy", "Bun", "Braids", "Tail", "Tucked", "Topknot"],
+  "hairWomenOld": ["Bun", "Bun", "Braids", "Tucked", "Wavy"],
+  "hairUnderHat": ["Crop", "Short", "Tucked"],
+  "laidDown": ["Back_Bedroll", "Back_Traveller", "Back_Chest", "Back_Books", "Back_Rope"],
+  "figuresMen": ["Natural", "Natural", "Tall", "Tall", "Broad", "Wiry", "Wiry"],
+  "figuresMenOld": ["OldHeavy", "Stooped", "Stooped", "Tall", "Natural"],
+  "figuresWomen": ["Woman", "Woman", "TallWoman", "TallWoman", "BroadWoman", "WiryWoman", "Planted"],
+  "figuresWomenOld": ["BroadWoman", "Woman", "WiryWoman"],
+  "sculpted": [
+    {"head": "Yiresh", "feminine": true, "youngest": 18, "oldest": 48, "figure": "TallWoman", "skin": "#8a5d45", "hair": "#2a1c16", "eyes": "#6b3f1a", "cloth": "#5a2436", "accent": "#8a6a32", "leather": "#5a3a22", "wears": "Torso_Strider Legs_Fitted Boots_Rider Cloak_Swallow"},
+    {"head": "Ceri", "feminine": true, "youngest": 18, "oldest": 40, "figure": "Planted", "skin": "#dfa786", "hair": "#a5431c", "eyes": "#6fa07c", "cloth": "#3f5a4a", "accent": "#b98a3a", "leather": "#5a3a22", "wears": "Torso_Vanguard Legs_Fitted Boots_Rider Gloves_Bracers Shoulders_Lone"},
+    {"head": "Borur", "feminine": false, "youngest": 46, "oldest": 75, "figure": "OldHeavy", "skin": "#bf8460", "hair": "#928c84", "eyes": "#7d95a6", "cloth": "#36405f", "accent": "#8a6a32", "leather": "#5a3a22", "wears": "Torso_Vestment Boots_Rider Cloak_Stole"}
+  ],
+  "trades": [
+    {"trade": "Pathfinder", "back": "Back_Quiver", "men": ["Torso_Strider Legs_Fitted Boots_Rider", "Torso_Wayfarer Legs_Fitted Boots_Rider"], "women": ["Torso_Strider Legs_Fitted Boots_Rider", "Torso_Wayfarer Legs_Fitted Boots_Rider"], "overMen": ["Cloak_Swallow", "", "Cloak_Swallow"], "overWomen": ["Cloak_Swallow", "", "Cloak_Swallow"], "hatsMen": ["Hat_Cowl", "Hat_Cap"], "hatsWomen": ["Hat_Cowl", "Hat_Cap"]},
+    {"trade": "Artisan", "men": ["Torso_Shirt Torso_Apron Legs_Trousers Boots_Cuffed", "Torso_Tunic Torso_Apron Legs_Trousers Boots_Cuffed"], "women": ["Torso_Dress Torso_Apron Boots_Shoes", "Torso_Shirt Torso_Apron Legs_Skirt Boots_Shoes"], "overMen": ["", ""], "overWomen": ["", "Collar_Scarf"], "hatsMen": ["Hat_Cap"], "hatsWomen": ["Hat_Wrap"]},
+    {"trade": "Apprentice", "men": ["Torso_Shirt Torso_Vest Legs_Wraps Boots_Shoes", "Torso_Tunic Legs_Wraps Boots_Shoes"], "women": ["Torso_Shirt Torso_Vest Legs_Skirt Boots_Shoes", "Torso_Dress Boots_Shoes"], "overMen": ["", "Collar_Scarf"], "overWomen": ["", "Collar_Scarf"], "hatsMen": ["Hat_Cap", "Hat_Straw"], "hatsWomen": ["Hat_Wrap", "Hat_Straw"]},
+    {"trade": "Archivist", "men": ["Torso_Robe Boots_Shoes"], "women": ["Torso_Robe Boots_Shoes", "Torso_Gown Boots_Shoes"], "overMen": ["", "Collar_Scarf"], "overWomen": ["", "Collar_Scarf"], "hatsMen": ["Hat_Cap"], "hatsWomen": ["Hat_Wrap"]},
+    {"trade": "Warden", "back": "Back_Banner", "steel": true, "men": ["Torso_Vanguard Legs_Fitted Gloves_Bracers Boots_Rider", "Torso_Armor Legs_Greaves Boots_Plate"], "women": ["Torso_Vanguard Legs_Fitted Gloves_Bracers Boots_Rider", "Torso_Armor Legs_Greaves Boots_Plate"], "overMen": ["Shoulders_Plate", "Cloak_Travel", "Shoulders_Lone"], "overWomen": ["Shoulders_Plate", "Cloak_Travel", "Shoulders_Lone"], "hatsMen": ["Hat_Sallet", "Hat_Helm"], "hatsWomen": ["Hat_Sallet", "Hat_Helm"]},
+    {"trade": "Arcanist", "back": "Back_Books", "men": ["Torso_Vestment Boots_Rider"], "women": ["Torso_Vestment Boots_Rider"], "overMen": ["Cloak_Stole", "Cloak_Stole", ""], "overWomen": ["Cloak_Stole", "Cloak_Stole", ""], "hatsMen": ["Hat_Cowl"], "hatsWomen": ["Hat_Cowl", "Hat_Circlet"]},
+    {"trade": "Merchant", "men": ["Torso_MerchantCoat Legs_Trousers Boots_Tall", "Torso_Coat Legs_Trousers Boots_Tall"], "women": ["Torso_Dress Boots_Shoes", "Torso_Gown Boots_Shoes"], "overMen": ["", "Collar_Scarf"], "overWomen": ["Cloak_Mantle", "Collar_Scarf"], "hatsMen": ["Hat_Wrap", "Hat_Cap"], "hatsWomen": ["Hat_Wrap"]},
+    {"trade": "Steward", "men": ["Torso_Coat Legs_Trousers Boots_Shoes", "Torso_Robe Boots_Shoes"], "women": ["Torso_Dress Boots_Shoes", "Torso_Gown Boots_Shoes"], "overMen": ["", "Collar_Scarf"], "overWomen": ["Collar_Scarf", ""], "hatsMen": ["Hat_Cap"], "hatsWomen": ["Hat_Wrap"]},
+    {"trade": "Visitor", "back": "Back_Traveller", "men": ["Torso_Wayfarer Legs_Fitted Boots_Rider", "Torso_Shirt Torso_Vest Legs_Fitted Boots_Rider"], "women": ["Torso_Wayfarer Legs_Fitted Boots_Rider", "Torso_Dress Boots_Shoes"], "overMen": ["", "Cloak_Ragged", ""], "overWomen": ["", "Cloak_Ragged", ""], "hatsMen": ["Hat_Cowl", "Hat_Straw"], "hatsWomen": ["Hat_Cowl", "Hat_Straw"]},
+    {"trade": "Fighter", "back": "Back_Bedroll", "steel": true, "men": ["Torso_Vanguard Legs_Fitted Gloves_Bracers Boots_Rider", "Torso_Raider Legs_Fitted Gloves_Bracers Boots_Rider"], "women": ["Torso_Vanguard Legs_Fitted Gloves_Bracers Boots_Rider"], "overMen": ["Shoulders_Lone", "", "Shoulders_Leather"], "overWomen": ["Shoulders_Lone", "", "Shoulders_Leather"], "hatsMen": ["Hat_Sallet"], "hatsWomen": ["Hat_Sallet"]},
+    {"trade": "Reaver", "steel": true, "men": ["Torso_Vanguard Legs_Fitted Gloves_Plate Boots_Rider", "Torso_Armor Legs_Greaves Gloves_Plate Boots_Plate"], "women": ["Torso_Vanguard Legs_Fitted Gloves_Plate Boots_Rider", "Torso_Armor Legs_Greaves Gloves_Plate Boots_Plate"], "overMen": ["Shoulders_Fur", "Shoulders_Lone", "Shoulders_Plate"], "overWomen": ["Shoulders_Fur", "Shoulders_Lone", "Shoulders_Plate"], "hatsMen": ["Hat_Sallet"], "hatsWomen": ["Hat_Sallet"]},
+    {"trade": "Rogue", "back": "Back_Rope", "men": ["Torso_Strider Legs_Fitted Boots_Rider"], "women": ["Torso_Strider Legs_Fitted Boots_Rider"], "overMen": ["Cloak_Swallow", "Shoulders_Leather", "Cloak_Half"], "overWomen": ["Cloak_Swallow", "Shoulders_Leather", "Cloak_Half"], "hatsMen": ["Hat_Cowl"], "hatsWomen": ["Hat_Cowl"]},
+    {"trade": "Sleeper", "men": ["Torso_Shirt Legs_Trousers"], "women": ["Torso_Shirt Legs_Trousers"], "overMen": [""], "overWomen": [""], "hatsMen": [""], "hatsWomen": [""]},
+    {"trade": "Healer", "back": "Back_Chest", "men": ["Torso_Vestment Boots_Rider"], "women": ["Torso_Vestment Boots_Rider"], "overMen": ["Cloak_Stole", "Cloak_Stole", ""], "overWomen": ["Cloak_Stole", "Cloak_Stole", ""], "hatsMen": ["Hat_Cowl"], "hatsWomen": ["Hat_Cowl", "Hat_Circlet"]},
+    {"trade": "Starseer", "back": "Back_Starwheel", "men": ["Torso_Coat Legs_Trousers Gloves_Leather Boots_Tall", "Torso_Tunic Legs_Leather Gloves_Bracers Boots_Tall"], "women": ["Torso_Coat Legs_Trousers Gloves_Leather Boots_Tall", "Torso_Tunic Legs_Leather Gloves_Bracers Boots_Tall"], "overMen": ["Cloak_Noble", "Cloak_Mantle"], "overWomen": ["Cloak_Noble", "Cloak_Mantle"], "hatsMen": ["Hat_Hood"], "hatsWomen": ["Hat_Circlet"]}
+  ]
+}
