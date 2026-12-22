@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bellhaven's gate · Preview</title>
+<style>
+html,body{margin:0;height:100%;background:#0b0908;color:#dbc59e;font:18px/1.5 Georgia,serif;overflow:hidden}
+#game{position:fixed;inset:0;width:100%;height:100%;outline:none;touch-action:none}
+#load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#0b0908}
+#load[hidden]{display:none}
+h1{font-weight:normal;font-size:40px;letter-spacing:.06em;margin:0 0 18px}
+progress{width:min(420px,70vw);height:4px;accent-color:#c9983f}
+p{min-height:1.5em;opacity:.8}
+</style>
+<canvas id="game" tabindex="0" aria-label="Bellhaven's gate at dusk"></canvas>
+<div id="load"><h1>Bellhaven's gate</h1><progress max="1" value="0" aria-label="Loading"></progress><p role="status">Loading the scene. The first visit takes a minute or two.</p></div>
+<script type="application/json" id="files">{"version":"0.0.0-gate-202612221415","from":"https://raw.githubusercontent.com/cehinds/Bellworn-Dev/346f416de1a3ea817d1e692b011fc39d5d92e298/objects/","parts":[{"sha256":"4fc04885ad2befcf1224bdedacfe3838bf694e3539c17dd842398455c1a0c8cd","bytes":25165824},{"sha256":"827d5ec663ccb5beec278c48c8d7b70a84595c29111bc224404747e0b07d2810","bytes":25165824},{"sha256":"2061736ea4884a504c7c4de87fffb6f36db5122bfabc8233cffefaa2baa56d04","bytes":25165824},{"sha256":"4b71f0ba2eda6f2783d38c231cc032db0db033aa73bac30a6226e4665176325c","bytes":25165824},{"sha256":"55eff5caa00823251b10fd2522f302c57a3088e92eac8eba8f616560ca6332ca","bytes":25165824},{"sha256":"b0bc8421dd3a685093d4b9eefea54095819ec9a456e4e47268e786b566e51051","bytes":25165824},{"sha256":"3bd4145d3a1b2309a0715b294f3552d990d32ec0690a4d8be6e3ec46bfcb1744","bytes":25165824},{"sha256":"38f0dcfcdd6db32258c06cc6b11a0e4e4e8bf6c5ae61fb77d67ffe79f767cbd3","bytes":25165824},{"sha256":"7bde3a30e8f947c708e185384ea249bb3ecd26d026695423ce346ce52ea5b32c","bytes":25165824},{"sha256":"b2b27e3b1051c3fca00ad5adc3771dd2c194ce7f1aed9e891dc03a88c7ac4217","bytes":25165824},{"sha256":"4be4387f7f63dae2cee667cee83bb629651bac668fa8b26a0285c7e85a23523f","bytes":25165824},{"sha256":"659f87d01805fa9a1223406e1f0b0b40a083ca31a69f774f4fb46dbcbe3f07a4","bytes":9629530}]}</script>
+<script src="Web.loader.js"></script>
+<script type="module">
+const files = JSON.parse(document.querySelector('#files').textContent);
+const canvas = document.querySelector('#game'), layer = document.querySelector('#load');
+const bar = document.querySelector('progress'), status = document.querySelector('[role=status]');
+const fail = error => { console.error(error); layer.hidden = false; bar.hidden = true; status.textContent = 'Could not start the scene. ' + error.message + ' Reload the page to try again.'; };
+canvas.addEventListener('contextmenu', e => e.preventDefault());
+canvas.addEventListener('mousedown', e => { if (e.button === 1) e.preventDefault(); });
+canvas.addEventListener('pointerdown', e => { canvas.focus(); canvas.setPointerCapture(e.pointerId); });
+async function part(p) {
+    for (let tries = 0; ; tries++) {
+        try {
+            const answer = await fetch(files.from + p.sha256 + '.bin', {cache: tries ? 'reload' : 'force-cache'});
+            if (!answer.ok) throw Error('HTTP ' + answer.status + '.');
+            const bytes = await answer.arrayBuffer();
+            const sum = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)), n => n.toString(16).padStart(2, '0')).join('');
+            if (sum !== p.sha256) throw Error('A part arrived damaged.');
+            return new Blob([bytes]);
+        } catch (error) { if (tries === 2) throw error; await new Promise(r => setTimeout(r, 700 * (tries + 1))); }
+    }
+}
+try {
+    const parts = files.parts.map(() => null); let next = 0, done = 0;
+    const work = async () => { while (next < parts.length) { const i = next++; parts[i] = await part(files.parts[i]); bar.value = ++done / parts.length * .7; } };
+    await Promise.all([work(), work(), work(), work()]);
+    const data = URL.createObjectURL(new Blob(parts, {type: 'application/octet-stream'}));
+    await createUnityInstance(canvas, {
+        dataUrl: data, frameworkUrl: 'Web.framework.js.unityweb', codeUrl: 'Web.wasm.unityweb', streamingAssetsUrl: 'StreamingAssets',
+        companyName: 'Bellworn', productName: 'Bellhaven gate preview', productVersion: files.version,
+        cacheControl: () => 'no-store', devicePixelRatio: Math.min(devicePixelRatio, 1.5),
+        showBanner: (text, kind) => kind === 'error' ? fail(Error(text)) : console.warn(text),
+    }, value => bar.value = .7 + .3 * value);
+    URL.revokeObjectURL(data);
+    layer.hidden = true;
+    canvas.focus();
+} catch (error) { fail(error); }
+</script>
+</html>
