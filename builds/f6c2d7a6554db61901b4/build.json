@@ -1,0 +1,125 @@
+{
+  "loader": "next24.loader.js",
+  "framework": "next24.framework.js.unityweb",
+  "wasm": "next24.wasm.unityweb",
+  "version": "0.1.9.242",
+  "lifetimeBuild": 669,
+  "data": "next24.data.unityweb",
+  "dataBytes": 299366677,
+  "parts": [
+    "next24.data.unityweb.000.bin",
+    "next24.data.unityweb.001.bin",
+    "next24.data.unityweb.002.bin",
+    "next24.data.unityweb.003.bin",
+    "next24.data.unityweb.004.bin",
+    "next24.data.unityweb.005.bin",
+    "next24.data.unityweb.006.bin",
+    "next24.data.unityweb.007.bin",
+    "next24.data.unityweb.008.bin",
+    "next24.data.unityweb.009.bin",
+    "next24.data.unityweb.010.bin",
+    "next24.data.unityweb.011.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22542613
+  ],
+  "partSha256": [
+    "a2213c4726ee4b738eda38a9458ed2c87a962e4f83f0b4c1e5e6f8653d73330a",
+    "99e7502fe15be190bd3d444c40d44f7470e97cd4633d86b40f0ab73692c69e7d",
+    "a1e8b744c9b7d48f6d4858b463d74ef6a01a466c512fd120738bc6454ece1226",
+    "be330bd7f4283d5d1bd9e9a94b3ba13c764a0147cb6577835f7fbe5144589cb8",
+    "1dbd0a7929ce72de5f92268048af427a5fdcc98dfa3563a6ad50ca0cc4032599",
+    "595d56c657840c9ceebfa5a87b954b08f7a192467737be526df88c4a11fdf96f",
+    "ece1162b446bc007a181e93dc161dc845058ac20445f1fc0bd58c21bba624532",
+    "86d0c8454903402206777fb33b3719b524097eaf433fbb99511fdfee2d75e04c",
+    "d311fd74a0c0db64b93ef035adf344cf092185fb22c3378d9ef31c83d35d849e",
+    "661b214177eb2be100cf063214a3cf7dbc24b599bdc39d131ca188da2a41451b",
+    "28d891db5888441bd05c251e8c81f74745847b5bfb13931a440b9cdee6187e43",
+    "19b52fadfe46d64b98ec115ff169c3a59147b11222b8cb94c6a9121a92c95399"
+  ],
+  "id": "f6c2d7a6554db61901b4",
+  "channel": "dev",
+  "source": "7201d973293a6d473f1949eefb8797260ae9aee1",
+  "branch": "dev",
+  "staged": "2026-12-22T18:46:37.695Z",
+  "downloads": [],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "f6c2d7a6554db61901b4",
+    "rawSha256": "dbbfde97d45d0b72a410f7b442ebf34f7cc3535657a18392cde2483a7d1f76cc",
+    "dataBytes": 299366677,
+    "parts": [
+      {
+        "sha256": "a2213c4726ee4b738eda38a9458ed2c87a962e4f83f0b4c1e5e6f8653d73330a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "99e7502fe15be190bd3d444c40d44f7470e97cd4633d86b40f0ab73692c69e7d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a1e8b744c9b7d48f6d4858b463d74ef6a01a466c512fd120738bc6454ece1226",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "be330bd7f4283d5d1bd9e9a94b3ba13c764a0147cb6577835f7fbe5144589cb8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1dbd0a7929ce72de5f92268048af427a5fdcc98dfa3563a6ad50ca0cc4032599",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "595d56c657840c9ceebfa5a87b954b08f7a192467737be526df88c4a11fdf96f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ece1162b446bc007a181e93dc161dc845058ac20445f1fc0bd58c21bba624532",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "86d0c8454903402206777fb33b3719b524097eaf433fbb99511fdfee2d75e04c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d311fd74a0c0db64b93ef035adf344cf092185fb22c3378d9ef31c83d35d849e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "661b214177eb2be100cf063214a3cf7dbc24b599bdc39d131ca188da2a41451b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "28d891db5888441bd05c251e8c81f74745847b5bfb13931a440b9cdee6187e43",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "19b52fadfe46d64b98ec115ff169c3a59147b11222b8cb94c6a9121a92c95399",
+        "bytes": 22542613,
+        "shared": false
+      }
+    ]
+  }
+}
