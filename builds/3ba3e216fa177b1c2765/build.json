@@ -1,0 +1,125 @@
+{
+  "loader": "next7.loader.js",
+  "framework": "next7.framework.js.unityweb",
+  "wasm": "next7.wasm.unityweb",
+  "version": "0.1.9.151",
+  "lifetimeBuild": 578,
+  "data": "next7.data.unityweb",
+  "dataBytes": 293374781,
+  "parts": [
+    "next7.data.unityweb.000.bin",
+    "next7.data.unityweb.001.bin",
+    "next7.data.unityweb.002.bin",
+    "next7.data.unityweb.003.bin",
+    "next7.data.unityweb.004.bin",
+    "next7.data.unityweb.005.bin",
+    "next7.data.unityweb.006.bin",
+    "next7.data.unityweb.007.bin",
+    "next7.data.unityweb.008.bin",
+    "next7.data.unityweb.009.bin",
+    "next7.data.unityweb.010.bin",
+    "next7.data.unityweb.011.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    16550717
+  ],
+  "partSha256": [
+    "2cf54aac2cf5ee6ebc10ec82c5fbf5bb5a7dc9e55017fbc54ba2613d8bd05975",
+    "995d77e88e78af410a23ed9fa17bb23d89c475077a23b504a68de1a29fd22eb1",
+    "bc72e0d7ad24aaa38f7d6c145fe6c8807ac458aed868c7d7729c1898df230f43",
+    "d9a7ca2b021fa504b9d85460515c4b756d8725fcf69aec736c52ade2e593f186",
+    "2c1887f70e5c48fdc61091a3323b59901fa2a12260778afb7bc39e944f1de05c",
+    "cceae605a13f754011fb55df781b95bbac138e7cf8d59f480679fa2a0c3db263",
+    "fc7b2951796c72b716ae350c58ea51ed065b417cf556f1c47314aeae9a04139d",
+    "38f37871dadb74bb177c50fce1b078e98d041137c69869c5c2f279f519c90c9b",
+    "47c7a20c16b76893045688a5eff96fbe76836a8a4f4dfb432432e2a616987cb0",
+    "99733f2c92ad7b101d2ae48f432ee022690ff83b2b17d1949853e123268adc39",
+    "3c24e9abba873760385c754d6943cd65c9d6a86d8737e81b880031103583abd1",
+    "1c2cdb7296b1e3b5a28840ee1e0bc535f495518023b3f3dfeee4d4e25f8a18bd"
+  ],
+  "id": "3ba3e216fa177b1c2765",
+  "channel": "dev",
+  "source": "b43260b8b3c4fabbe0b7efc254aea852039d0830",
+  "branch": "dev",
+  "staged": "2026-12-22T03:49:39.892Z",
+  "downloads": [],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "3ba3e216fa177b1c2765",
+    "rawSha256": "587b1136f5c3d488228e18784f07f233bb87de37a4a65143c4f5cad533610c50",
+    "dataBytes": 293374781,
+    "parts": [
+      {
+        "sha256": "2cf54aac2cf5ee6ebc10ec82c5fbf5bb5a7dc9e55017fbc54ba2613d8bd05975",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "995d77e88e78af410a23ed9fa17bb23d89c475077a23b504a68de1a29fd22eb1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc72e0d7ad24aaa38f7d6c145fe6c8807ac458aed868c7d7729c1898df230f43",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d9a7ca2b021fa504b9d85460515c4b756d8725fcf69aec736c52ade2e593f186",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2c1887f70e5c48fdc61091a3323b59901fa2a12260778afb7bc39e944f1de05c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cceae605a13f754011fb55df781b95bbac138e7cf8d59f480679fa2a0c3db263",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fc7b2951796c72b716ae350c58ea51ed065b417cf556f1c47314aeae9a04139d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "38f37871dadb74bb177c50fce1b078e98d041137c69869c5c2f279f519c90c9b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "47c7a20c16b76893045688a5eff96fbe76836a8a4f4dfb432432e2a616987cb0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "99733f2c92ad7b101d2ae48f432ee022690ff83b2b17d1949853e123268adc39",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3c24e9abba873760385c754d6943cd65c9d6a86d8737e81b880031103583abd1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1c2cdb7296b1e3b5a28840ee1e0bc535f495518023b3f3dfeee4d4e25f8a18bd",
+        "bytes": 16550717,
+        "shared": false
+      }
+    ]
+  }
+}

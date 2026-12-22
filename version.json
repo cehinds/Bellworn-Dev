@@ -1,11 +1,10 @@
 {
   "channel": "dev",
-  "source": "077bc62f5d234346901109c7a8acca5b75f4e5c0",
+  "source": "b43260b8b3c4fabbe0b7efc254aea852039d0830",
   "branch": "dev",
-  "version": "0.1.9.148",
-  "lifetimeBuild": 575,
-  "id": "1f86dee5956e3be410ae",
-  "staged": "2026-12-22T03:19:07.749Z",
-  "downloads": [],
-  "whereToLook": "Step out of Bellhaven: the country is in 3D. Walk the roads, look for somebody waiting, and decide how it ends."
+  "version": "0.1.9.151",
+  "lifetimeBuild": 578,
+  "id": "3ba3e216fa177b1c2765",
+  "staged": "2026-12-22T03:49:39.892Z",
+  "downloads": []
 }
