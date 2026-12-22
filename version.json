@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "source": "2e1f204673c6af2782d62cc120533c4d583c0fed",
+  "source": "9978db45fbece9d7f82ab84d5f31ea77d1553fb6",
   "branch": "dev",
-  "version": "0.1.9.157",
-  "lifetimeBuild": 584,
-  "id": "3092d3a279590c1d732c",
-  "staged": "2026-12-22T08:03:06.838Z",
+  "version": "0.1.9.158",
+  "lifetimeBuild": 585,
+  "id": "c7b50f77cc5cab53ec9b",
+  "staged": "2026-12-22T08:38:55.469Z",
   "downloads": [],
-  "whereToLook": "The camera is closer. Outside a town press B to build walls, gates, levers and bridges from what you gather. The far country has dungeons and pedlars."
+  "whereToLook": "Save the bread on the first errand, decide at the inn table who gets it, then sleep a night there. Try another choice in a new game. Left Ctrl sneaks, for every hero."
 }
