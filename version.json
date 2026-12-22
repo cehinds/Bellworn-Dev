@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "source": "5c8a0e3766b707c894284075aea2f74b1ba54484",
+  "source": "31af43922b65c1f04c209e12456db6777365e46a",
   "branch": "dev",
-  "version": "0.1.9.153",
-  "lifetimeBuild": 580,
-  "id": "7583f580f3702c10ef64",
-  "staged": "2026-12-22T06:28:06.852Z",
+  "version": "0.1.9.154",
+  "lifetimeBuild": 581,
+  "id": "e239b423c5f86660969c",
+  "staged": "2026-12-22T06:56:14.487Z",
   "downloads": [],
-  "whereToLook": "Bellhaven is in 3D inside and out. People walk and look like their portraits, and every town can be walked to."
+  "whereToLook": "Portraits made from the 3D models: hero select, any talk, the turn bar in fights. Each people builds its towns its own way."
 }

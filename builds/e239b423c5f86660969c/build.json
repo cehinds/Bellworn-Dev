@@ -1,0 +1,134 @@
+{
+  "loader": "Web.loader.js",
+  "framework": "Web.framework.js.unityweb",
+  "wasm": "Web.wasm.unityweb",
+  "version": "0.1.9.154",
+  "lifetimeBuild": 581,
+  "data": "Web.data.unityweb",
+  "dataBytes": 306635667,
+  "parts": [
+    "Web.data.unityweb.000.bin",
+    "Web.data.unityweb.001.bin",
+    "Web.data.unityweb.002.bin",
+    "Web.data.unityweb.003.bin",
+    "Web.data.unityweb.004.bin",
+    "Web.data.unityweb.005.bin",
+    "Web.data.unityweb.006.bin",
+    "Web.data.unityweb.007.bin",
+    "Web.data.unityweb.008.bin",
+    "Web.data.unityweb.009.bin",
+    "Web.data.unityweb.010.bin",
+    "Web.data.unityweb.011.bin",
+    "Web.data.unityweb.012.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    4645779
+  ],
+  "partSha256": [
+    "5f837844191ad9d752859fe32f7d4e82da8ff0b31c7c9689313b84884ea18788",
+    "0e54c2d30099e1ab845aa80b929a3e60a2c5e45449988ea2b690b278de210c74",
+    "d5ffdc4e35e7901d12c0eabff4cdd42842f688afd694ca5ae61f70775f664884",
+    "e06a1e59bc6d498c4224f952e5a635e9387ac3e0b32138edabae33da25814c12",
+    "d96df5a7cf3046f6538ea1cdf3ec3227467a793d1854afa1a0e3b64b80620a79",
+    "bfbaae84cf211fe68e7f837009ad03fb060791becb9a4f8f5558739d1bde0356",
+    "2e0fe881096cbe95570fb1346d81f63e40985295c565a6d611ff8e7f70a0d9b9",
+    "081687d65a7ee1eea82f665399a10de9db7eabc9dbe738a06da3f09cbb41ffb6",
+    "c79f41f4bf14ea5dcf257bdc8d08e8873eb138808cba0ec05571d1f5fd509655",
+    "c87765949c1e09131ae9b30aa4792c54f52c28ea87d3fc4a611caece7a3c8416",
+    "651fa7ae0469d8d74cb864b1b044a23c2c23027f8858a27ad811783a90f6dfdd",
+    "f03e79ca0e17b15c7cfc16e00862246f8e7246615d60699b4985b1dfd6262487",
+    "0e377c3a35e0a8231d365ea2ba0b969a94d92443d39f73891ede11e48adb24d1"
+  ],
+  "id": "e239b423c5f86660969c",
+  "channel": "dev",
+  "source": "31af43922b65c1f04c209e12456db6777365e46a",
+  "branch": "dev",
+  "staged": "2026-12-22T06:56:14.487Z",
+  "downloads": [],
+  "whereToLook": "Portraits made from the 3D models: hero select, any talk, the turn bar in fights. Each people builds its towns its own way.",
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "e239b423c5f86660969c",
+    "rawSha256": "f3d881d75d539274edeeaa6406857ed8c38eb35c6fa069dc909c7a821fa4b047",
+    "dataBytes": 306635667,
+    "parts": [
+      {
+        "sha256": "5f837844191ad9d752859fe32f7d4e82da8ff0b31c7c9689313b84884ea18788",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0e54c2d30099e1ab845aa80b929a3e60a2c5e45449988ea2b690b278de210c74",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d5ffdc4e35e7901d12c0eabff4cdd42842f688afd694ca5ae61f70775f664884",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e06a1e59bc6d498c4224f952e5a635e9387ac3e0b32138edabae33da25814c12",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d96df5a7cf3046f6538ea1cdf3ec3227467a793d1854afa1a0e3b64b80620a79",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bfbaae84cf211fe68e7f837009ad03fb060791becb9a4f8f5558739d1bde0356",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2e0fe881096cbe95570fb1346d81f63e40985295c565a6d611ff8e7f70a0d9b9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "081687d65a7ee1eea82f665399a10de9db7eabc9dbe738a06da3f09cbb41ffb6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c79f41f4bf14ea5dcf257bdc8d08e8873eb138808cba0ec05571d1f5fd509655",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c87765949c1e09131ae9b30aa4792c54f52c28ea87d3fc4a611caece7a3c8416",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "651fa7ae0469d8d74cb864b1b044a23c2c23027f8858a27ad811783a90f6dfdd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f03e79ca0e17b15c7cfc16e00862246f8e7246615d60699b4985b1dfd6262487",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0e377c3a35e0a8231d365ea2ba0b969a94d92443d39f73891ede11e48adb24d1",
+        "bytes": 4645779,
+        "shared": false
+      }
+    ]
+  }
+}
