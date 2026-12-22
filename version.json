@@ -1,10 +1,11 @@
 {
   "channel": "dev",
-  "source": "f08b4e9684be1f8be1a38295f29102d751639e6b",
+  "source": "5c8a0e3766b707c894284075aea2f74b1ba54484",
   "branch": "dev",
-  "version": "0.1.9.152",
-  "lifetimeBuild": 579,
-  "id": "77736a9aa196c5fb3ba3",
-  "staged": "2026-12-22T04:25:07.123Z",
-  "downloads": []
+  "version": "0.1.9.153",
+  "lifetimeBuild": 580,
+  "id": "7583f580f3702c10ef64",
+  "staged": "2026-12-22T06:28:06.852Z",
+  "downloads": [],
+  "whereToLook": "Bellhaven is in 3D inside and out. People walk and look like their portraits, and every town can be walked to."
 }
