@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "source": "7548b24fefe8dd11c978b355a3fd7562da8c2f7d",
+  "source": "035a39a98e947b060e8e27d2fad2aad37e2c4aea",
   "branch": "dev",
-  "version": "0.1.9.159",
-  "lifetimeBuild": 586,
-  "id": "3a92b89d376e260699c5",
-  "staged": "2026-12-22T09:04:16.761Z",
+  "version": "0.1.9.162",
+  "lifetimeBuild": 589,
+  "id": "b5ea5b3f06cbe9d44119",
+  "staged": "2026-12-22T15:01:37.071Z",
   "downloads": [],
-  "whereToLook": "Every foe, boss and companion now fights and talks as its own 3D figure. New guards stand at the town gates."
+  "whereToLook": "New game: meet the company at the map table, walk out together and take the bread cart back from a wolf pack."
 }

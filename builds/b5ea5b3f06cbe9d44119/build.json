@@ -1,0 +1,126 @@
+{
+  "loader": "Web.loader.js",
+  "framework": "Web.framework.js.unityweb",
+  "wasm": "Web.wasm.unityweb",
+  "version": "0.1.9.162",
+  "lifetimeBuild": 589,
+  "data": "Web.data.unityweb",
+  "dataBytes": 301171673,
+  "parts": [
+    "Web.data.unityweb.000.bin",
+    "Web.data.unityweb.001.bin",
+    "Web.data.unityweb.002.bin",
+    "Web.data.unityweb.003.bin",
+    "Web.data.unityweb.004.bin",
+    "Web.data.unityweb.005.bin",
+    "Web.data.unityweb.006.bin",
+    "Web.data.unityweb.007.bin",
+    "Web.data.unityweb.008.bin",
+    "Web.data.unityweb.009.bin",
+    "Web.data.unityweb.010.bin",
+    "Web.data.unityweb.011.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24347609
+  ],
+  "partSha256": [
+    "d9b7b58147e2e2c980a2c6d051e40a7d440962ea865cfa40e5ea49ef905d9fae",
+    "97348d690d8ded7664058b29997ca2d7e26e1ddf29f4456a4ad800c21ef6aebc",
+    "bf034fcfee6b137f10e46433e0780841d9002d615f14ae66dba87d85a10d1f8b",
+    "deb40bbd9dcc1be784df7310a65ae0d3cb5b43c490cd82ce3f9dd624aad3ce55",
+    "ff990717dfcb80d5dc5328f1cef31f7a1560c0af147d0cbf00c61c04c9fd3e6a",
+    "9ac4eb6f9c1e2970518a1ee621eb3db5463a1b08c231dc615f1bb1a914e30c3a",
+    "3569d156a60c4a643ba2f76f21ee0e80679ff9c04690d7ac66cb501f5297362c",
+    "1d13b3f462014c1a23b173d825fac38fd1080f66ad9b1f2cc62c439afa815114",
+    "b8f6abe8f819da59110ec94799142b6c6c5e9d5b4d03269a69b38f577398ae5f",
+    "75f97b39941ea0697e1f06a5aa3deee40f6cdacdbeaa5ec7dfe5a4b8690f9106",
+    "9e54dd8a223c00c5103c2c14aea54e9efe6657b7f594435e2ff52fa7c9e1009e",
+    "c4cf520806554ce6e32ff901b40ce8c7a2e5f318ab25955e1b18337d8b0a07d2"
+  ],
+  "id": "b5ea5b3f06cbe9d44119",
+  "channel": "dev",
+  "source": "035a39a98e947b060e8e27d2fad2aad37e2c4aea",
+  "branch": "dev",
+  "staged": "2026-12-22T15:01:37.071Z",
+  "downloads": [],
+  "whereToLook": "New game: meet the company at the map table, walk out together and take the bread cart back from a wolf pack.",
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "b5ea5b3f06cbe9d44119",
+    "rawSha256": "1c1b49741c256910b7a7e028a3cb72806658d4496bb03067cb5cc08f817a26b2",
+    "dataBytes": 301171673,
+    "parts": [
+      {
+        "sha256": "d9b7b58147e2e2c980a2c6d051e40a7d440962ea865cfa40e5ea49ef905d9fae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "97348d690d8ded7664058b29997ca2d7e26e1ddf29f4456a4ad800c21ef6aebc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bf034fcfee6b137f10e46433e0780841d9002d615f14ae66dba87d85a10d1f8b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "deb40bbd9dcc1be784df7310a65ae0d3cb5b43c490cd82ce3f9dd624aad3ce55",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ff990717dfcb80d5dc5328f1cef31f7a1560c0af147d0cbf00c61c04c9fd3e6a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9ac4eb6f9c1e2970518a1ee621eb3db5463a1b08c231dc615f1bb1a914e30c3a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3569d156a60c4a643ba2f76f21ee0e80679ff9c04690d7ac66cb501f5297362c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1d13b3f462014c1a23b173d825fac38fd1080f66ad9b1f2cc62c439afa815114",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b8f6abe8f819da59110ec94799142b6c6c5e9d5b4d03269a69b38f577398ae5f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "75f97b39941ea0697e1f06a5aa3deee40f6cdacdbeaa5ec7dfe5a4b8690f9106",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9e54dd8a223c00c5103c2c14aea54e9efe6657b7f594435e2ff52fa7c9e1009e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c4cf520806554ce6e32ff901b40ce8c7a2e5f318ab25955e1b18337d8b0a07d2",
+        "bytes": 24347609,
+        "shared": false
+      }
+    ]
+  }
+}
