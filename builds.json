@@ -1,184 +1,184 @@
 {
-    "builds":  [
-                   {
-                       "channel":  "dev",
-                       "source":  "d21ad9d421b069b4a7b9f61aed624dd2e58d1394",
-                       "branch":  "dev",
-                       "version":  "0.1.9.128",
-                       "lifetimeBuild":  555,
-                       "id":  "bca078647cae57a78ba7",
-                       "staged":  "2026-12-21T18:32:40.128Z",
-                       "downloads":  [
-
-                                     ],
-                       "milestone":  "Bellhaven · Adventurer interaction fix \u0026 procedural adventurer generation",
-                       "whereToLook":  "Talk to adventurers in the Guild Hall or Inn (no WebGL crash), browse paginated town adventurers (15 per hub) and companies (10-14 per hub), and see dialog responses routed cleanly to speech."
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "b164fe74cfb82af8e90c3f9b781252dd01ac4a47",
-                       "branch":  "dev",
-                       "version":  "0.1.9.127",
-                       "lifetimeBuild":  554,
-                       "id":  "e3e76a88b7721641f37c",
-                       "staged":  "2026-12-21T18:27:21.441Z",
-                       "downloads":  [
-
-                                     ],
-                       "milestone":  "Bellhaven · WebGL dictionary hotfix, dialog overlap \u0026 adventurer fixes",
-                       "whereToLook":  "Enter Bellhaven, rest at the guild loft, and return to town; includes WebGL StringComparer.Ordinal hotfix, world dialog layout fixes, and adventurer interaction fixes."
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "f00eca500b5656fa249d7607af0c0a479043a3b5",
-                       "branch":  "dev",
-                       "version":  "0.1.9.111",
-                       "lifetimeBuild":  538,
-                       "id":  "dcc6ca76f99a906febbf",
-                       "staged":  "2026-12-20T19:05:35.771Z",
-                       "downloads":  [
-
-                                     ],
-                       "milestone":  "Bellhaven · Guild signs and care",
-                       "whereToLook":  "Find the guild and infirmary at the top of the local map. Follow the party marker to the left table, then travel with the company."
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "75727292fa302ab4ba1038d9e340a1e0e1f1588e",
-                       "branch":  "dev",
-                       "version":  "0.1.9.110",
-                       "lifetimeBuild":  537,
-                       "id":  "56d2bc424bc1b1eb932e",
-                       "staged":  "2026-12-20T18:47:28.158Z",
-                       "downloads":  [
-                                         "installer",
-                                         "zip"
-                                     ],
-                       "milestone":  "Bellhaven · Infirmaries and safer rest",
-                       "whereToLook":  "Follow Meet your party under Journal and Contracts. Find the healer at the jade cross in the inn. Press M to cycle map views. Look for Dialogue history in the character menu.",
-                       "downloadRepo":  "Bellworn-Dev",
-                       "downloadTag":  "dev-0.1.9.110-537-56d2bc424b",
-                       "downloadVersion":  "0.1.9.110 #537",
-                       "installerBytes":  636434016,
-                       "installerSha256":  "407734e1d2f09b2459f8f618af4a56d5ef325fdf595f493839a5f1db27c8bccf",
-                       "zipBytes":  601585132,
-                       "zipSha256":  "cbb43e8d80706a42e471e81aaa2f9eb439379aba430b19f6205d6ddaada47c0f"
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "cfc4c6a43ec921a473e6ff9eefe923122080571d",
-                       "branch":  "dev",
-                       "version":  "0.1.9.109",
-                       "lifetimeBuild":  536,
-                       "id":  "10867f9d2439a9c1b913",
-                       "staged":  "2026-12-20T11:30:54.701Z",
-                       "downloads":  [
-                                         "installer",
-                                         "zip"
-                                     ],
-                       "milestone":  "Bellhaven · A place by the fire",
-                       "whereToLook":  "Find a willing neighbor at a celebration. When it rains, look inside the inn. Try Enchanting at your writing desk.",
-                       "downloadRepo":  "Bellworn-Dev",
-                       "downloadTag":  "dev-0.1.9.109-536-10867f9d24",
-                       "downloadVersion":  "0.1.9.109 #536",
-                       "installerBytes":  636417428,
-                       "installerSha256":  "dd4aee5fd9bb85a91908c637e606e3eaee64edf7c6174ddb47293fdae5dca2aa",
-                       "zipBytes":  601577899,
-                       "zipSha256":  "ce19ccdfdad30173251528b85fc34ffd727903bc27e79f3f5c5b8989c493d1f1"
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "08913e060b4c988d63b108972986ea15245b05c1",
-                       "branch":  "dev",
-                       "version":  "0.1.9.108",
-                       "lifetimeBuild":  535,
-                       "id":  "b078c5d6ec6758fb3b0d",
-                       "staged":  "2026-12-20T11:11:56.758Z",
-                       "downloads":  [
-                                         "installer",
-                                         "zip"
-                                     ],
-                       "milestone":  "Bellhaven · Guild trails and lanterns",
-                       "whereToLook":  "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days.",
-                       "downloadRepo":  "Bellworn-Dev",
-                       "downloadTag":  "dev-0.1.9.108-535-b078c5d6ec",
-                       "downloadVersion":  "0.1.9.108 #535",
-                       "installerBytes":  636414553,
-                       "installerSha256":  "b6706bbbcfa9197288f898e99944a5d14356bcc6b3e7aee8cdf86cb853efe8b7",
-                       "zipBytes":  601572180,
-                       "zipSha256":  "afaf00190e8472c6e46b630336f493ab040bdfda35340604e5227b8516c0dcc6"
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "49deef32c6036bd0cd48c5b4af7136525db377bb",
-                       "branch":  "dev",
-                       "version":  "0.1.9.107",
-                       "lifetimeBuild":  534,
-                       "id":  "27b8cfe2752f8931b746",
-                       "staged":  "2026-12-20T10:49:26.102Z",
-                       "downloads":  [
-                                         "installer",
-                                         "zip"
-                                     ],
-                       "milestone":  "Bellhaven · Lodgings and craft",
-                       "whereToLook":  "Claim your room at the guild, put a book on the shelf and try the writing desk. Watch your mana before a long session.",
-                       "downloadRepo":  "Bellworn-Dev",
-                       "downloadTag":  "dev-0.1.9.107-534-27b8cfe275",
-                       "downloadVersion":  "0.1.9.107 #534",
-                       "installerBytes":  636400079,
-                       "installerSha256":  "37414fbb2c0e5e68585b445a74f27c3c4e02e2872e986cb818680b5e8c959308",
-                       "zipBytes":  601544745,
-                       "zipSha256":  "6252ae794dc94dcb888e7148161e1aade7c792a0c9c3fb07cddb7756b54ae38b"
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "71d57b399f32fee564228601d27958bded137dc8",
-                       "branch":  "dev",
-                       "version":  "0.1.9.106",
-                       "lifetimeBuild":  533,
-                       "id":  "d799ef817106febadc2c",
-                       "staged":  "2026-12-20T10:10:18.208Z",
-                       "downloads":  [
-
-                                     ],
-                       "milestone":  "Bellhaven · Company orders",
-                       "whereToLook":  "Start in a spare slot for the new streets. Your first quest stays optional. Look for the captain by the map table after signing a patrol."
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "5e3ad090bfd82aeb5af1e47c49bdf2e1170a6673",
-                       "branch":  "dev",
-                       "version":  "0.1.9.104",
-                       "lifetimeBuild":  531,
-                       "id":  "77c0a5204b5474f7cc47",
-                       "staged":  "2026-12-20T09:36:34.251Z",
-                       "downloads":  [
-
-                                     ],
-                       "milestone":  "Bellhaven · the roads are open",
-                       "whereToLook":  "Leave town from the start. Free maps are on the guild’s left table and at the inn. Settings includes four zoom levels."
-                   },
-                   {
-                       "channel":  "dev",
-                       "source":  "a1decd7a2e4ea91a6c7523b1a5356140920c48fa",
-                       "branch":  "feature/bellhaven-lit-hall",
-                       "version":  "0.1.9.102",
-                       "lifetimeBuild":  529,
-                       "id":  "a18f160cbda96fce0ca2",
-                       "milestone":  "Bellhaven streets and guild playtest",
-                       "staged":  "2026-12-20T07:58:11.995Z",
-                       "downloadRepo":  "Bellworn-Dev",
-                       "downloadTag":  "dev-0.1.9.102-529-a18f160cbd",
-                       "downloads":  [
-                                         "installer",
-                                         "zip"
-                                     ],
-                       "downloadVersion":  "0.1.9.102 #529",
-                       "installerBytes":  634641206,
-                       "installerSha256":  "93a0495c3da4f95c51942a697104420cf70724a546a91e39687e34c4253c792b",
-                       "zipBytes":  599048827,
-                       "zipSha256":  "c026b5b654f3ccea1354fd1207d6f5f5af06eb23c12588d1361fd0eb02a1002d",
-                       "whereToLook":  "Use a new slot on this older build. If a journey looks unavailable, keep it and open it in the latest build."
-                   }
-               ]
+  "builds": [
+    {
+      "channel": "dev",
+      "source": "1697b46a8b61703e83ef7ae8ff9a578a93f84d9c",
+      "branch": "dev",
+      "version": "0.1.9.137",
+      "lifetimeBuild": 564,
+      "id": "292a914003ab19a6fd8d",
+      "staged": "2026-12-22T01:48:02.791Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
+      "source": "d21ad9d421b069b4a7b9f61aed624dd2e58d1394",
+      "branch": "dev",
+      "version": "0.1.9.128",
+      "lifetimeBuild": 555,
+      "id": "bca078647cae57a78ba7",
+      "staged": "2026-12-21T18:32:40.128Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Adventurer interaction fix & procedural adventurer generation",
+      "whereToLook": "Talk to adventurers in the Guild Hall or Inn (no WebGL crash), browse paginated town adventurers (15 per hub) and companies (10-14 per hub), and see dialog responses routed cleanly to speech."
+    },
+    {
+      "channel": "dev",
+      "source": "b164fe74cfb82af8e90c3f9b781252dd01ac4a47",
+      "branch": "dev",
+      "version": "0.1.9.127",
+      "lifetimeBuild": 554,
+      "id": "e3e76a88b7721641f37c",
+      "staged": "2026-12-21T18:27:21.441Z",
+      "downloads": [],
+      "milestone": "Bellhaven · WebGL dictionary hotfix, dialog overlap & adventurer fixes",
+      "whereToLook": "Enter Bellhaven, rest at the guild loft, and return to town; includes WebGL StringComparer.Ordinal hotfix, world dialog layout fixes, and adventurer interaction fixes."
+    },
+    {
+      "channel": "dev",
+      "source": "f00eca500b5656fa249d7607af0c0a479043a3b5",
+      "branch": "dev",
+      "version": "0.1.9.111",
+      "lifetimeBuild": 538,
+      "id": "dcc6ca76f99a906febbf",
+      "staged": "2026-12-20T19:05:35.771Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Guild signs and care",
+      "whereToLook": "Find the guild and infirmary at the top of the local map. Follow the party marker to the left table, then travel with the company."
+    },
+    {
+      "channel": "dev",
+      "source": "75727292fa302ab4ba1038d9e340a1e0e1f1588e",
+      "branch": "dev",
+      "version": "0.1.9.110",
+      "lifetimeBuild": 537,
+      "id": "56d2bc424bc1b1eb932e",
+      "staged": "2026-12-20T18:47:28.158Z",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "milestone": "Bellhaven · Infirmaries and safer rest",
+      "whereToLook": "Follow Meet your party under Journal and Contracts. Find the healer at the jade cross in the inn. Press M to cycle map views. Look for Dialogue history in the character menu.",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.110-537-56d2bc424b",
+      "downloadVersion": "0.1.9.110 #537",
+      "installerBytes": 636434016,
+      "installerSha256": "407734e1d2f09b2459f8f618af4a56d5ef325fdf595f493839a5f1db27c8bccf",
+      "zipBytes": 601585132,
+      "zipSha256": "cbb43e8d80706a42e471e81aaa2f9eb439379aba430b19f6205d6ddaada47c0f"
+    },
+    {
+      "channel": "dev",
+      "source": "cfc4c6a43ec921a473e6ff9eefe923122080571d",
+      "branch": "dev",
+      "version": "0.1.9.109",
+      "lifetimeBuild": 536,
+      "id": "10867f9d2439a9c1b913",
+      "staged": "2026-12-20T11:30:54.701Z",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "milestone": "Bellhaven · A place by the fire",
+      "whereToLook": "Find a willing neighbor at a celebration. When it rains, look inside the inn. Try Enchanting at your writing desk.",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.109-536-10867f9d24",
+      "downloadVersion": "0.1.9.109 #536",
+      "installerBytes": 636417428,
+      "installerSha256": "dd4aee5fd9bb85a91908c637e606e3eaee64edf7c6174ddb47293fdae5dca2aa",
+      "zipBytes": 601577899,
+      "zipSha256": "ce19ccdfdad30173251528b85fc34ffd727903bc27e79f3f5c5b8989c493d1f1"
+    },
+    {
+      "channel": "dev",
+      "source": "08913e060b4c988d63b108972986ea15245b05c1",
+      "branch": "dev",
+      "version": "0.1.9.108",
+      "lifetimeBuild": 535,
+      "id": "b078c5d6ec6758fb3b0d",
+      "staged": "2026-12-20T11:11:56.758Z",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "milestone": "Bellhaven · Guild trails and lanterns",
+      "whereToLook": "Look for the guild fliers, talk with your party and follow a working company past the gate. The streets change with weather and feast days.",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.108-535-b078c5d6ec",
+      "downloadVersion": "0.1.9.108 #535",
+      "installerBytes": 636414553,
+      "installerSha256": "b6706bbbcfa9197288f898e99944a5d14356bcc6b3e7aee8cdf86cb853efe8b7",
+      "zipBytes": 601572180,
+      "zipSha256": "afaf00190e8472c6e46b630336f493ab040bdfda35340604e5227b8516c0dcc6"
+    },
+    {
+      "channel": "dev",
+      "source": "49deef32c6036bd0cd48c5b4af7136525db377bb",
+      "branch": "dev",
+      "version": "0.1.9.107",
+      "lifetimeBuild": 534,
+      "id": "27b8cfe2752f8931b746",
+      "staged": "2026-12-20T10:49:26.102Z",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "milestone": "Bellhaven · Lodgings and craft",
+      "whereToLook": "Claim your room at the guild, put a book on the shelf and try the writing desk. Watch your mana before a long session.",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.107-534-27b8cfe275",
+      "downloadVersion": "0.1.9.107 #534",
+      "installerBytes": 636400079,
+      "installerSha256": "37414fbb2c0e5e68585b445a74f27c3c4e02e2872e986cb818680b5e8c959308",
+      "zipBytes": 601544745,
+      "zipSha256": "6252ae794dc94dcb888e7148161e1aade7c792a0c9c3fb07cddb7756b54ae38b"
+    },
+    {
+      "channel": "dev",
+      "source": "71d57b399f32fee564228601d27958bded137dc8",
+      "branch": "dev",
+      "version": "0.1.9.106",
+      "lifetimeBuild": 533,
+      "id": "d799ef817106febadc2c",
+      "staged": "2026-12-20T10:10:18.208Z",
+      "downloads": [],
+      "milestone": "Bellhaven · Company orders",
+      "whereToLook": "Start in a spare slot for the new streets. Your first quest stays optional. Look for the captain by the map table after signing a patrol."
+    },
+    {
+      "channel": "dev",
+      "source": "5e3ad090bfd82aeb5af1e47c49bdf2e1170a6673",
+      "branch": "dev",
+      "version": "0.1.9.104",
+      "lifetimeBuild": 531,
+      "id": "77c0a5204b5474f7cc47",
+      "staged": "2026-12-20T09:36:34.251Z",
+      "downloads": [],
+      "milestone": "Bellhaven · the roads are open",
+      "whereToLook": "Leave town from the start. Free maps are on the guild’s left table and at the inn. Settings includes four zoom levels."
+    },
+    {
+      "channel": "dev",
+      "source": "a1decd7a2e4ea91a6c7523b1a5356140920c48fa",
+      "branch": "feature/bellhaven-lit-hall",
+      "version": "0.1.9.102",
+      "lifetimeBuild": 529,
+      "id": "a18f160cbda96fce0ca2",
+      "milestone": "Bellhaven streets and guild playtest",
+      "staged": "2026-12-20T07:58:11.995Z",
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.9.102-529-a18f160cbd",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "downloadVersion": "0.1.9.102 #529",
+      "installerBytes": 634641206,
+      "installerSha256": "93a0495c3da4f95c51942a697104420cf70724a546a91e39687e34c4253c792b",
+      "zipBytes": 599048827,
+      "zipSha256": "c026b5b654f3ccea1354fd1207d6f5f5af06eb23c12588d1361fd0eb02a1002d",
+      "whereToLook": "Use a new slot on this older build. If a journey looks unavailable, keep it and open it in the latest build."
+    }
+  ]
 }
