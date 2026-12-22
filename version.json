@@ -1,11 +1,10 @@
 {
   "channel": "dev",
-  "source": "035a39a98e947b060e8e27d2fad2aad37e2c4aea",
+  "source": "6af72060a46df79878b7009710e30167edf92fd4",
   "branch": "dev",
-  "version": "0.1.9.162",
-  "lifetimeBuild": 589,
-  "id": "b5ea5b3f06cbe9d44119",
-  "staged": "2026-12-22T15:01:37.071Z",
-  "downloads": [],
-  "whereToLook": "New game: meet the company at the map table, walk out together and take the bread cart back from a wolf pack."
+  "version": "0.1.9.166",
+  "lifetimeBuild": 593,
+  "id": "05c54cb1912b11242316",
+  "staged": "2026-12-22T15:42:07.783Z",
+  "downloads": []
 }
