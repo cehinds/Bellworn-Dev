@@ -1,0 +1,118 @@
+{
+  "loader": "Web.loader.js",
+  "framework": "Web.framework.js.unityweb",
+  "wasm": "Web.wasm.unityweb",
+  "version": "0.1.9.157",
+  "lifetimeBuild": 584,
+  "data": "Web.data.unityweb",
+  "dataBytes": 273483251,
+  "parts": [
+    "Web.data.unityweb.000.bin",
+    "Web.data.unityweb.001.bin",
+    "Web.data.unityweb.002.bin",
+    "Web.data.unityweb.003.bin",
+    "Web.data.unityweb.004.bin",
+    "Web.data.unityweb.005.bin",
+    "Web.data.unityweb.006.bin",
+    "Web.data.unityweb.007.bin",
+    "Web.data.unityweb.008.bin",
+    "Web.data.unityweb.009.bin",
+    "Web.data.unityweb.010.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    21825011
+  ],
+  "partSha256": [
+    "773b6b6b8f8063fbf350a72e5cef0cc1d3ab79a9a97a59bb6534aff61e744cbb",
+    "3fc148d55afd9ce43073cc4e161022d01e3f047f4f9a8e5bca278262e12282f4",
+    "940a435206b97264ec3213144625440ed7cbc1b5c47576176855394fb523142a",
+    "d3da79bd30b380a74421517a9a65313c2a676cbc29d495faf879e58731b07c53",
+    "59f7a9a570c507be090aa521a2bd84b8f4899daf73781797464ccefc14a652c8",
+    "212412318d119114fe9fb448b0dc0521d76a39de9f30ea6329153e2e60dfe5f1",
+    "ab47aefc40c20d8b2c515f0cc1eac40b9c3211490622c4e43227d66412d14a5b",
+    "a29e595943a2ae13597e10c6a01f0b0169a995a3771c5fb2b73ee2ea2248c04f",
+    "f0d2b133bb9acbfd946af2f201841d767e6c5b77720bcacadfbb916878e53ae4",
+    "7d86b995d14e7015e79bc4d2b5a5a442d5f938a6feafc1e54df4de6410d69cd7",
+    "6700699a3b67251b0a6e8c4ec9531285c49eacd0666c82f1babc0ce2843bfcef"
+  ],
+  "id": "3092d3a279590c1d732c",
+  "channel": "dev",
+  "source": "2e1f204673c6af2782d62cc120533c4d583c0fed",
+  "branch": "dev",
+  "staged": "2026-12-22T08:03:06.838Z",
+  "downloads": [],
+  "whereToLook": "The camera is closer. Outside a town press B to build walls, gates, levers and bridges from what you gather. The far country has dungeons and pedlars.",
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "3092d3a279590c1d732c",
+    "rawSha256": "9528edc6c83fb20af2736d5b1e482318b22f5cbc8550ee9d2b60a2e24a3613de",
+    "dataBytes": 273483251,
+    "parts": [
+      {
+        "sha256": "773b6b6b8f8063fbf350a72e5cef0cc1d3ab79a9a97a59bb6534aff61e744cbb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3fc148d55afd9ce43073cc4e161022d01e3f047f4f9a8e5bca278262e12282f4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "940a435206b97264ec3213144625440ed7cbc1b5c47576176855394fb523142a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d3da79bd30b380a74421517a9a65313c2a676cbc29d495faf879e58731b07c53",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "59f7a9a570c507be090aa521a2bd84b8f4899daf73781797464ccefc14a652c8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "212412318d119114fe9fb448b0dc0521d76a39de9f30ea6329153e2e60dfe5f1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ab47aefc40c20d8b2c515f0cc1eac40b9c3211490622c4e43227d66412d14a5b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a29e595943a2ae13597e10c6a01f0b0169a995a3771c5fb2b73ee2ea2248c04f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f0d2b133bb9acbfd946af2f201841d767e6c5b77720bcacadfbb916878e53ae4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7d86b995d14e7015e79bc4d2b5a5a442d5f938a6feafc1e54df4de6410d69cd7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6700699a3b67251b0a6e8c4ec9531285c49eacd0666c82f1babc0ce2843bfcef",
+        "bytes": 21825011,
+        "shared": false
+      }
+    ]
+  }
+}

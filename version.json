@@ -1,10 +1,11 @@
 {
   "channel": "dev",
-  "source": "e9a924fcc34db8b876729cf38e5abbe236639ce8",
+  "source": "2e1f204673c6af2782d62cc120533c4d583c0fed",
   "branch": "dev",
-  "version": "0.1.9.155",
-  "lifetimeBuild": 582,
-  "id": "78fb0d63e9706b483b29",
-  "staged": "2026-12-22T07:17:38.549Z",
-  "downloads": []
+  "version": "0.1.9.157",
+  "lifetimeBuild": 584,
+  "id": "3092d3a279590c1d732c",
+  "staged": "2026-12-22T08:03:06.838Z",
+  "downloads": [],
+  "whereToLook": "The camera is closer. Outside a town press B to build walls, gates, levers and bridges from what you gather. The far country has dungeons and pedlars."
 }
