@@ -1,0 +1,117 @@
+{
+  "loader": "next41.loader.js",
+  "framework": "next41.framework.js.unityweb",
+  "wasm": "next41.wasm.unityweb",
+  "version": "0.1.10.252",
+  "lifetimeBuild": 1041,
+  "data": "next41.data.unityweb",
+  "dataBytes": 266555576,
+  "parts": [
+    "next41.data.unityweb.000.bin",
+    "next41.data.unityweb.001.bin",
+    "next41.data.unityweb.002.bin",
+    "next41.data.unityweb.003.bin",
+    "next41.data.unityweb.004.bin",
+    "next41.data.unityweb.005.bin",
+    "next41.data.unityweb.006.bin",
+    "next41.data.unityweb.007.bin",
+    "next41.data.unityweb.008.bin",
+    "next41.data.unityweb.009.bin",
+    "next41.data.unityweb.010.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    14897336
+  ],
+  "partSha256": [
+    "aa259ab69394599d78a2583204e3aa22dcb5a1524d9b86c3339575d9145c4c47",
+    "5bae5af30ca963ef5fdd3e1d6f4a4379336b82900a692763ac75ada4d264c9b4",
+    "a222b15a93b9f671b8207ef74d234029a9d53b8dca1ea4da9a5468a74ed5a632",
+    "d0efa4a92fd2367c40334d4ec3185924236e860e30b085e54f3949fb4b5a74fe",
+    "5f767c40d3ab43b320439c61c7312babf11db9bec330e0ac126c23aaf287a65f",
+    "aee703e3e5a621c6ad07bda79d66d927fe82a053600678537a3b4a19bef0ddb0",
+    "7d67426f11da1a7bb5a274d96e8f4b913b854bdcbec9c648e760903fe3918f3e",
+    "07c67d17930f0a510e6cfc14165833210c49f957e5bf22d5673e6284a9d0ee45",
+    "258b4b685783ce6210fb1eca337f0fd1ee6e80502f7a67ec9fd1a16379ec08f5",
+    "3f006aeeeea5a9960a5702e4336516f8c1ce38e5cce92d92cade9310f77cdf78",
+    "6c69f20d951921b89730f496645e25f7fece8496aac6db635808cfd8514cd3a0"
+  ],
+  "id": "7053a24030efc6c0fe02",
+  "channel": "dev",
+  "source": "ad6af92da5f4128e792c8816435b62193355b686",
+  "branch": "dev",
+  "staged": "2026-12-23T06:39:49.997Z",
+  "downloads": [],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "7053a24030efc6c0fe02",
+    "rawSha256": "7822a699001611205b3d7f9cd8890ed022df06c35cab729d98e098834b7464cf",
+    "dataBytes": 266555576,
+    "parts": [
+      {
+        "sha256": "aa259ab69394599d78a2583204e3aa22dcb5a1524d9b86c3339575d9145c4c47",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5bae5af30ca963ef5fdd3e1d6f4a4379336b82900a692763ac75ada4d264c9b4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a222b15a93b9f671b8207ef74d234029a9d53b8dca1ea4da9a5468a74ed5a632",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d0efa4a92fd2367c40334d4ec3185924236e860e30b085e54f3949fb4b5a74fe",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5f767c40d3ab43b320439c61c7312babf11db9bec330e0ac126c23aaf287a65f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aee703e3e5a621c6ad07bda79d66d927fe82a053600678537a3b4a19bef0ddb0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7d67426f11da1a7bb5a274d96e8f4b913b854bdcbec9c648e760903fe3918f3e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "07c67d17930f0a510e6cfc14165833210c49f957e5bf22d5673e6284a9d0ee45",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "258b4b685783ce6210fb1eca337f0fd1ee6e80502f7a67ec9fd1a16379ec08f5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3f006aeeeea5a9960a5702e4336516f8c1ce38e5cce92d92cade9310f77cdf78",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6c69f20d951921b89730f496645e25f7fece8496aac6db635808cfd8514cd3a0",
+        "bytes": 14897336,
+        "shared": false
+      }
+    ]
+  }
+}
