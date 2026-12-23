@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "454a55a3c25faf286cc522a04d540f603de5cc84",
+      "branch": "HEAD",
+      "version": "0.1.10.333",
+      "lifetimeBuild": 1122,
+      "id": "12730e0e3f7994d9f6e5",
+      "staged": "2026-12-23T15:36:17.234Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "d39036de2c059520254723ad75b4054c2131e3b3",
       "branch": "HEAD",
       "version": "0.1.10.331",
