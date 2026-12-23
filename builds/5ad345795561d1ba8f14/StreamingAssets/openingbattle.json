@@ -1,0 +1,39 @@
+{
+  "place": "The hill above the city",
+  "arena": "HM-ENV-04",
+  "hero": "reaver",
+  "kit": "greatsword",
+  "weapon": "wLastEmber",
+  "name": "Halvard",
+  "health": 50, "stamina": 3, "mana": 3, "manaPerTurn": 1, "hand": 5, "level": 8,
+  "dress": {
+    "wears": "Torso_Vanguard Shoulders_Plate Legs_Greaves Boots_Plate Gloves_Plate Hat_Helm Cloak_Ragged",
+    "cloth": "#5a1612", "accent": "#5a1612", "leather": "#4a2f22", "trim": "#a8874c", "metal": "#8f9196", "boots": "#5d5f63"
+  },
+  "friends": [
+    { "id": "opening.wren", "name": "Wren", "role": "Rogue", "visual": "rogue", "kit": "twinDaggers", "weapon": "wTwinMoons", "health": 48,
+      "dress": { "wears": "Torso_Strider Legs_Fitted Boots_Tall Gloves_Leather Shoulders_Lone Cloak_Half", "cloth": "#2f3b34", "accent": "#2a2f33", "leather": "#3d2a20", "trim": "#b08a4a", "metal": "#8a8780", "boots": "#241b16" } },
+    { "id": "opening.osme", "name": "Osme", "role": "Starseer", "visual": "starseer", "kit": "stave", "weapon": "wCloudPiercer", "health": 44,
+      "dress": { "wears": "Torso_Robe Boots_Shoes Collar_Band Cloak_Mantle Hat_Circlet", "cloth": "#2f3f66", "accent": "#2b3a63", "leather": "#3f3029", "trim": "#d0ae62", "metal": "#b9b2a0", "boots": "#33281f" } }
+  ],
+  "deck": [
+    { "id": "opening_ember1", "name": "Ember Cleave", "art": "gorefireSlash", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 9, "burn": 2, "tags": ["steel", "recipe:strike", "school:martial", "damage:slashing"] },
+    { "id": "opening_ember2", "name": "Ember Cleave", "art": "gorefireSlash", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 9, "burn": 2, "tags": ["steel", "recipe:strike", "school:martial", "damage:slashing"] },
+    { "id": "opening_strike", "name": "Long Cut", "art": "strike", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 11, "tags": ["steel", "recipe:strike", "school:martial", "damage:slashing"] },
+    { "id": "opening_wall1", "name": "Hold the Hill", "art": "guardCounter", "clip": "block", "stance": "Guard", "sp": 1, "block": 12, "tags": ["steel", "recipe:guard", "school:martial"] },
+    { "id": "opening_wall2", "name": "Hold the Hill", "art": "guardCounter", "clip": "block", "stance": "Guard", "sp": 1, "block": 12, "tags": ["steel", "recipe:guard", "school:martial"] },
+    { "id": "opening_arc", "name": "Wide Arc", "art": "kilnCleave", "clip": "attack", "stance": "Attack", "sp": 2, "hit": 12, "all": true, "tags": ["steel", "recipe:strike", "school:martial", "damage:slashing"] },
+    { "id": "opening_fall", "name": "Mountain Fall", "art": "kilnCleave", "clip": "smash", "stance": "Smash", "sp": 2, "hit": 24, "tags": ["steel", "recipe:smash", "school:martial", "damage:blunt"] },
+    { "id": "opening_storm", "name": "Stormcall", "art": "starSlicer", "clip": "attack", "stance": "Attack", "mp": 1, "hit": 10, "all": true, "element": "Storm", "tags": ["storm", "attack"] },
+    { "id": "opening_frost", "name": "Pale Winter", "art": "frostNova", "clip": "cast", "stance": "Guard", "mp": 1, "block": 10, "chill": 3, "element": "Frost", "tags": ["frost", "ward"] }
+  ],
+  "waves": [
+    { "hpPercent": 190, "damagePercent": 280, "cast": [ { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim" }, { "foe": "wanderingSoldier", "name": "Grey Knight" }, { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim" } ] },
+    { "hpPercent": 300, "damagePercent": 300, "breath": 0, "cast": [ { "foe": "fellWarden", "name": "Grey Knight", "health": 70 }, { "foe": "charredColossus", "name": "The Burnt Giant", "size": 1.7, "leads": true, "health": 250 }, { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim", "health": 60 }, { "foe": "fellWarden", "name": "Grey Knight", "health": 70 } ] }
+  ],
+  "arrive": "Something is coming up the hill.",
+  "comes": "The hill shakes. Something is climbing over the edge.",
+  "won": "They held the hill until morning. By then nobody in the city could say who they were.",
+  "lost": "The hill was grey by morning. Nobody in the city could say who had stood there.",
+  "again": "You have stood on this hill before."
+}
