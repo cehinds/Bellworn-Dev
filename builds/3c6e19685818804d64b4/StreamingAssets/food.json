@@ -1,0 +1,82 @@
+{
+  "about": "What the hero eats and what it does to a body over the months (Combat/Physique.cs, Docs/Food.md). weight: how much work a dish asks for afterwards. Never shown.",
+  "rules": {
+    "easyWork": 200, "hardWork": 900, "richDay": 250, "marchPerMinute": 4,
+    "mostADay": 7, "backADay": 3, "bedADay": 4, "full": 1000, "from": 300, "clear": 650,
+    "breathHeavy": 40, "breathThin": 15, "tireHeavy": 12, "tireThin": 5, "slowHeavy": 7, "slowThin": 4,
+    "standHeavy": 25, "standThin": 15, "shoveHeavy": 3, "shoveThin": 2,
+    "illHeavy": 40, "illThin": 60, "bedHeavy": 15, "bedThin": 25,
+    "mightEases": 9, "mightMost": 63, "gearPercent": 2, "gearMost": 45,
+    "aleWeight": 90, "sandwichPrice": 5, "sandwichHeals": 60, "sandwichWeight": 700, "sandwichesCarried": 2, "feastPrice": 8,
+    "folkWeek": 7, "folkStep": 20, "folkOwn": 420, "folkHunger": 6, "notice": 12
+  },
+  "dishes": [
+    { "id": "stew", "weight": 250, "heals": 15, "look": "It would keep you going until evening." },
+    { "id": "pie", "weight": 300, "heals": 10, "look": "Mostly berries. Not entirely." },
+    { "id": "broth", "weight": 0, "heals": 10, "look": "Light. You could walk straight after." },
+    { "id": "tea", "weight": 0, "heals": 0, "look": "It warms the hands more than the belly." }
+  ],
+  "feasts": [
+    { "id": "lamb", "name": "Lamb and butter dumplings", "stat": 2, "weight": 850, "heals": 70, "look": "Heavy. It wants a long day after it.", "said": "You stop talking somewhere around the third dumpling. When you look up, things hurt less." },
+    { "id": "cream", "name": "Pancakes with cream and honey", "stat": 1, "weight": 800, "heals": 65, "look": "It looks light. It isn’t.", "said": "They keep bringing them, and you keep saying it’s the last. You feel a good deal better." },
+    { "id": "pork", "name": "Roast pork with the crackling on", "stat": 0, "weight": 950, "heals": 75, "look": "Heavy, for a day with some digging in it.", "said": "It takes a while, and nobody hurries you. You get up slowly, and nearly whole." },
+    { "id": "pudding", "name": "Goose, and the pudding boiled with it", "stat": 2, "weight": 1000, "heals": 80, "look": "Winter food. It’s meant for people who chop wood.", "said": "The window has steamed over by the time you’re done. You can’t feel the cold any more, or much of anything else." }
+  ],
+  "fullness": {
+    "most": 1000, "start": 560, "perHour": 22, "asleepPercent": 40,
+    "hungry": 180, "starved": 40, "stuffed": 880, "satisfied": 420, "breakfast": 480,
+    "hungryTire": 15, "hungryMend": 20, "hungryBreath": 12, "stuffedBreath": 25, "stuffedSlow": 4,
+    "longAfter": 6, "longTire": 25, "holdFrom": 230, "holdMinutes": 60, "holdMost": 480, "holdPercent": 45,
+    "kindMinutes": 360, "teaches": 30, "mends": 35, "mana": 30, "warm": 40,
+    "ration": 240, "mug": 30, "supper": 300, "companyHold": 10, "usualFrom": 3
+  },
+  "kinds": [
+    { "id": "hearty", "good": "Good before hard work or a day of drill." },
+    { "id": "broth", "good": "Good when something still hurts." },
+    { "id": "bright", "good": "Good for study, and for magic." }
+  ],
+  "fills": [
+    { "id": "stew", "kind": "hearty", "fills": 360, "hot": true },
+    { "id": "pie", "kind": "bright", "fills": 260 },
+    { "id": "broth", "kind": "broth", "fills": 230, "hot": true },
+    { "id": "tea", "kind": "bright", "fills": 30, "hot": true },
+    { "id": "sandwich", "kind": "hearty", "fills": 420 },
+    { "id": "lamb", "kind": "hearty", "fills": 520, "hot": true },
+    { "id": "cream", "kind": "broth", "fills": 480 },
+    { "id": "pork", "kind": "hearty", "fills": 540, "hot": true },
+    { "id": "pudding", "kind": "hearty", "fills": 560, "hot": true }
+  ],
+  "after": {
+    "warm": "Keeps the cold out.",
+    "justRight": ["That was just what you wanted.", "You scrape the plate clean and feel like yourself again.", "Exactly right. You sit for a moment and enjoy it.", "You hadn’t known how much you needed that."],
+    "tooFull": ["That was a spoonful too many. Perhaps five.", "You undo a button. Nobody saw.", "You’d like to lie down now, please.", "You are very full, and it was worth it."],
+    "hungry": ["Your stomach growls. It has a point.", "You catch yourself thinking about bread.", "It’s been a while since you ate."],
+    "starved": ["You’re light-headed with hunger. Anything would do.", "Even the grass has begun to look like salad."]
+  },
+  "trades": [
+    { "role": "Merchant", "lean": 260 }, { "role": "Steward", "lean": 180 }, { "role": "Archivist", "lean": 60 },
+    { "role": "Artisan", "lean": 60 }, { "role": "Warden", "lean": 0 }, { "role": "Arcanist", "lean": -80 }, { "role": "Pathfinder", "lean": -160 }
+  ],
+  "sandwich": { "name": "Ferryman’s sandwich", "look": "Half a loaf, bacon, cheese, and the other half of the loaf. Made for people who row.", "eaten": "It takes both hands. By the end of it you feel almost new, and in no mood to run.", "full": "You couldn’t. Not on top of the last one.", "fine": "Nothing hurts. It will keep." },
+  "words": [
+    { "at": 3, "word": "Heavyset" }, { "at": 1, "word": "Sturdy" }, { "at": 0, "word": "" }, { "at": -1, "word": "Lean" }, { "at": -3, "word": "Gaunt" }
+  ],
+  "mornings": [
+    { "to": 1, "up": true, "text": "Your belt sits a hole further out this morning. The floorboards have noticed as well." },
+    { "to": 3, "up": true, "text": "You sit down to pull your boots on now. It’s warmer in here than it used to be, too." },
+    { "to": 1, "up": false, "text": "Your belt goes back a hole. You look for the other hole, and it’s behind you." },
+    { "to": 0, "up": false, "text": "Your shirt hangs straight again. You’d forgotten how it was meant to hang." },
+    { "to": 0, "up": true, "text": "You’ve stopped feeling the bench through your trousers." },
+    { "to": -1, "up": false, "text": "You cut a new hole in your belt with the bread knife. You’ve been quick lately, and always a little cold." },
+    { "to": -3, "up": false, "text": "Your rings turn by themselves. Somebody ought to put a plate in front of you, and it had better be you." },
+    { "to": -1, "up": true, "text": "The new hole in your belt is one too many again." }
+  ],
+  "hails": [
+    { "id": "f01", "event": "sturdy", "priority": 1, "known": "met,familiar", "regard": "warm,friend", "text": "You look well. You look as if somebody has been feeding you." },
+    { "id": "f02", "event": "sturdy", "priority": 1, "known": "met,familiar", "text": "I’d not like to try and get past you in a doorway." },
+    { "id": "f03", "event": "sturdy", "priority": 1, "regard": "warm,friend", "text": "Stand there a moment, would you? You keep the wind off." },
+    { "id": "f04", "event": "lean", "priority": 1, "known": "met,familiar", "regard": "warm,friend", "text": "Have you eaten? No, I mean today." },
+    { "id": "f05", "event": "lean", "priority": 1, "known": "met,familiar", "text": "You’ve got quick. I didn’t hear you come at all." },
+    { "id": "f06", "event": "lean", "priority": 1, "regard": "warm,friend", "text": "Take this apple. Don’t argue, I have a tree." }
+  ]
+}
