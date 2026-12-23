@@ -1,0 +1,117 @@
+{
+  "loader": "tri1134.loader.js",
+  "framework": "tri1134.framework.js.unityweb",
+  "wasm": "tri1134.wasm.unityweb",
+  "version": "0.1.10.345",
+  "lifetimeBuild": 1134,
+  "data": "tri1134.data.unityweb",
+  "dataBytes": 272304519,
+  "parts": [
+    "tri1134.data.unityweb.000.bin",
+    "tri1134.data.unityweb.001.bin",
+    "tri1134.data.unityweb.002.bin",
+    "tri1134.data.unityweb.003.bin",
+    "tri1134.data.unityweb.004.bin",
+    "tri1134.data.unityweb.005.bin",
+    "tri1134.data.unityweb.006.bin",
+    "tri1134.data.unityweb.007.bin",
+    "tri1134.data.unityweb.008.bin",
+    "tri1134.data.unityweb.009.bin",
+    "tri1134.data.unityweb.010.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    20646279
+  ],
+  "partSha256": [
+    "72b2023ce2c13163fd0f962a1128508777469cfa2844a57abb3524d28c0995a9",
+    "c272670315bf21836988d18450719967da0cd65a60989024fd6df347977db914",
+    "b0d446938f8262595e43c96d8f9280b9bad4ddf3bab69db3b2470d6d0d1a6fbf",
+    "5154b1a560078b7135aee8e42da99b948a9ffbf1fd3565f8fe31faf72b0d6c98",
+    "ef5ce952371d0b91df0edaae29ecd7c17c41a8171b58e357c75cb4d2e5a281b2",
+    "434606a62468d87f67f0ec3beb2dbac340e9d3329e5285d31faac477d5601e4b",
+    "5c37b6965f9458dbf5718440035f4a975d0180e4e65a6c483320dc1581ccaf21",
+    "a3234490f380f02b867c516e4b0bb138244e9d55d534a91b2cfc9a132d7925ae",
+    "462f61095ec5b1e40a0a229877f183b2844a5325fba289032fff3a2ab294a40d",
+    "821330c6186741f240633c78e9f20dd99d5e7cfeb0e5109b1243b119ed775ea0",
+    "79025e4dcc6153e4a74f9b119d21ac3a557dc6ffa2266c2a7fbd21907bbe3a1d"
+  ],
+  "id": "eef2ae981acbe04c989c",
+  "channel": "dev",
+  "source": "bbb261ed83bc3bdf48c18eda35bc5e374debe93f",
+  "branch": "HEAD",
+  "staged": "2026-12-23T18:05:55.022Z",
+  "downloads": [],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "eef2ae981acbe04c989c",
+    "rawSha256": "40bf4cda619fda708bdedd8d50dbcb24856199a9900b692f962d52c53c720648",
+    "dataBytes": 272304519,
+    "parts": [
+      {
+        "sha256": "72b2023ce2c13163fd0f962a1128508777469cfa2844a57abb3524d28c0995a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c272670315bf21836988d18450719967da0cd65a60989024fd6df347977db914",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b0d446938f8262595e43c96d8f9280b9bad4ddf3bab69db3b2470d6d0d1a6fbf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5154b1a560078b7135aee8e42da99b948a9ffbf1fd3565f8fe31faf72b0d6c98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ef5ce952371d0b91df0edaae29ecd7c17c41a8171b58e357c75cb4d2e5a281b2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "434606a62468d87f67f0ec3beb2dbac340e9d3329e5285d31faac477d5601e4b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5c37b6965f9458dbf5718440035f4a975d0180e4e65a6c483320dc1581ccaf21",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a3234490f380f02b867c516e4b0bb138244e9d55d534a91b2cfc9a132d7925ae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "462f61095ec5b1e40a0a229877f183b2844a5325fba289032fff3a2ab294a40d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "821330c6186741f240633c78e9f20dd99d5e7cfeb0e5109b1243b119ed775ea0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "79025e4dcc6153e4a74f9b119d21ac3a557dc6ffa2266c2a7fbd21907bbe3a1d",
+        "bytes": 20646279,
+        "shared": false
+      }
+    ]
+  }
+}
