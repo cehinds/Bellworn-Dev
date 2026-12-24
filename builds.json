@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "035c1e014e642ad348fef038b27f9e15c0bff6e7",
+      "branch": "HEAD",
+      "version": "0.1.10.420",
+      "lifetimeBuild": 1209,
+      "id": "6b6c58d7c792117957a8",
+      "staged": "2026-12-24T22:43:09.645Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "1fee416a92d1c4a3370375b36fb158a5de6c1b68",
       "branch": "HEAD",
       "version": "0.1.10.419",
@@ -68,16 +78,6 @@
       "lifetimeBuild": 1199,
       "id": "f6e84c31851b7abe796d",
       "staged": "2026-12-24T18:24:50.461Z",
-      "downloads": []
-    },
-    {
-      "channel": "dev",
-      "source": "d7bf8c5c935aeb1c16bee8e07dd5dc6beafcb6a6",
-      "branch": "HEAD",
-      "version": "0.1.10.405",
-      "lifetimeBuild": 1194,
-      "id": "b65227332aa6f449fe0c",
-      "staged": "2026-12-24T17:20:53.394Z",
       "downloads": []
     },
     {
