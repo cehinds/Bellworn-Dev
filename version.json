@@ -1,10 +1,10 @@
 {
   "channel": "dev",
-  "source": "d5d7a9b4e48b219bf8c6cff8ce84e5ae03c12d77",
+  "source": "8a448c119018d67d96a0c1a2c2847e32c22cb6b3",
   "branch": "HEAD",
-  "version": "0.1.10.395",
-  "lifetimeBuild": 1184,
-  "id": "c29e1aee4e7d69f30ff7",
-  "staged": "2026-12-24T15:48:44.949Z",
+  "version": "0.1.10.399",
+  "lifetimeBuild": 1188,
+  "id": "3e87731d181b7d060377",
+  "staged": "2026-12-24T16:26:06.329Z",
   "downloads": []
 }
