@@ -1,0 +1,161 @@
+{
+  "about": "Pets that grow with the hero (Combat/Pets.cs, Docs/Pets.md). What they become follows from how they were treated, never from a level. Nothing here is shown as a number. {P} is its name.",
+  "rules": {
+    "firstAfter": 2, "againAfter": 1, "mostRefusals": 3,
+    "hungryHours": 30, "leavesHours": 96, "lostHours": 20, "strokeHours": 6, "limpHours": 30, "tendedHours": 8, "playHours": 8, "lieHours": 12, "stayHours": 12,
+    "fed": 3, "stroked": 1, "rested": 2, "tended": 4, "fought": 2, "felled": 2, "played": 2, "likedPercent": 200,
+    "growsAt": 24, "leastNights": 2, "waitsNights": 2,
+    "closeCall": 25, "scent": 35, "hungryPercent": 70, "levelsPerDamage": 4,
+    "commandRest": 2, "heavyBlow": 25, "hurtBelow": 50, "habitWorth": 30
+  },
+  "habits": [
+    { "id": "own", "name": "“Do as you like.”", "hint": "{P} fights the way {P} is.", "said": "{P} was going to anyway." },
+    { "id": "attack", "name": "“Go for them.”", "hint": "It bites first and thinks later.", "said": "{P} lowers its head and picks one." },
+    { "id": "defend", "name": "“Look after me.”", "hint": "It stays near you and takes the edge off their blows.", "said": "{P} moves in beside your knee." },
+    { "id": "heal", "name": "“See to my wounds.”", "hint": "Whenever you are hurt, it sees to that first.", "said": "{P} sniffs you over, to know where to begin." },
+    { "id": "hinder", "name": "“Wear them down.”", "hint": "It leaves them bleeding and lets time do the rest.", "said": "{P} looks at their legs." }
+  ],
+  "commands": [
+    { "id": "tome", "name": "“To me!”", "act": "shield", "art": "guardCounter", "strength": 100, "text": "{P} steps in front of you and takes what is meant for you" },
+    { "id": "ward", "name": "“To me!”", "act": "guard", "art": "guardCounter", "strength": 200, "text": "{P} hums with all its might. The blow comes in softer" },
+    { "id": "mend", "name": "“Here!”", "act": "mend", "art": "guardCounter", "strength": 150, "text": "{P} rings for you, and it hurts less" },
+    { "id": "now", "name": "“Now!”", "act": "strike", "art": "strike", "strength": 150, "text": "{P} goes for {foe} while it stands open" },
+    { "id": "hold", "name": "“Hold it!”", "act": "hold", "art": "strike", "strength": 100, "delay": 35, "text": "{P} hangs on to {foe} and its blow comes later" }
+  ],
+  "kinds": [
+    {
+      "id": "tollfox", "called": "toll-fox",
+      "names": ["Clapper", "Nettle", "Penny", "Wick", "Bramble", "Tansy", "Rook", "Burr", "Pewter", "Sorrel"],
+      "forms": [
+        {
+          "id": "kit", "look": "tollKit", "called": "toll-fox kit", "back": true, "health": 9, "healthPerLevel": 2, "pace": 95, "draws": -8,
+          "about": "Small enough to sleep in a hood. A splinter of the old bell has grown into its brow.",
+          "moves": [
+            { "id": "kit_nip", "name": "Nip", "art": "strike", "kind": "Attack", "clip": "attack", "element": "Steel", "spCost": 2, "description": "Small teeth, well placed.", "damage": 2 },
+            { "id": "kit_hum", "name": "Hum", "art": "guardCounter", "kind": "Defend", "clip": "cast", "element": "", "spCost": 2, "description": "The note settles you.", "heroBlock": 2 }
+          ]
+        },
+        {
+          "id": "belfry", "look": "tollBelfry", "called": "belfry fox", "health": 24, "healthPerLevel": 5, "pace": 72, "draws": 26, "feels": "magic", "feelsMore": 60,
+          "about": "Broad and slow, with a cracked bell grown round its shoulders. It stands where the blow is going to land. A spell sets the bell ringing from the inside, and that hurts it.",
+          "moves": [
+            { "id": "belfry_stand", "name": "Stand Before", "art": "guardCounter", "kind": "Defend", "clip": "block", "element": "", "spCost": 2, "description": "It puts the bell between you and them.", "heroBlock": 7, "selfBlock": 5 },
+            { "id": "belfry_toll", "name": "Low Toll", "art": "guardCounter", "kind": "Skill", "clip": "cast", "element": "", "spCost": 2, "description": "The note goes through you and leaves you steadier.", "healHero": 4, "selfBlock": 3 },
+            { "id": "belfry_shoulder", "name": "Bell Shoulder", "art": "strike", "kind": "Smash", "clip": "attack", "element": "Steel", "spCost": 2, "description": "All of its weight, and the bell’s.", "damage": 6 }
+          ]
+        },
+        {
+          "id": "dusk", "look": "tollDusk", "called": "dusk fox", "health": 13, "healthPerLevel": 3, "pace": 138, "draws": -4, "bolts": 40,
+          "about": "Lean and black, with blades of bronze along its back. It is there before you have drawn. It guards nobody, and a bad wound sends it running.",
+          "moves": [
+            { "id": "dusk_blades", "name": "Bronze Blades", "art": "strike", "kind": "Attack", "clip": "attack", "element": "Steel", "spCost": 2, "description": "Past them, and they are bleeding.", "damage": 8, "bleed": 2 },
+            { "id": "dusk_run", "name": "Run Them Through", "art": "strike", "kind": "Attack", "clip": "attack", "element": "Fire", "spCost": 2, "description": "Down the whole line, sparks behind it.", "damage": 4, "allFoes": true }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "form": "belfry", "leaning": "close",
+          "signs": [
+            "{P} hums lower than it used to. You feel it in your teeth before you hear it.",
+            "The splinter in {P}’s brow is warm tonight, and something green and hard is growing under the fur at its shoulders.",
+            "{P} leans against your leg. Something in it rings, once, like a bell under water."
+          ],
+          "word": "steps between, and a bell rings",
+          "fight": "The blow was meant for you. {P} took it, and what stands there now has a bell round its shoulders.",
+          "night": "In the night a bell rang once, close by. You wake against a flank broad as a door. It opens one eye, and it is still {P}."
+        },
+        {
+          "form": "dusk", "leaning": "wild",
+          "signs": [
+            "{P} came back late, with burrs in its coat and its eyes too bright.",
+            "The bronze in {P}’s brow has cracked along its length. The edge cuts your thumb.",
+            "Sparks jump from {P}’s back when it runs. It has stopped humming. It listens now."
+          ],
+          "word": "smells blood, and the bronze breaks out",
+          "fight": "{P} went into the dust small and came out of it long and black, with blades down its back. It looks at you to see what you think.",
+          "night": "{P} was gone when you woke. At first light something long and black walks out of the trees, sparks dying along its back, and lies down in {P}’s place."
+        }
+      ]
+    }
+  ],
+  "tempers": [
+    { "id": "bold", "likes": "fought", "order": "press", "plays": "You throw a stick. {P} brings back a bigger one.",
+      "tells": "{P} looks from you to the nearest thing with teeth and back again. It would like to be asked along.",
+      "words": ["{P} sits on your pack and dares you to move it.", "{P} is staring down a crow. The crow is losing.", "{P} walks in front, because somebody has to."] },
+    { "id": "shy", "likes": "rested", "order": "guard", "plays": "You roll a pebble. {P} hides from it, then hunts it down.",
+      "tells": "{P} hears you out with one ear. What it wants is a quiet night with somebody’s back against its own.",
+      "words": ["{P} keeps your leg between itself and the world.", "{P} looks at you, looks away, and moves one step closer.", "{P} listens to something you can’t hear, and decides against it."] },
+    { "id": "greedy", "likes": "fed", "order": "mark", "plays": "You throw a stick. {P} sits down and waits for you to throw something better.",
+      "tells": "{P} listens as long as your hand is near your pack. It is not listening to you.",
+      "words": ["{P} has found where you keep the bread. It has always known.", "{P} looks at your pack, then at you, then at your pack.", "{P} is chewing. You did not give it anything."] },
+    { "id": "gentle", "likes": "stroked", "order": "guard", "plays": "{P} chases your boots until you both fall over.",
+      "tells": "{P} leans on you while you talk. Whenever your hand stops, it pushes its head back under it.",
+      "words": ["{P} puts its chin on your boot and sighs.", "{P} hums. The birds nearby have gone quiet to listen.", "{P} has carried a stone here for you. It is a good stone."] }
+  ],
+  "words": {
+    "hum": "Something by the road is humming.",
+    "stranger": "Grey fox",
+    "meet": "It sits at the side of the road and does not run. A fox no bigger than a cat, grey as cold ash, with ears made for a larger animal. A splinter of old bronze has grown into its brow. It is humming, and you know the note. Every bell in this country is tuned to it.",
+    "meetAgain": "The grey fox again, on another stretch of the same road. It pretends to be surprised.",
+    "bread": "Put down some bread", "noBread": "You have no food to spare.",
+    "sit": "Sit down and wait", "reach": "Reach for it", "pass": "Walk on",
+    "ate": "It eats with its back to you, which is either trust or bad manners. When you walk on, it comes too, ten steps behind, as if it had been going that way all along.",
+    "waited": "You sit. For a long while nothing happens. Then something cold touches your hand, and it is a nose. When you get up, it gets up.",
+    "shied": "Your hand closes on air. The hum comes from somewhere behind you now, and it is lower.",
+    "passed": "It watches you go. The note stays in your ears for a while.",
+    "naming": "It tilts its head and waits. What will you call it?", "own": "Let it keep its own name", "ownName": "Toll",
+    "named": "{P} seems to think that will do.",
+    "see": "Kneel by {P}", "camp": "See to {P}",
+    "feed": "Give {P} something to eat", "feedNote": "One ration", "full": "It has eaten.",
+    "stroke": "Scratch its ears", "bind": "Bind its leg", "leave": "Get up",
+    "ahead": "“Go on. Run.”", "aheadNote": "It ranges ahead, hunts and fights as it likes.",
+    "close": "“Stay by me.”", "closeNote": "It keeps to your side, and you keep to its.",
+    "fedSaid": "{P} eats, and then checks your hands to be sure.",
+    "fedLiked": "{P} is so pleased that it forgets to chew.",
+    "strokedSaid": "The ears are warm. The bronze in its brow is warmer.",
+    "strokedLiked": "{P} falls over sideways and hums into your sleeve.",
+    "strokedEnough": "{P} puts up with it. You did this not long ago.",
+    "boundSaid": "You bind the leg. {P} bites the knot once, and leaves it.",
+    "aheadSaid": "{P} is off before you have finished the word.",
+    "closeSaid": "{P} comes in under your hand and stays there.",
+    "hungry": "{P} is hungry. It has started looking at other people’s packs.",
+    "limps": "{P} holds one paw off the ground.",
+    "fell": "{P} went down. It is on three legs, and it keeps the fourth one to itself.",
+    "bolted": "{P} waits for you down the road, licking a cut, looking at nothing in particular.",
+    "boltWord": "runs from the pain",
+    "answers": "the note answers",
+    "gone": "The place beside you is empty. {P} went to find somebody with bread.",
+    "found": "{P}. Thinner, and with a new notch in one ear. It sits by the road and does not come to you. It does hum.",
+    "foundAte": "{P} eats all of it. Then it bites you, not hard, and that is that.",
+    "foundWaited": "You sit a long time. In the end {P} lies down with its back against yours.",
+    "play": "Play",
+    "playedEnough": "{P} lies on the stick. It has had enough for now.",
+    "playedLame": "{P} wants to, but not on that leg.",
+    "flask": "Give it a sip from your flask",
+    "flaskNote": "One healing flask",
+    "flaskSaid": "{P} sneezes, puts the paw down, and seems surprised that it holds.",
+    "lie": "“Lie down.”",
+    "lieSaid": "{P} turns round three times and lies down. It will get up when you walk on.",
+    "talk": "Talk to {P}",
+    "orders": "Tell it what to do",
+    "ordered": "{P} looks up. One ear is listening.",
+    "stay": "“Wait here.”",
+    "stayNote": "It waits here and stays out of your fights. By and by it comes after you.",
+    "staySaid": "{P} sits. It doesn’t like it, but it sits.",
+    "stays": "{P} is where you left it, and has not forgiven you yet.",
+    "come": "“Come along.”",
+    "comeSaid": "{P} is on its feet before you are.",
+    "cameBack": "Paws behind you. {P} is tired of waiting.",
+    "keepOut": "“Keep out of fights.”",
+    "keepOutNote": "It hides until a fight is over.",
+    "keepOutSaid": "{P} looks offended. It will keep its head down.",
+    "fight": "“Fight beside me.”",
+    "fightNote": "It joins in when you draw your weapon.",
+    "fightSaid": "{P} shows you all its teeth, to be sure you know about them.",
+    "back": "Something else",
+    "habit": "How to fight",
+    "habitNote": "What it does when you have no time to tell it anything.",
+    "habitAsk": "{P} tilts its head. It knows this is about the biting."
+  }
+}
