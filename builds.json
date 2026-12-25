@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "8469611d8367c4a93d7e63c72c3053fca4ecc5d3",
+      "branch": "HEAD",
+      "version": "0.1.10.437",
+      "lifetimeBuild": 1226,
+      "id": "3ffb588587e921994b9f",
+      "staged": "2026-12-25T03:20:46.148Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "4708b67bb134bc9a6d8ba21af434bfd40f4a2cca",
       "branch": "HEAD",
       "version": "0.1.10.435",
@@ -104,16 +114,6 @@
       "downloadVersion": "0.1.10.424 #1213",
       "installerBytes": 494358716,
       "installerSha256": "027eb062eab44de51452b65041e55b2c6474d41cfb6e1da07e5adeafffe1f946"
-    },
-    {
-      "channel": "dev",
-      "source": "509833122662b7792183ef4a8c5ea34a813b8d94",
-      "branch": "HEAD",
-      "version": "0.1.10.423",
-      "lifetimeBuild": 1212,
-      "id": "cb1b5ca553cc3b98f187",
-      "staged": "2026-12-24T23:04:20.173Z",
-      "downloads": []
     },
     {
       "channel": "dev",
