@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c7eb8e2df461653a989331dd8fc18ca60c41c156",
+      "branch": "HEAD",
+      "version": "0.1.11.83",
+      "lifetimeBuild": 1353,
+      "id": "7aee77d020d1313904d0",
+      "staged": "2026-12-26T20:21:28.676Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "3a32a8cf1a51331ea2177888f87c05f5d1e7521b",
       "branch": "HEAD",
       "version": "0.1.11.82",
@@ -142,23 +152,6 @@
       "whatsNew": [
         "Animals are solid: you and your company walk around them",
         "Lines under a name are spoken by that person (not yet seen everywhere)"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "2008393627cbaceb5fbb9563a9d6c39b9024e3da",
-      "branch": "HEAD",
-      "version": "0.1.11.75",
-      "lifetimeBuild": 1345,
-      "id": "f22c6df8c72ae12b6d0d",
-      "staged": "2026-12-26T18:03:44.872Z",
-      "downloads": [],
-      "whereToLook": "A name you wrote stays when you go back. Body type 1 and 2. Choosing spells starts empty, with your picks at the top.",
-      "whatsNew": [
-        "A name you wrote stays when you go back",
-        "Body type 1 and Body type 2 instead of man and woman",
-        "Choosing spells starts empty, with your picks in a row at the top",
-        "Leaving without setting them keeps the default spells"
       ]
     },
     {

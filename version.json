@@ -1,18 +1,10 @@
 {
   "channel": "dev",
-  "source": "3a32a8cf1a51331ea2177888f87c05f5d1e7521b",
+  "source": "c7eb8e2df461653a989331dd8fc18ca60c41c156",
   "branch": "HEAD",
-  "version": "0.1.11.82",
-  "lifetimeBuild": 1352,
-  "id": "e70cc1da6b932f477882",
-  "staged": "2026-12-26T20:11:12.369Z",
-  "downloads": [],
-  "whereToLook": "Help somebody who is attacked: stand beside them and press A. A slimmer Victory page with larger cards.",
-  "whatsNew": [
-    "Help somebody who is attacked on the road: stand beside them and press A",
-    "Victory page: slimmer head, larger cards",
-    "The view stays with you when you wake by the fire",
-    "Left and right no longer roll another world in the small View menu",
-    "A line tells you when a newer build is out"
-  ]
+  "version": "0.1.11.83",
+  "lifetimeBuild": 1353,
+  "id": "7aee77d020d1313904d0",
+  "staged": "2026-12-26T20:21:28.676Z",
+  "downloads": []
 }
