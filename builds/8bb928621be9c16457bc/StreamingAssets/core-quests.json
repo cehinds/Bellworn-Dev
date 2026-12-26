@@ -1,0 +1,4082 @@
+{
+  "peaceWarms": 30,
+  "quests": [
+    {
+      "id": "blade",
+      "on": true,
+      "title": "The blade that is never cleaned",
+      "names": [
+        {
+          "key": "guard",
+          "any": [
+            "Orsin",
+            "Hesk",
+            "Mirel",
+            "Dov"
+          ]
+        },
+        {
+          "key": "envoy",
+          "any": [
+            "Tamsin Rook",
+            "Aldo Fenn",
+            "Ysolde Carr"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "guard",
+          "at": "own",
+          "title": "{guard}",
+          "trade": "Guard",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 26,
+          "woman": false
+        },
+        {
+          "id": "ruler",
+          "at": "own",
+          "title": "{ruler}",
+          "trade": "Steward",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 57,
+          "woman": false
+        },
+        {
+          "id": "sword",
+          "at": "own",
+          "title": "The crown’s sword",
+          "trade": "",
+          "picture": "Pieces/LegacyStraightSword",
+          "door": 2,
+          "look": "CrystalStorm_A",
+          "creature": "",
+          "when": "!gone",
+          "years": 40,
+          "woman": false
+        },
+        {
+          "id": "envoy",
+          "at": "rival",
+          "title": "{envoy}",
+          "trade": "Steward",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "page",
+          "years": 63,
+          "woman": true
+        }
+      ],
+      "journal": [
+        {
+          "when": "signed",
+          "text": "It’s signed. {guard}’s hand closed the same night.",
+          "goal": ""
+        },
+        {
+          "when": "stolen",
+          "text": "I took it at night. They’re going to crown somebody on an empty scabbard.",
+          "goal": ""
+        },
+        {
+          "when": "given",
+          "text": "{ruler} gave it to me. The oath is sworn on a loaf of bread now.",
+          "goal": ""
+        },
+        {
+          "when": "left",
+          "text": "I left it where it hangs. {guard} keeps the bandage on.",
+          "goal": ""
+        },
+        {
+          "when": "answered",
+          "text": "{envoy} has signed. One name is missing.",
+          "goal": "Bring the page back to {ruler}."
+        },
+        {
+          "when": "page",
+          "text": "The two sides never signed anything. They just stopped.",
+          "goal": "Take the page to {envoy} in {rivalTown}."
+        },
+        {
+          "when": "seen",
+          "text": "{guard} only wanted to polish it. Every ruler here is sworn in on that sword, and nobody has ever cleaned it.",
+          "goal": "Decide what happens to the crown’s sword."
+        },
+        {
+          "when": "met",
+          "text": "{guard} has a cut on the hand that won’t close. It’s been nine weeks.",
+          "goal": "Look at the crown’s sword in {town}."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "hand",
+          "at": "guard",
+          "when": "!met",
+          "does": "+met",
+          "text": "{guard} holds up a bandaged hand. The bandage is new. It’s already red.\n\n“It’s only a scratch. I’ve cut myself worse on cheese.”",
+          "ways": [
+            {
+              "say": "What did you cut it on?",
+              "to": "polish",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Show me",
+              "to": "thread",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Take care of it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "polish",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“The crown’s sword. They told us never to touch it. They didn’t say why. I thought it was about manners.”\n\n“It hangs right there, behind the chain. Look with your eyes.”",
+          "ways": [
+            {
+              "say": "Show me the hand",
+              "to": "thread",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll have a look at it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "thread",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“The healer sews it shut in the evening. In the morning the thread’s lying next to it.” {guard} thinks about that. “Neatly.”",
+          "ways": [
+            {
+              "say": "What did you cut it on?",
+              "to": "polish",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I hope it heals",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "scar",
+          "at": "guard",
+          "when": "signed",
+          "does": "",
+          "text": "“Look at that!” It’s a scar, and it’s an ugly one. {guard} has shown it to the whole street, and starts again from the beginning.",
+          "ways": [
+            {
+              "say": "Beautiful",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bandage",
+          "at": "guard",
+          "when": "",
+          "does": "",
+          "text": "“It’s fine,” says {guard}, and changes hands.",
+          "ways": [
+            {
+              "say": "What did you cut it on?",
+              "to": "polish",
+              "when": "!over",
+              "does": ""
+            },
+            {
+              "say": "Take care of it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordFirst",
+          "at": "sword",
+          "when": "whole !seen",
+          "does": "+seen",
+          "text": "It hangs behind a chain. It’s a plain sword. There’s rust on it that isn’t rust.\n\n“You’re holding me wrong,” somebody says.\n\nYou aren’t holding it.",
+          "ways": [
+            {
+              "say": "What do you want?",
+              "to": "swordWants",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Touch the edge",
+              "to": "swordCut",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordMute",
+          "at": "sword",
+          "when": "!whole !seen",
+          "does": "+seen",
+          "text": "It hangs behind a chain. It’s a plain sword. There’s rust on it that isn’t rust, and a crack in the hilt with something bright in it.",
+          "ways": [
+            {
+              "say": "Touch the edge",
+              "to": "swordCut",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordCut",
+          "at": "",
+          "when": "",
+          "does": "lived:blade",
+          "text": "It goes into your palm as if there were nothing there. It doesn’t hurt.\n\n{guard} is already running for the bandages. By the time they’re back there’s only a red line, and then there isn’t. “Not deep, then,” says {guard}, and looks at the other hand, the bandaged one, for a while.",
+          "ways": [
+            {
+              "say": "Lucky",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordWants",
+          "at": "",
+          "when": "",
+          "does": "+asked",
+          "text": "“They stopped,” it says. “They never finished. It’s been bleeding ever since.”\n\nThe guard at the door yawns.",
+          "ways": [
+            {
+              "say": "What would finish it?",
+              "to": "swordFinish",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Who are you?",
+              "to": "swordName",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it for now",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordFinish",
+          "at": "",
+          "when": "",
+          "does": "+knows",
+          "text": "“Both names. On one page.”\n\nIt’s quiet for so long that you think that was all. “Mine too, if there’s room. Sexton.”",
+          "ways": [
+            {
+              "say": "I’ll talk to them",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordName",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“I dig,” it says. “After. Somebody has to.”",
+          "ways": [
+            {
+              "say": "What would finish it?",
+              "to": "swordFinish",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it for now",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordDone",
+          "at": "sword",
+          "when": "signed whole",
+          "does": "take +gone",
+          "text": "“Good,” says the sword. “Take me down. I’m done here.”\n\n{ruler} is blowing on the ink, and doesn’t look up. “Take it,” says {ruler}. “Before I start missing it.”",
+          "ways": [
+            {
+              "say": "Take it down",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordDoneMute",
+          "at": "sword",
+          "when": "signed",
+          "does": "take +gone",
+          "text": "The crack in the hilt has opened. What was in it lies on the floor, and it’s warm.",
+          "ways": [
+            {
+              "say": "Pick it up",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordAgain",
+          "at": "sword",
+          "when": "!over",
+          "does": "",
+          "text": "The chain isn’t locked. It never was. Who’d want it?",
+          "ways": [
+            {
+              "say": "What would finish it?",
+              "to": "swordFinish",
+              "when": "whole !knows",
+              "does": ""
+            },
+            {
+              "say": "Take it, now that nobody’s looking",
+              "to": "steal",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it here for good",
+              "to": "swordLeft",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "steal",
+          "at": "",
+          "when": "",
+          "does": "take cold +gone +stolen +over",
+          "text": "It comes off the wall without a sound. It weighs less than it should.\n\nIn the morning they’ll find an empty hook. {crown} won’t shout. It’ll close its gates, quietly, one after another.",
+          "ways": [
+            {
+              "say": "Go, quickly",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordLeft",
+          "at": "",
+          "when": "whole",
+          "does": "+left +over",
+          "text": "“Coward,” says the sword. Then, after a while: “Or not. It’s hard to tell from up here.”",
+          "ways": [
+            {
+              "say": "Goodbye",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "swordHangs",
+          "at": "sword",
+          "when": "left",
+          "does": "",
+          "text": "It hangs where it always hung. The grass under it is green, and it’s the wrong month for that.",
+          "ways": [
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerFirst",
+          "at": "ruler",
+          "when": "seen !told !over",
+          "does": "+told",
+          "text": "“You’ve seen the hand,” says {ruler}. “So you know as much as I do.”\n\n{ruler} pulls off a glove. There’s a thin red line across the thumb. “Eleven years. One gets used to gloves.”",
+          "ways": [
+            {
+              "say": "Why don’t you get rid of it?",
+              "to": "rid",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "What happened in the war?",
+              "to": "war",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rid",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“And be sworn in on what? People want to see that it costs something.”",
+          "ways": [
+            {
+              "say": "Swear on bread. That costs something too",
+              "to": "bread",
+              "when": "fond",
+              "does": ""
+            },
+            {
+              "say": "What happened in the war?",
+              "to": "war",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "war",
+          "at": "",
+          "when": "",
+          "does": "+war",
+          "text": "“It ended. One morning, with one stroke. We don’t know whose. Isn’t that odd? You’d think that somebody would have written it down.”\n\n“{rival} was on the other side. We’ve never signed anything. We’ve just been polite.”",
+          "ways": [
+            {
+              "say": "Then sign something",
+              "to": "sign",
+              "when": "rival",
+              "does": ""
+            },
+            {
+              "say": "Why don’t you get rid of it?",
+              "to": "rid",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sign",
+          "at": "",
+          "when": "",
+          "does": "+page",
+          "text": "{ruler} looks at the glove, and then at the door, and then writes four lines without sitting down.\n\n“{envoy} speaks for {rival}. They remember that war differently. Good luck.”",
+          "ways": [
+            {
+              "say": "I’ll take it there",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bread",
+          "at": "",
+          "when": "",
+          "does": "take fond +gone +given +over",
+          "text": "{ruler} laughs, and then stops laughing. “You’d take that thing on?” The chain is off before you’ve answered.\n\nThe next ruler will swear on a loaf. The baker is told, and has to sit down.",
+          "ways": [
+            {
+              "say": "Take the sword",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerSigns",
+          "at": "ruler",
+          "when": "answered !signed",
+          "does": "peace fond +signed +over",
+          "text": "{ruler} reads {envoy}’s name three times. Then {ruler} signs without the glove.\n\nThat night {guard} sleeps through.",
+          "ways": [
+            {
+              "say": "That’s that, then",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerAfter",
+          "at": "ruler",
+          "when": "signed",
+          "does": "",
+          "text": "“I keep reaching for the glove,” says {ruler}.",
+          "ways": [
+            {
+              "say": "It’ll pass",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerCold",
+          "at": "ruler",
+          "when": "stolen",
+          "does": "",
+          "text": "{ruler} looks at the empty hook, and at you, and says that the weather is turning.",
+          "ways": [
+            {
+              "say": "It is",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerGiven",
+          "at": "ruler",
+          "when": "given",
+          "does": "",
+          "text": "“The baker wants to know how big,” says {ruler}. “I said, big.”",
+          "ways": [
+            {
+              "say": "Bigger",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerAgain",
+          "at": "ruler",
+          "when": "told !over",
+          "does": "",
+          "text": "“Well?” says {ruler}.",
+          "ways": [
+            {
+              "say": "What happened in the war?",
+              "to": "war",
+              "when": "!page",
+              "does": ""
+            },
+            {
+              "say": "Why don’t you get rid of it?",
+              "to": "rid",
+              "when": "!page",
+              "does": ""
+            },
+            {
+              "say": "I’m still thinking",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rulerBusy",
+          "at": "ruler",
+          "when": "",
+          "does": "",
+          "text": "“It hangs there. I swore on it. That’s all it’s for.”",
+          "ways": [
+            {
+              "say": "Good day",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "envoyReads",
+          "at": "envoy",
+          "when": "page !answered",
+          "does": "",
+          "text": "“Peace? We’ve had peace for ninety years.” {envoy} looks at the page for a long time. “Nobody ever asked us to say so.”",
+          "ways": [
+            {
+              "say": "I’m asking",
+              "to": "envoySigns",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "How do you remember it?",
+              "to": "envoyWar",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "envoyWar",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“We were winning,” says {envoy}. “So were they. I’ve read both books. They’re both missing the same page.”",
+          "ways": [
+            {
+              "say": "Will you sign?",
+              "to": "envoySigns",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "envoySigns",
+          "at": "",
+          "when": "",
+          "does": "+answered",
+          "text": "{envoy} signs, and then can’t let go of the pen. “My grandmother lit a candle every year for somebody on their side. She’d never say who.”",
+          "ways": [
+            {
+              "say": "I’ll take it back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "envoyAfter",
+          "at": "envoy",
+          "when": "",
+          "does": "",
+          "text": "“Tell them that we said it nicely,” says {envoy}.",
+          "ways": [
+            {
+              "say": "I will",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "on": true,
+      "title": "The night the lake stood still",
+      "names": [
+        {
+          "key": "sister",
+          "any": [
+            "Old Brannoch",
+            "Old Wenna",
+            "Old Tibbit"
+          ]
+        },
+        {
+          "key": "child",
+          "any": [
+            "Lark",
+            "Robin",
+            "Wren"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "sister",
+          "at": "shore",
+          "title": "{sister}",
+          "trade": "Visitor",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 81,
+          "woman": true
+        },
+        {
+          "id": "ice",
+          "at": "ground",
+          "title": "The ice",
+          "trade": "",
+          "picture": "Pieces/CueFrost",
+          "door": 1,
+          "look": "CrystalFrost_A",
+          "creature": "",
+          "when": "!over",
+          "years": 40,
+          "woman": false
+        },
+        {
+          "id": "table",
+          "at": "shore",
+          "title": "A laid table",
+          "trade": "",
+          "picture": "plate",
+          "door": 2,
+          "look": "Table_Feast",
+          "creature": "",
+          "when": "!awake !broken",
+          "years": 40,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "awake",
+          "text": "The ice let go of everybody. {child} is eight, and has an old sister.",
+          "goal": ""
+        },
+        {
+          "when": "broken",
+          "text": "I broke it. They’ve dug nine graves on the south shore, where it’s sunny.",
+          "goal": ""
+        },
+        {
+          "when": "ready",
+          "text": "The people from {town} are on the shore, with ropes and blankets.",
+          "goal": "Tell whoever holds the ice that it can let go."
+        },
+        {
+          "when": "left",
+          "text": "I left it as it is. It’s still winter there.",
+          "goal": ""
+        },
+        {
+          "when": "heard",
+          "text": "Somebody is holding the ice, so that it doesn’t break under them. They’re waiting for help. It’s been seventy years.",
+          "goal": "Ask {sister} to get people with ropes, or go another way."
+        },
+        {
+          "when": "met",
+          "text": "There’s a lake near {town} that froze in one summer night, with nine people on it.",
+          "goal": "Look at the ice."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "sisterFirst",
+          "at": "sister",
+          "when": "!met",
+          "does": "+met",
+          "text": "{sister} is setting a table on the shore, in the snow. Nine plates. Then a tenth.\n\n“They’ll be hungry,” says {sister}. “I’m only the small one. I had a cough that night. They made me stay in.”",
+          "ways": [
+            {
+              "say": "Who’s out there?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Since when?",
+              "to": "since",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "May I help?",
+              "to": "help",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "who",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Eight neighbors. And {child}, my sister.” {sister} straightens a spoon. “I still say she’s the big one.”",
+          "ways": [
+            {
+              "say": "Since when?",
+              "to": "since",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’m going out there",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "since",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Seventy years in July. It was warm, and they went out in the boats. Then there was a crack, such as you hear in spring. And then it was winter.”",
+          "ways": [
+            {
+              "say": "Who’s out there?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’m going out there",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“You can hold the end of the cloth.” You hold the end of the cloth.",
+          "ways": [
+            {
+              "say": "Who’s out there?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Since when?",
+              "to": "since",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sisterRopes",
+          "at": "sister",
+          "when": "heard !ready !over",
+          "does": "+ready",
+          "text": "{sister} listens, and asks you to say it again, louder.\n\nThen {sister} takes a bell off the table and rings it, and doesn’t stop. By evening half of {town} is on the shore with ropes and doors and blankets. It’s as if they’d kept them by the bed.",
+          "ways": [
+            {
+              "say": "Everybody take a rope",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sisterAwake",
+          "at": "sister",
+          "when": "awake",
+          "does": "",
+          "text": "A girl of eight sits at the table in three blankets, and eats with both hands. “You’ve got old,” she says.\n\n“You’re late for supper,” says {sister}.",
+          "ways": [
+            {
+              "say": "Leave them to it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sisterBroken",
+          "at": "sister",
+          "when": "broken",
+          "does": "",
+          "text": "{sister} has cleared the table. “It was a kind thought, I suppose,” says {sister}. “I’d have liked to be asked.”",
+          "ways": [
+            {
+              "say": "I’m sorry",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sisterWaits",
+          "at": "sister",
+          "when": "",
+          "does": "",
+          "text": "“Mind the edge,” says {sister}. “It’s slippery there.”",
+          "ways": [
+            {
+              "say": "I will",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceFirst",
+          "at": "ice",
+          "when": "!heard whole",
+          "does": "lived:winter",
+          "text": "They’re standing under it, as if behind a window. An old man with an oar. A girl with one hand up. She isn’t frightened. She’s waving.\n\nYou kneel down and put your hand on it. It ought to be cold.",
+          "ways": [
+            {
+              "say": "Listen",
+              "to": "hush",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Hit it with something heavy",
+              "to": "breakAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceFirstMute",
+          "at": "ice",
+          "when": "!heard",
+          "does": "lived:winter +heard",
+          "text": "They’re standing under it, as if behind a window. An old man with an oar. A girl with one hand up, waving.\n\nThere are cracks in it like in an old plate, and something bright sits where they meet. You put your hand on it. It ought to be cold.",
+          "ways": [
+            {
+              "say": "Hit it with something heavy",
+              "to": "breakAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go for help first",
+              "to": "",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it as it is",
+              "to": "iceLeft",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hush",
+          "at": "",
+          "when": "",
+          "does": "+heard",
+          "text": "“Shh,” says somebody. “You’ll wake them.”\n\nThe voice is very small, and very tired. “I’m holding it. If I look away, it breaks. Somebody went for help. I said I’d wait.”",
+          "ways": [
+            {
+              "say": "How long can you hold it?",
+              "to": "long",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’m the help",
+              "to": "notYet",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Nobody’s coming",
+              "to": "truth",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll be back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "long",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“I don’t know. I haven’t looked down.”",
+          "ways": [
+            {
+              "say": "I’m the help",
+              "to": "notYet",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll be back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "notYet",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Just you?” It thinks about it. “There are nine of them.”",
+          "ways": [
+            {
+              "say": "I’ll get more people",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "truth",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It’s quiet for a long time. Something under your feet makes a small sound.\n\n“No,” it says. “I think that they’re only slow.”",
+          "ways": [
+            {
+              "say": "I’ll be back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceTrudge",
+          "at": "ice",
+          "when": "heard hill !over",
+          "does": "take +awake +over thaw",
+          "text": "The heavy thing in your pack stirs. It hasn’t said a word all day. Now it says two. “Came back.”\n\n“You were so long,” says the small voice, and then nobody says anything for a while. The ice under your feet holds. It’s somebody else who’s holding it.",
+          "ways": [
+            {
+              "say": "Call the shore",
+              "to": "thaw",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceReady",
+          "at": "ice",
+          "when": "heard ready whole !over",
+          "does": "",
+          "text": "All along the shore they’re holding ropes. Nobody’s talking.\n\n“Are those for them?” asks the small voice. “All of those?”",
+          "ways": [
+            {
+              "say": "You can let go now",
+              "to": "letGo",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Not yet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceReadyMute",
+          "at": "ice",
+          "when": "ready !over",
+          "does": "",
+          "text": "All along the shore they’re holding ropes. Nobody’s talking. The bright thing sits in the middle of the cracks like a nail.",
+          "ways": [
+            {
+              "say": "Pull it out",
+              "to": "letGo",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Not yet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "letGo",
+          "at": "",
+          "when": "",
+          "does": "take fond +awake +over thaw",
+          "text": "It lets go the way you put down something you’ve carried upstairs. Carefully. One corner first.",
+          "ways": [
+            {
+              "say": "Pull!",
+              "to": "thaw",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "thaw",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "Then it’s July. It’s July all at once, and there’s water, and shouting, and ropes, and doors with people on them.\n\nThey get all nine. The old man with the oar asks who’s won.",
+          "ways": [
+            {
+              "say": "Go back to the shore",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceAgain",
+          "at": "ice",
+          "when": "!over",
+          "does": "",
+          "text": "The girl’s still waving. You know by now that she isn’t waving at you.",
+          "ways": [
+            {
+              "say": "Listen",
+              "to": "hush",
+              "when": "whole",
+              "does": ""
+            },
+            {
+              "say": "Hit it with something heavy",
+              "to": "breakAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it as it is",
+              "to": "iceLeft",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "breakAsk",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It would work. You can feel that it would. Nobody on the shore has a rope.",
+          "ways": [
+            {
+              "say": "Break it",
+              "to": "broke",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Don’t",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "broke",
+          "at": "",
+          "when": "",
+          "does": "take cold +broken +over thaw",
+          "text": "It sounds like a plate. Then it’s dark water, and the moon in it, and an oar.\n\nWhat held it lies in your hand, and it’s shaking.",
+          "ways": [
+            {
+              "say": "Go back to the shore",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "iceLeft",
+          "at": "",
+          "when": "",
+          "does": "+left",
+          "text": "You get up. There’s a wet print on the ice where your hand was, and it doesn’t freeze over.",
+          "ways": [
+            {
+              "say": "Go back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "tableLook",
+          "at": "table",
+          "when": "",
+          "does": "",
+          "text": "Ten plates. The tenth is chipped. Somebody has put a small spoon next to it, and a bun with a bite out of it.",
+          "ways": [
+            {
+              "say": "Leave it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "on": true,
+      "title": "The bell that knows you",
+      "names": [
+        {
+          "key": "ringer",
+          "any": [
+            "Pell",
+            "Gorse",
+            "Annick"
+          ]
+        },
+        {
+          "key": "old",
+          "any": [
+            "Mother Sorrel",
+            "Granny Quill",
+            "Aunt Beda"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "ringer",
+          "at": "own",
+          "title": "{ringer}",
+          "trade": "Artisan",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 34,
+          "woman": false
+        },
+        {
+          "id": "old",
+          "at": "own",
+          "title": "{old}",
+          "trade": "Visitor",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 88,
+          "woman": true
+        },
+        {
+          "id": "bell",
+          "at": "own",
+          "title": "The great bell",
+          "trade": "",
+          "picture": "Pieces/RelicBell",
+          "door": 2,
+          "look": "CrystalStorm_B",
+          "creature": "",
+          "when": "!gone",
+          "years": 40,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "read",
+          "text": "The children read the names out now, every evening. {old} corrects them.",
+          "goal": ""
+        },
+        {
+          "when": "silenced",
+          "text": "I took what was in the bell. It’s only a bell now. {old} asked me who I was.",
+          "goal": ""
+        },
+        {
+          "when": "left",
+          "text": "I left the bell alone. It rings when it wants to.",
+          "goal": ""
+        },
+        {
+          "when": "heard",
+          "text": "All it wants is that somebody says the names. It doesn’t have to be a bell.",
+          "goal": "Find somebody in {town} who’ll read them out every evening."
+        },
+        {
+          "when": "met",
+          "text": "The bell in {town} is rung for the dying, so that they know who they are. Lately it rings by itself, for people who are quite well.",
+          "goal": "Look at the great bell."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "ringerFirst",
+          "at": "ringer",
+          "when": "!met",
+          "does": "+met",
+          "text": "{ringer} is sitting on the end of the rope, holding it down with both hands.\n\n“I’m not ringing it,” says {ringer}. “I’d like that written down somewhere.”",
+          "ways": [
+            {
+              "say": "Then who is?",
+              "to": "ringerWho",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "What’s it for?",
+              "to": "ringerFor",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Good luck with that",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerWho",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Nobody. Three times last week. The baker, the baker’s boy and the woman with the ducks. They’re all perfectly well.” {ringer} lowers the voice. “But they’d all just forgotten something. The boy had forgotten his own name. He laughed about it.”",
+          "ways": [
+            {
+              "say": "What’s it for?",
+              "to": "ringerFor",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll look at it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerFor",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“For the dying. They don’t always know who they are, at the end. It rings, and they do. Then they can say goodbye properly.”",
+          "ways": [
+            {
+              "say": "Then who’s ringing it?",
+              "to": "ringerWho",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll look at it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerRead",
+          "at": "ringer",
+          "when": "heard !over",
+          "does": "",
+          "text": "“The names? Every evening?” {ringer} looks at the rope. “I can’t read. I’ve got nineteen nieces and nephews who’ve just learned, and who won’t stop.”",
+          "ways": [
+            {
+              "say": "Nineteen should do",
+              "to": "reading",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Let me think about it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "at": "",
+          "when": "",
+          "does": "+read +over fond",
+          "text": "That evening nineteen children stand under the bell with a list, and read it out, badly and very loudly. People come to their doors and say: “Here.”\n\nThe bell doesn’t ring. It hums, like somebody who’s listening with their eyes shut.",
+          "ways": [
+            {
+              "say": "Listen to the end",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerAfter",
+          "at": "ringer",
+          "when": "read",
+          "does": "",
+          "text": "“I’ve got my evenings back,” says {ringer}. “I don’t know what people do with them.”",
+          "ways": [
+            {
+              "say": "Go for a walk",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerSilent",
+          "at": "ringer",
+          "when": "silenced",
+          "does": "",
+          "text": "“It’s lighter,” says {ringer}, and lets go of the rope, and it just hangs there.",
+          "ways": [
+            {
+              "say": "Say nothing",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ringerAgain",
+          "at": "ringer",
+          "when": "",
+          "does": "",
+          "text": "“It pulled again,” says {ringer}. “I pulled back.”",
+          "ways": [
+            {
+              "say": "Hold on",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "oldFirst",
+          "at": "old",
+          "when": "!over",
+          "does": "",
+          "text": "“Do I know you?” asks {old}. “I don’t know anybody before the bell goes. After that I know everybody till supper. It’s very sociable.”",
+          "ways": [
+            {
+              "say": "What do you remember?",
+              "to": "oldRemembers",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back after the bell",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "oldRemembers",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“That there’s somebody I’m supposed to be nice to,” says {old}. “So I’m nice to all of them. It’s safer.”",
+          "ways": [
+            {
+              "say": "That’s a good way",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "oldRead",
+          "at": "old",
+          "when": "read",
+          "does": "",
+          "text": "“That’s Tam, that’s Tam’s girl, and that one’s mumbling,” says {old}. “Louder!”",
+          "ways": [
+            {
+              "say": "Sit with {old} for a while",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "oldSilent",
+          "at": "old",
+          "when": "silenced",
+          "does": "",
+          "text": "{old} is being nice to everybody. It’s past the time for the bell.",
+          "ways": [
+            {
+              "say": "Say good evening",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "oldLast",
+          "at": "old",
+          "when": "",
+          "does": "",
+          "text": "“Isn’t it a nice evening?” says {old}.",
+          "ways": [
+            {
+              "say": "It is",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellFirst",
+          "at": "bell",
+          "when": "!heard whole",
+          "does": "lived:bell",
+          "text": "It’s as tall as a cart. There are names scratched all over the inside, as high as somebody can reach.\n\nIt rings. Nobody has touched it. All at once you know exactly who you are, and you could say it, it’s right there. It isn’t the name that you came in with.\n\nThen it’s gone, the way it is when you stand up too fast.",
+          "ways": [
+            {
+              "say": "Say good evening to it",
+              "to": "nell",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Read the names",
+              "to": "scratched",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Take out what’s ringing in it",
+              "to": "silenceAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellFirstMute",
+          "at": "bell",
+          "when": "!heard",
+          "does": "lived:bell +heard",
+          "text": "It’s as tall as a cart. There are names scratched all over the inside. High up, where the clapper hangs, something bright is wedged in the iron.\n\nIt rings. Nobody has touched it. For a moment you know exactly who you are. It isn’t the name that you came in with. Then it’s gone.",
+          "ways": [
+            {
+              "say": "Read the names",
+              "to": "scratched",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Take out what’s wedged in it",
+              "to": "silenceAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "nell",
+          "at": "",
+          "when": "",
+          "does": "+heard",
+          "text": "“Oh, hello! Come in, mind your head. I’m Nell. And you are? No, don’t tell me. Two of you? No. One. How funny.”\n\n“They’re forgetting each other out there, have you noticed? A little more every week. So I call them. But one can’t be everywhere, love.”",
+          "ways": [
+            {
+              "say": "What do you need?",
+              "to": "nellNeeds",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Come with me",
+              "to": "nellCome",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Good evening, Nell",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "nellNeeds",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“That somebody says the names. Every evening, out loud. It needn’t be me. It needn’t even be pretty.”",
+          "ways": [
+            {
+              "say": "I’ll find somebody",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "nellCome",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“And who’d tell {old} who {old} is? First somebody has to do the names. Then ask me again. I do love a journey.”",
+          "ways": [
+            {
+              "say": "I’ll find somebody",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "scratched",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "Some are very old. One is new, and very low down, and says ME.",
+          "ways": [
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellRead",
+          "at": "bell",
+          "when": "read whole",
+          "does": "take +gone",
+          "text": "“Did you hear them? Did you hear the little one? He said Bartholomew!” It’s quiet for a moment. “They don’t need me, do they? Oh, how nice. Shall we go?”",
+          "ways": [
+            {
+              "say": "Let’s go, Nell",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellReadMute",
+          "at": "bell",
+          "when": "read",
+          "does": "take +gone",
+          "text": "The bright thing has come loose by itself. It hangs on by a corner.",
+          "ways": [
+            {
+              "say": "Catch it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellAgain",
+          "at": "bell",
+          "when": "!over",
+          "does": "",
+          "text": "It hums when you come in.",
+          "ways": [
+            {
+              "say": "What do you need?",
+              "to": "nellNeeds",
+              "when": "whole",
+              "does": ""
+            },
+            {
+              "say": "Take out what’s ringing in it",
+              "to": "silenceAsk",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Leave it as it is",
+              "to": "bellLeft",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "silenceAsk",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "You could reach it from the beam. Outside {old} is telling a stranger all about a brother and a boat. It’s an hour till supper.",
+          "ways": [
+            {
+              "say": "Take it",
+              "to": "silenced",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Don’t",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "silenced",
+          "at": "",
+          "when": "",
+          "does": "take cold +gone +silenced +over",
+          "text": "It comes away in your hand, still talking, and then it isn’t talking.\n\nOutside {old} stops in the middle of a sentence. “I’m so sorry,” you hear. “Were we introduced?”",
+          "ways": [
+            {
+              "say": "Climb down",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellLeft",
+          "at": "",
+          "when": "",
+          "does": "+left +over",
+          "text": "“That’s all right, love,” it says, or it was the wind in the louvers. “I’ve got plenty to do.”",
+          "ways": [
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bellHums",
+          "at": "bell",
+          "when": "",
+          "does": "",
+          "text": "It hums when you come in. High up somebody has scratched your name. It looks as if it had been there for years.",
+          "ways": [
+            {
+              "say": "Step back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beast",
+      "on": true,
+      "title": "The one that can’t die",
+      "names": [
+        {
+          "key": "hunter",
+          "any": [
+            "Marrec",
+            "Ulla Strand",
+            "Jon Tusk"
+          ]
+        },
+        {
+          "key": "keeper",
+          "any": [
+            "Ibb",
+            "Hanne",
+            "Little Corm"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "hunter",
+          "at": "own",
+          "title": "{hunter}",
+          "trade": "Guard",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 45,
+          "woman": false
+        },
+        {
+          "id": "keeper",
+          "at": "own",
+          "title": "{keeper}",
+          "trade": "Farmer",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 61,
+          "woman": false
+        },
+        {
+          "id": "den",
+          "at": "ground",
+          "title": "A big shape in the grass",
+          "trade": "",
+          "picture": "bag",
+          "door": 0,
+          "look": "",
+          "creature": "blightHound",
+          "when": "!gone",
+          "years": 40,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "home",
+          "text": "It’s asleep by {keeper}’s stove, and takes up the whole kitchen.",
+          "goal": ""
+        },
+        {
+          "when": "rests",
+          "text": "It lay down and didn’t get up again. What it had swallowed came with me.",
+          "goal": ""
+        },
+        {
+          "when": "left",
+          "text": "I left it in the grass. They’ll come for it again.",
+          "goal": ""
+        },
+        {
+          "when": "heard",
+          "text": "It has been killed four times, and it’s tired of that. It used to sleep in front of somebody’s door.",
+          "goal": "Ask in {town} whose dog it was, or let it rest."
+        },
+        {
+          "when": "met",
+          "text": "They’ve killed the beast of {town} four times. It comes back every time, and lies down by the fence.",
+          "goal": "Find it, out in the grass beyond {town}."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "hunterFirst",
+          "at": "hunter",
+          "when": "!met",
+          "does": "+met",
+          "text": "{hunter} is sharpening a spear, and doesn’t look as if it would be the first one.\n\n“Four times,” says {hunter}. “My grandfather, my mother, and me twice. We’ve got the skulls up. It’s embarrassing.”",
+          "ways": [
+            {
+              "say": "What does it do?",
+              "to": "hunterDoes",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Where is it?",
+              "to": "hunterWhere",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Good hunting",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterDoes",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“It comes to the fence and lies down.” {hunter} tests the edge with a thumb. “That’s all. But you should see the size of it.”",
+          "ways": [
+            {
+              "say": "Then why kill it?",
+              "to": "hunterWhy",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Where is it?",
+              "to": "hunterWhere",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterWhy",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "{hunter} opens a mouth, and shuts it. “There’s a feast,” says {hunter}.",
+          "ways": [
+            {
+              "say": "Where is it?",
+              "to": "hunterWhere",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterWhere",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Out in the grass. You can’t miss it. You’ll think it’s a hill, and then it’ll look at you.”",
+          "ways": [
+            {
+              "say": "I’ll go and see",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterHome",
+          "at": "hunter",
+          "when": "home",
+          "does": "",
+          "text": "“So what do we do about the feast?” asks {hunter}.",
+          "ways": [
+            {
+              "say": "Have it anyway",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterRests",
+          "at": "hunter",
+          "when": "rests",
+          "does": "",
+          "text": "{hunter} has taken the skulls down. There’s a clean patch on the wall for each of them.",
+          "ways": [
+            {
+              "say": "Nod",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hunterAgain",
+          "at": "hunter",
+          "when": "",
+          "does": "",
+          "text": "“Next week, when the spears are done,” says {hunter}. “It isn’t personal.”",
+          "ways": [
+            {
+              "say": "Isn’t it?",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperFirst",
+          "at": "keeper",
+          "when": "!heard !over",
+          "does": "",
+          "text": "{keeper} has put a bowl out by the back door. It’s a very big bowl.\n\n“For the cat,” says {keeper}. There’s no cat.",
+          "ways": [
+            {
+              "say": "That’s a lot of milk",
+              "to": "",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Good evening",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperTold",
+          "at": "keeper",
+          "when": "heard !told !over",
+          "does": "+told",
+          "text": "“In front of the door? With one ear like that?” {keeper} sits down on the step. “There’s a picture of him in the old house. My great-grandmother’s sled dog. They never said what became of him. They said that we don’t shut doors in this family, and they’d never say why.”",
+          "ways": [
+            {
+              "say": "He’s still out there",
+              "to": "keeperDoor",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I thought you’d want to know",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperDoor",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "{keeper} is already taking the back door off its hinges. “He won’t fit otherwise,” says {keeper}.",
+          "ways": [
+            {
+              "say": "I’ll fetch him",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperHome",
+          "at": "keeper",
+          "when": "home",
+          "does": "",
+          "text": "You have to climb over a paw to get to the table. “He snores,” says {keeper}, very happy.",
+          "ways": [
+            {
+              "say": "Have some soup",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperAgain",
+          "at": "keeper",
+          "when": "",
+          "does": "",
+          "text": "The bowl is still there. Somebody has washed it.",
+          "ways": [
+            {
+              "say": "Good evening",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denFirst",
+          "at": "den",
+          "when": "!heard whole",
+          "does": "lived:beast",
+          "text": "It’s a hill, and then it looks at you. It has too many scars, and its eyes are the color of a stove. It could reach you without getting up.\n\nIt smells your hand. It smells it again. Then it puts its head down on your feet, all of it, as if it had been waiting for you to come home. It must be the sausage in your bag.",
+          "ways": [
+            {
+              "say": "Sit down with it",
+              "to": "morsel",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Give it the sausage",
+              "to": "sausage",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go, slowly",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denFirstMute",
+          "at": "den",
+          "when": "!heard",
+          "does": "lived:beast +heard",
+          "text": "It’s a hill, and then it looks at you. It has too many scars. Something bright has grown into its neck, and the fur round it is white.\n\nIt smells your hand. Then it puts its head down on your feet, as if it had been waiting for you to come home. It must be the sausage in your bag.",
+          "ways": [
+            {
+              "say": "Give it the sausage",
+              "to": "sausage",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Look at its neck",
+              "to": "neck",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go, slowly",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sausage",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It’s gone before you’ve let go of it. It’s very careful about your fingers.",
+          "ways": [
+            {
+              "say": "Sit down with it",
+              "to": "morsel",
+              "when": "whole",
+              "does": ""
+            },
+            {
+              "say": "Scratch the good ear",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "morsel",
+          "at": "",
+          "when": "",
+          "does": "+heard",
+          "text": "“Tired,” says the beast, without moving its mouth. “They come. It hurts. I get up again. They come.”\n\n“Had a door once. Slept in front of it. Kept the wind out.” It breathes for a while. “Good door.”",
+          "ways": [
+            {
+              "say": "Whose door was it?",
+              "to": "door",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Do you want it to stop?",
+              "to": "stop",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Stay a while longer",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "door",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Smelled of soap. And soup.” It thinks as hard as it can. “People who left the bowl out.”",
+          "ways": [
+            {
+              "say": "I’ll look for that door",
+              "to": "",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Do you want it to stop?",
+              "to": "stop",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "stop",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Yes,” it says. “Or the door. Door’s better.”",
+          "ways": [
+            {
+              "say": "I’ll look for that door",
+              "to": "",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Then lie down. I’m here",
+              "to": "rest",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "neck",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It holds still, like a dog that knows it’s for the best. The bright thing moves when it breathes. If you took it out, it wouldn’t get up again.",
+          "ways": [
+            {
+              "say": "Take it out, gently",
+              "to": "rest",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Not now",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "rest",
+          "at": "",
+          "when": "",
+          "does": "take +gone +rests +over",
+          "text": "You sit with it until it’s dark, and then until it’s light. At some point it’s only grass that’s moving.\n\nWhat it had swallowed lies between its paws. It’s still warm.",
+          "ways": [
+            {
+              "say": "Get up",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denTold",
+          "at": "den",
+          "when": "told !over",
+          "does": "take fond +gone +home +over",
+          "text": "“There’s a door,” you say. It’s up before you’ve finished. It’s very big when it’s up.",
+          "ways": [
+            {
+              "say": "Come on, then",
+              "to": "walk",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "walk",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It walks beside you all the way to {town}, and nobody says a word. {hunter} takes off the hat.\n\nAt {keeper}’s it lies down on the step and lets go of something it’s kept in its mouth all this time, and pushes it toward you with its nose. It doesn’t need it here.",
+          "ways": [
+            {
+              "say": "Shut the garden gate",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denAgain",
+          "at": "den",
+          "when": "!over",
+          "does": "",
+          "text": "It opens one eye. The tail goes, once, and flattens a bush.",
+          "ways": [
+            {
+              "say": "Sit down with it",
+              "to": "morsel",
+              "when": "whole",
+              "does": ""
+            },
+            {
+              "say": "Look at its neck",
+              "to": "neck",
+              "when": "!whole",
+              "does": ""
+            },
+            {
+              "say": "Leave it here for good",
+              "to": "denLeft",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Go",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denLeft",
+          "at": "",
+          "when": "",
+          "does": "+left +over",
+          "text": "It watches you go. After a while it puts its head down again, on nothing.",
+          "ways": [
+            {
+              "say": "Go",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "denLies",
+          "at": "den",
+          "when": "",
+          "does": "",
+          "text": "It’s where you left it. It opens one eye.",
+          "ways": [
+            {
+              "say": "Scratch the good ear",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scholar",
+      "on": true,
+      "place": "capital",
+      "title": "Three people in one room",
+      "names": [
+        {
+          "key": "scholar",
+          "any": [
+            "Odile Marrow",
+            "Fenwick Dray",
+            "Sabeth Lorn"
+          ]
+        },
+        {
+          "key": "archivist",
+          "any": [
+            "Corvin Ash",
+            "Lise Pomfret",
+            "Old Tarn"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "scholar",
+          "at": "own",
+          "title": "{scholar}",
+          "trade": "Scholar",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 52,
+          "woman": false
+        },
+        {
+          "id": "archivist",
+          "at": "rival",
+          "title": "{archivist}",
+          "trade": "Scholar",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "",
+          "years": 70,
+          "woman": true
+        }
+      ],
+      "journal": [
+        {
+          "when": "public",
+          "text": "It’s nailed to the door in {town}. Two other notes hang beside it, and correct the spelling.",
+          "goal": ""
+        },
+        {
+          "when": "told",
+          "text": "The rulers have been told, quietly. They were very polite about it.",
+          "goal": ""
+        },
+        {
+          "when": "kept",
+          "text": "The bill is back between two pages. {scholar} knows which.",
+          "goal": ""
+        },
+        {
+          "when": "bill",
+          "text": "The sentence at the end of every old book was paid for, eleven days before the night it speaks of.",
+          "goal": "Bring the bill to {scholar} in {town}."
+        },
+        {
+          "when": "sent",
+          "text": "The same sentence stands at the end of every old book. In one, somebody has put a line through it.",
+          "goal": "Ask in {rivalTown} who wrote it first."
+        },
+        {
+          "when": "asked",
+          "text": "{scholar} is looking for three people who all wrote about one night: one with a warm stone, one who kept accounts without sums, and a builder.",
+          "goal": "Read what they left behind, and tell {scholar} in {town}. The bookseller at home has a list."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "first",
+          "at": "scholar",
+          "when": "!greeted",
+          "does": "+greeted",
+          "text": "{scholar} has eleven books open, and is standing on a twelfth to reach the shelf outside the door.\n\n“Do you read?” asks {scholar}. “I don’t mean whether you can.”",
+          "ways": [
+            {
+              "say": "What are you looking for?",
+              "to": "looking",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Mostly signposts",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "again",
+          "at": "scholar",
+          "when": "!asked",
+          "does": "",
+          "text": "{scholar} has moved on to the thirteenth book. The twelfth has a footprint on it.",
+          "ways": [
+            {
+              "say": "What are you looking for?",
+              "to": "looking",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Mind the step",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "looking",
+          "at": "",
+          "when": "",
+          "does": "+asked",
+          "text": "“Three people who were in one room once, or near enough. A clerk. A builder. And somebody much later, with a cold cup and a warm stone. They all wrote it down, and none of them knew about the others.”\n\n“I’ve got half a page of each. If you find the rest, I’ll make tea.” {scholar} thinks. “I’ll buy tea.”",
+          "ways": [
+            {
+              "say": "I’ve read the one with the stone",
+              "to": "stone",
+              "when": "questions !stone",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the clerk’s",
+              "to": "ledger",
+              "when": "accounts !ledger",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the builder’s",
+              "to": "drawings",
+              "when": "builder !drawings",
+              "does": ""
+            },
+            {
+              "say": "I’ll keep my eyes open",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "stone",
+          "at": "",
+          "when": "",
+          "does": "+stone",
+          "text": "“That’s my teacher,” says {scholar}. “Dreadful handwriting. Dreadful soup.” {scholar} looks for a handkerchief and finds a bookmark. “Went out to look for a clerk, and left the door open, so that I’d know it was only for a minute.”",
+          "ways": [
+            {
+              "say": "I’ve read the clerk’s too",
+              "to": "ledger",
+              "when": "accounts !ledger",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the builder’s too",
+              "to": "drawings",
+              "when": "builder !drawings",
+              "does": ""
+            },
+            {
+              "say": "Put them side by side",
+              "to": "table",
+              "when": "ledger drawings",
+              "does": ""
+            },
+            {
+              "say": "I’m sorry",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ledger",
+          "at": "",
+          "when": "",
+          "does": "+ledger",
+          "text": "“Two columns and no sums?” {scholar} sits down, on a book. “Nobody forgets the sums. One leaves them out when one has already seen them.”",
+          "ways": [
+            {
+              "say": "I’ve read the one with the stone too",
+              "to": "stone",
+              "when": "questions !stone",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the builder’s too",
+              "to": "drawings",
+              "when": "builder !drawings",
+              "does": ""
+            },
+            {
+              "say": "Put them side by side",
+              "to": "table",
+              "when": "stone drawings",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "drawings",
+          "at": "",
+          "when": "",
+          "does": "+drawings",
+          "text": "“And the top room’s empty, in every single one?” {scholar} gets up and shuts a window. It wasn’t cold. “Then the builder knew it beforehand.”",
+          "ways": [
+            {
+              "say": "I’ve read the one with the stone too",
+              "to": "stone",
+              "when": "questions !stone",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the clerk’s too",
+              "to": "ledger",
+              "when": "accounts !ledger",
+              "does": ""
+            },
+            {
+              "say": "Put them side by side",
+              "to": "table",
+              "when": "stone ledger",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "table",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "{scholar} clears the table with one arm, and lays everything side by side. It’s quiet for a while. “It’s one night,” says {scholar}. “It’s the same night, three times.”\n\n“And there’s that sentence again. Bring it together, and it’ll be quiet. It’s at the end of every old book I own. I had to copy it as a child, for bad handwriting. And here somebody has put a line through it.”",
+          "ways": [
+            {
+              "say": "Who wrote it first?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Perhaps it’s true",
+              "to": "true",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "true",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Perhaps,” says {scholar}. “But who’d cross out something true in their own book, in ink?”",
+          "ways": [
+            {
+              "say": "Who wrote it first?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "who",
+          "at": "",
+          "when": "",
+          "does": "+sent",
+          "text": "“Whatever is left of those papers went to {rivalTown}. They don’t let me in any more. I corrected the date on their gate.”",
+          "ways": [
+            {
+              "say": "They’ll let me in",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "tableAgain",
+          "at": "scholar",
+          "when": "sent !bill",
+          "does": "",
+          "text": "The three lie side by side on the table. {scholar} has put a cup on the fourth corner. “They don’t let me in, in {rivalTown},” says {scholar}. “They might let you.”",
+          "ways": [
+            {
+              "say": "I’m on my way",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "sideBySide",
+          "at": "scholar",
+          "when": "stone ledger drawings !sent",
+          "does": "",
+          "text": "“That’s all three,” says {scholar}, and is already pushing things off the table.",
+          "ways": [
+            {
+              "say": "Put them side by side",
+              "to": "table",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Another time",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "waiting",
+          "at": "scholar",
+          "when": "asked !sent",
+          "does": "",
+          "text": "“Well?” says {scholar}. “Clerk? Builder? Anybody?”",
+          "ways": [
+            {
+              "say": "I’ve read the one with the stone",
+              "to": "stone",
+              "when": "questions !stone",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the clerk’s",
+              "to": "ledger",
+              "when": "accounts !ledger",
+              "does": ""
+            },
+            {
+              "say": "I’ve read the builder’s",
+              "to": "drawings",
+              "when": "builder !drawings",
+              "does": ""
+            },
+            {
+              "say": "Not yet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "archiveShut",
+          "at": "archivist",
+          "when": "!sent",
+          "does": "",
+          "text": "“We’re closed,” says {archivist}. “We’ve been closed for sixty years. People keep asking.”",
+          "ways": [
+            {
+              "say": "Good day",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "archive",
+          "at": "archivist",
+          "when": "!bill",
+          "does": "",
+          "text": "“From {scholar}?” {archivist} says the name as if it were a smell. “We don’t show those papers to anybody,” and is already fetching the ladder.\n\nIt’s a bill. For copying one sentence into every book in the land, at the end, in a fair hand. Nine hundred books, paid in advance.",
+          "ways": [
+            {
+              "say": "Who paid it?",
+              "to": "paid",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "When was that?",
+              "to": "date",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "paid",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“The council.” {archivist} turns it round for you. “All of them signed. You never see that. They couldn’t agree on lunch.”",
+          "ways": [
+            {
+              "say": "When was that?",
+              "to": "date",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "date",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "{archivist} puts a finger on the corner, and leaves it there. “Eleven days before that night,” says {archivist}. “I thought for thirty years that it was a slip of the pen. Who pays to have something mended that isn’t broken yet?”",
+          "ways": [
+            {
+              "say": "May I take it?",
+              "to": "copy",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "copy",
+          "at": "",
+          "when": "",
+          "does": "+bill",
+          "text": "{archivist} copies it out for you, all of it, even the stain. “The stain matters,” says {archivist}. “And tell {scholar} that the date on the gate was right.”",
+          "ways": [
+            {
+              "say": "I’ll tell them",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "archiveAfter",
+          "at": "archivist",
+          "when": "",
+          "does": "",
+          "text": "Somebody has painted over the date on the gate, and painted a new one. It’s the one {scholar} said. “Not a word,” says {archivist}.",
+          "ways": [
+            {
+              "say": "Not a word",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "bill",
+          "at": "scholar",
+          "when": "bill !over",
+          "does": "",
+          "text": "{scholar} reads it standing up. Then {scholar} reads the corner. “Before,” says {scholar}.\n\n“So it isn’t advice. It’s an order. And I’ve written it out a hundred times, for bad handwriting.”",
+          "ways": [
+            {
+              "say": "Everybody should know",
+              "to": "public",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Tell those who rule, quietly",
+              "to": "told",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "People live by that sentence. Put it away",
+              "to": "kept",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Let me think about it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "public",
+          "at": "",
+          "when": "",
+          "does": "+public +over",
+          "text": "{scholar} nails it to the door, crooked. By evening two other notes hang beside it, and correct the spelling. Nobody has asked about the date.\n\n“It’s up,” says {scholar}. “That’s all one can do with a thing. Hang it where somebody can walk into it.”",
+          "ways": [
+            {
+              "say": "Buy me that tea",
+              "to": "tea",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "told",
+          "at": "",
+          "when": "",
+          "does": "+told +over",
+          "text": "It takes {scholar} the whole afternoon to write four letters, and one of them is an apology.\n\n“They’ll say thank you,” says {scholar}. “They’ll say that it’s a very old sentence, and that it’s always been there.”",
+          "ways": [
+            {
+              "say": "Buy me that tea",
+              "to": "tea",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "kept",
+          "at": "",
+          "when": "",
+          "does": "+kept +over",
+          "text": "{scholar} lays it between two pages, and closes the book, and puts the book where it was. “My teacher would have said the same,” says {scholar}. “Or thrown the soup at us.”",
+          "ways": [
+            {
+              "say": "Buy me that tea",
+              "to": "tea",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "tea",
+          "at": "",
+          "when": "",
+          "does": "lived:scholar",
+          "text": "It’s good tea. {scholar} shakes your hand across the table to say thank you, and then doesn’t let go.\n\n“You’re very warm,” says {scholar}. “It’s the cup, of course.” {scholar} turns back a page in the sheets with the stone, and reads it, and closes the book. “Have you eaten? You should eat something. There’s soup.”",
+          "ways": [
+            {
+              "say": "Is it your teacher’s soup?",
+              "to": "soup",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’d like that",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "soup",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“I’m afraid so,” says {scholar}, and gives you the bigger bowl.",
+          "ways": [
+            {
+              "say": "Eat it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "at": "scholar",
+          "when": "",
+          "does": "",
+          "text": "{scholar} looks up, and smiles, and moves the cup away from the papers. “Sit,” says {scholar}. “You needn’t read anything.”",
+          "ways": [
+            {
+              "say": "Sit for a while",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "on": true,
+      "place": "home",
+      "title": "A crack in the glass",
+      "names": [
+        {
+          "key": "healer",
+          "any": [
+            "Merel Voss",
+            "Aldis Thorn",
+            "Beck Lowrie"
+          ]
+        },
+        {
+          "key": "maker",
+          "any": [
+            "Ottmar Glas",
+            "Rosamund Pell",
+            "Tibor Lenz"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "healer",
+          "at": "own",
+          "title": "{healer}",
+          "trade": "Healer",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "casts",
+          "years": 44,
+          "woman": false
+        },
+        {
+          "id": "maker",
+          "at": "rival",
+          "title": "{maker}",
+          "trade": "Artisan",
+          "picture": "",
+          "door": 2,
+          "look": "",
+          "creature": "",
+          "when": "sent",
+          "years": 66,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "cracked",
+          "text": "It was the glass. {healer} was very quick to agree.",
+          "goal": ""
+        },
+        {
+          "when": "truth",
+          "text": "I told {healer} about the stone. {healer} asked whether I sleep well.",
+          "goal": ""
+        },
+        {
+          "when": "lost",
+          "text": "I said that I’d lost it. {healer} looked relieved.",
+          "goal": ""
+        },
+        {
+          "when": "same",
+          "text": "{maker} has a stone that doesn’t get cold. The glass sings the same note for it and for me.",
+          "goal": "Go back to {healer} in {town}."
+        },
+        {
+          "when": "sent",
+          "text": "The healer’s glass is meant to hum. With me it rang, and so did the window. {healer} says it’s cracked.",
+          "goal": "Take the glass to {maker}, who made it, in {rivalTown}."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "first",
+          "at": "healer",
+          "when": "!sent",
+          "does": "",
+          "text": "{healer} is holding a small glass up to the light, and tapping it.\n\n“They give us these at the school. You hold it, and it hums, and then we know how much somebody has in them. It’s one note. Two, if they’re going to be a nuisance.”",
+          "ways": [
+            {
+              "say": "May I?",
+              "to": "hold",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "What’s it good for?",
+              "to": "for",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’d better not touch it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "for",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“So that nobody tries something big, and falls over dead. It’s happened. It was very embarrassing for the school.”",
+          "ways": [
+            {
+              "say": "May I?",
+              "to": "hold",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Another time",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "hold",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It doesn’t hum. It rings, as a glass does when you run a wet finger round it. In the house a second one starts, and then the window.\n\n“Give it back,” says {healer}. “Please.” It takes a while to stop.",
+          "ways": [
+            {
+              "say": "Is it supposed to do that?",
+              "to": "crack",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "crack",
+          "at": "",
+          "when": "",
+          "does": "+sent",
+          "text": "“It’s cracked,” says {healer}, and turns it round and round, looking for the crack.\n\n“{maker} made it, in {rivalTown}. {maker} will say that there’s nothing wrong with it. {maker} always does. If you’re going that way, would you take it?”",
+          "ways": [
+            {
+              "say": "I’ll take it",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "waiting",
+          "at": "healer",
+          "when": "!same",
+          "does": "",
+          "text": "“Any news of my glass?” asks {healer}. The new one on the shelf has a cloth over it.",
+          "ways": [
+            {
+              "say": "Not yet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "maker",
+          "at": "maker",
+          "when": "!same",
+          "does": "",
+          "text": "“There’s nothing wrong with it,” says {maker}, before you’ve unpacked it.\n\n{maker} holds it. It hums one small note, a little flat. “That’s me. I’ve always been a little flat.”",
+          "ways": [
+            {
+              "say": "Now let me",
+              "to": "ring",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "ring",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "It rings. On the shelves forty glasses ring with it.\n\n{maker} doesn’t look at you, and doesn’t look at the shelves. {maker} looks at a box by the door, with straw in it.",
+          "ways": [
+            {
+              "say": "What’s in the box?",
+              "to": "box",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "box",
+          "at": "",
+          "when": "",
+          "does": "+same lived:glass",
+          "text": "“It’s a stone. A carter sold it to me, to test them with. It doesn’t get cold.” {maker} sets the glass down beside it. It’s the same note. It’s as if somebody were humming along.\n\n“Well,” says {maker} after a while. “There’s a crack in it after all.” You get a new one, for nothing. “Tell {healer} that it was the glass.”",
+          "ways": [
+            {
+              "say": "I’ll tell {healer}",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "makerAfter",
+          "at": "maker",
+          "when": "",
+          "does": "",
+          "text": "{maker} has moved the box to the cellar. “It was in the way,” says {maker}.",
+          "ways": [
+            {
+              "say": "Good day",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "back",
+          "at": "healer",
+          "when": "same !over",
+          "does": "",
+          "text": "“And?” says {healer}. “It was cracked, wasn’t it?”",
+          "ways": [
+            {
+              "say": "It was cracked",
+              "to": "cracked",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "It rings the same for a warm stone",
+              "to": "truth",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ve lost it",
+              "to": "lost",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Let me think",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "cracked",
+          "at": "",
+          "when": "",
+          "does": "+cracked +over",
+          "text": "“I knew it!” says {healer}, so quickly that you know {healer} didn’t.",
+          "ways": [
+            {
+              "say": "Here’s a new one",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "truth",
+          "at": "",
+          "when": "",
+          "does": "+truth +over",
+          "text": "{healer} wraps the new glass up again without trying it on anybody. “Stones do all sorts of things,” says {healer}.\n\n“Do you sleep well?” asks {healer} then. “I only ask. I ask everybody.”",
+          "ways": [
+            {
+              "say": "I dream a lot",
+              "to": "",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Like a stone",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "lost",
+          "at": "",
+          "when": "",
+          "does": "+lost +over",
+          "text": "“Oh, good,” says {healer}. “I mean, what a pity.”",
+          "ways": [
+            {
+              "say": "What a pity",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "at": "healer",
+          "when": "",
+          "does": "",
+          "text": "“Next!” calls {healer}, and then sees that it’s you, and pulls out the chair.",
+          "ways": [
+            {
+              "say": "I’m quite well",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supper",
+      "on": true,
+      "place": "home",
+      "title": "The same supper",
+      "names": [
+        {
+          "key": "host",
+          "any": [
+            "Dorrit Amsel",
+            "Hob Tanner",
+            "Gerda Lund"
+          ]
+        },
+        {
+          "key": "clerk",
+          "any": [
+            "Pim Harrow",
+            "Else Winter",
+            "Joss Marl"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "host",
+          "at": "own",
+          "title": "{host}",
+          "trade": "Merchant",
+          "picture": "",
+          "door": 2,
+          "look": "",
+          "creature": "",
+          "when": "likes",
+          "years": 58,
+          "woman": false
+        },
+        {
+          "id": "clerk",
+          "at": "rival",
+          "title": "{clerk}",
+          "trade": "Baker",
+          "picture": "",
+          "door": 0,
+          "look": "",
+          "creature": "",
+          "when": "asked",
+          "years": 31,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "family",
+          "text": "It’s a family, {host} says. We’ve all got somebody’s ears.",
+          "goal": ""
+        },
+        {
+          "when": "blanket",
+          "text": "It was never the same person, and it was always the same blanket.",
+          "goal": ""
+        },
+        {
+          "when": "written",
+          "text": "I’m in the book now. The chair beside me was empty.",
+          "goal": ""
+        },
+        {
+          "when": "found",
+          "text": "Somebody ate like me ninety years ago, and forty years before that. They were never the same person.",
+          "goal": "Tell {host} in {town}."
+        },
+        {
+          "when": "asked",
+          "text": "Two hundred years ago somebody ate {meal} at an inn in {town}, exactly as I do. They had something in a blanket with them. It had its own chair.",
+          "goal": "Ask in {rivalTown} whether they ever came by there."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "first",
+          "at": "host",
+          "when": "!asked",
+          "does": "",
+          "text": "{host} is airing old guest books on the wall, and holding one shut with an elbow. “You’re the one with the {meal},” says {host}. “Crusts to the left, and the spoon upside down.”\n\n“Read this. It’s two hundred years old.” The hand is very neat. “Had {meal}. Crusts to the left. Spoon upside down. Paid. Was polite to the dog.”",
+          "ways": [
+            {
+              "say": "Lots of people like {meal}",
+              "to": "lots",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Who was it?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’m always polite to dogs",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "lots",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“With the spoon upside down?” says {host}. “I’ve been doing this for forty years. It’s you, and it’s this one.”",
+          "ways": [
+            {
+              "say": "Who was it?",
+              "to": "who",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "There are odd people everywhere",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "who",
+          "at": "",
+          "when": "",
+          "does": "+asked",
+          "text": "“There’s no name. Only that they had something with them, wrapped in a blanket, and gave it its own chair. That’s why it’s in the book. They were charged for the chair.”\n\n“The next stop would have been {rivalTown}. They never throw anything away there. I’d love to know whether they got that far.”",
+          "ways": [
+            {
+              "say": "I’ll ask",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "waiting",
+          "at": "host",
+          "when": "!found",
+          "does": "",
+          "text": "“I tried it with the spoon upside down,” says {host}. “I don’t see what you get out of it.”",
+          "ways": [
+            {
+              "say": "Neither do I",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "clerk",
+          "at": "clerk",
+          "when": "!found",
+          "does": "",
+          "text": "“Guest books? Of course. For which year?” {clerk} is already on the ladder. You say what you’re looking for, and {clerk} comes down again. “Oh. That one.”",
+          "ways": [
+            {
+              "say": "You know about it?",
+              "to": "know",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’ll come back",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "at": "",
+          "when": "",
+          "does": "+found lived:supper",
+          "text": "“My mother showed me. Look, ninety years ago. Had {meal}. Crusts to the left, spoon upside down, and a blanket on the other chair. And forty years before that, here. That’s another hand and another coat, and it’s the same supper.”\n\n“It’s never the same person,” says {clerk}. “My mother said it must be a family.”",
+          "ways": [
+            {
+              "say": "It must be",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "clerkAfter",
+          "at": "clerk",
+          "when": "",
+          "does": "",
+          "text": "“If you want the {meal},” says {clerk}, “I’ve already turned the spoon round.”",
+          "ways": [
+            {
+              "say": "How kind",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "back",
+          "at": "host",
+          "when": "found !over",
+          "does": "",
+          "text": "“So did they get there?” {host} has put the guest book down, which is rare.",
+          "ways": [
+            {
+              "say": "It’s a family. It runs in the blood",
+              "to": "family",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Never the same person. Always the same blanket",
+              "to": "blanket",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Write me in as well",
+              "to": "written",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Let me think",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "at": "",
+          "when": "",
+          "does": "+family +over",
+          "text": "“That’ll be it,” says {host}. “I’ve got my grandfather’s ears. He didn’t want them back.”",
+          "ways": [
+            {
+              "say": "They suit you",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "blanket",
+          "at": "",
+          "when": "",
+          "does": "+blanket +over",
+          "text": "{host} thinks about it. “Then I charged the wrong one,” says {host} slowly, and shuts the book, and laughs, but not for very long.",
+          "ways": [
+            {
+              "say": "It was only a chair",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "written",
+          "at": "",
+          "when": "",
+          "does": "+written +over",
+          "text": "{host} writes: had {meal}, crusts to the left, spoon upside down. Then {host} looks up. “And the other chair?”\n\nThere’s nobody on it. There’s nothing on it at all. “No blanket,” writes {host}, and sounds almost disappointed.",
+          "ways": [
+            {
+              "say": "Was I polite to the dog?",
+              "to": "dog",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "What do I owe you?",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "dog",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“You haven’t met him yet,” says {host}. Then the dog comes in, and lies down on your feet.",
+          "ways": [
+            {
+              "say": "Hello, dog",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "at": "host",
+          "when": "",
+          "does": "",
+          "text": "“The usual?” asks {host}.",
+          "ways": [
+            {
+              "say": "The usual",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dogs",
+      "on": true,
+      "place": "home",
+      "title": "What the dogs look at",
+      "names": [
+        {
+          "key": "watch",
+          "any": [
+            "Harl Benning",
+            "Ida Crook",
+            "Sorley Pike"
+          ]
+        },
+        {
+          "key": "keeper",
+          "any": [
+            "Wendel Stroud",
+            "Maud Fairlie",
+            "Anselm Kray"
+          ]
+        }
+      ],
+      "spots": [
+        {
+          "id": "watch",
+          "at": "own",
+          "title": "{watch}",
+          "trade": "Guard",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "surge",
+          "years": 49,
+          "woman": false
+        },
+        {
+          "id": "keeper",
+          "at": "rival",
+          "title": "{keeper}",
+          "trade": "Scholar",
+          "picture": "",
+          "door": 1,
+          "look": "",
+          "creature": "",
+          "when": "asked",
+          "years": 74,
+          "woman": false
+        }
+      ],
+      "journal": [
+        {
+          "when": "habit",
+          "text": "Dogs do that, says {watch}. It’s in a book, so it must be true.",
+          "goal": ""
+        },
+        {
+          "when": "seeing",
+          "text": "They were seeing somebody off. {watch} didn’t write that down.",
+          "goal": ""
+        },
+        {
+          "when": "wiped",
+          "text": "{watch} has wiped the chalk off the wall.",
+          "goal": ""
+        },
+        {
+          "when": "read",
+          "text": "It’s in the old book too, sooner and sooner. Then one night the great hearth went out, and all the dogs got up and walked to the east gate, as if they were seeing somebody off.",
+          "goal": "Tell {watch} in {town}."
+        },
+        {
+          "when": "asked",
+          "text": "Some nights the dogs of {town} all sit down and look the same way. It’s wherever I’m asleep, and last time it came sooner than before.",
+          "goal": "Find the old night watch’s book in {rivalTown}."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "first",
+          "at": "watch",
+          "when": "!asked",
+          "does": "",
+          "text": "{watch} is counting chalk marks on a wall, and the gaps between them, and shaking a head over it.\n\n“It’s the dogs,” says {watch}. “Some nights they get up, all of them, and sit down facing the same way. They don’t bark. They just look. And this time it was sooner than the last.”",
+          "ways": [
+            {
+              "say": "Which way?",
+              "to": "where",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Perhaps there’s a cat",
+              "to": "cat",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Good night, then",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "cat",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“Eleven dogs,” says {watch}. “For one cat?”",
+          "ways": [
+            {
+              "say": "Which way do they look?",
+              "to": "where",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "A big cat",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "where",
+          "at": "",
+          "when": "",
+          "does": "",
+          "text": "“I went along with them last time.” {watch} scratches at the chalk. “It’s where you were asleep. I put down that it was the kitchen. Sausages.”\n\nYou count back. You’d been feeling well on those days. You’d been feeling very well.",
+          "ways": [
+            {
+              "say": "Has it happened before?",
+              "to": "before",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "It’ll be the sausages",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "at": "",
+          "when": "",
+          "does": "+asked",
+          "text": "“Not here. But my grandmother told it about the city that burned. The night watch there kept a book, and it’s ended up in {rivalTown}. If you ever get that far, see whether it’s got dogs in it.”",
+          "ways": [
+            {
+              "say": "I’ll have a look",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "waiting",
+          "at": "watch",
+          "when": "!read",
+          "does": "",
+          "text": "“They’re all asleep,” whispers {watch}. “It isn’t time yet.”",
+          "ways": [
+            {
+              "say": "I’ll be quiet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeper",
+          "at": "keeper",
+          "when": "!read",
+          "does": "",
+          "text": "“Dogs?” The book falls open at the page by itself. Somebody else has looked for it, often.\n\n“Every seventh night the dogs sit down and look toward the hearth,” reads {keeper}. “We take it as a compliment to the cooks.” A few pages on it’s every fifth night. Then it’s every third.",
+          "ways": [
+            {
+              "say": "Is there more?",
+              "to": "more",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "That’s all I wanted",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "more",
+          "at": "",
+          "when": "",
+          "does": "+read lived:dogs",
+          "text": "“Tonight the hearth went out. There was a great noise, and a great deal of running. The dogs got up, every one of them, and walked to the east gate. They weren’t in a hurry. It was as if they were seeing somebody off.”\n\n{keeper} turns the page. The next one is empty, and so are all the others.",
+          "ways": [
+            {
+              "say": "Thank you",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "keeperAfter",
+          "at": "keeper",
+          "when": "",
+          "does": "",
+          "text": "{keeper} has a small dog under the desk. It gets up when you come in, and sits down again, facing you.",
+          "ways": [
+            {
+              "say": "Good dog",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "back",
+          "at": "watch",
+          "when": "read !over",
+          "does": "",
+          "text": "“Has it got dogs in it?” asks {watch}.",
+          "ways": [
+            {
+              "say": "It has. They’ve always done that",
+              "to": "habit",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "They were seeing somebody off",
+              "to": "seeing",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "I’d wipe that off, if I were you",
+              "to": "wiped",
+              "when": "",
+              "does": ""
+            },
+            {
+              "say": "Later",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "habit",
+          "at": "",
+          "when": "",
+          "does": "+habit +over",
+          "text": "“There you are,” says {watch}, very pleased. “It’s just something that dogs do.”",
+          "ways": [
+            {
+              "say": "It’s just something they do",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "seeing",
+          "at": "",
+          "when": "",
+          "does": "+seeing +over",
+          "text": "{watch} looks down the street for a while. “I hope they got there,” says {watch}.",
+          "ways": [
+            {
+              "say": "So do I",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "wiped",
+          "at": "",
+          "when": "",
+          "does": "+wiped +over",
+          "text": "{watch} does it with a sleeve. A dog comes round the corner, and looks at the wall, and looks at you, and sits down.",
+          "ways": [
+            {
+              "say": "Go home, dog",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "at": "watch",
+          "when": "",
+          "does": "",
+          "text": "“It’s a quiet night,” says {watch}. Behind you eleven dogs are breathing.",
+          "ways": [
+            {
+              "say": "Very quiet",
+              "to": "",
+              "when": "",
+              "does": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
