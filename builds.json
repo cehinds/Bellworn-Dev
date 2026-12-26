@@ -8,7 +8,15 @@
       "lifetimeBuild": 1351,
       "id": "44fd1201a74195760e23",
       "staged": "2026-12-26T19:51:55.622Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Held buttons and LT: a nudged mouse no longer breaks them while you hold. Still being tested. Carts and barrels are solid.",
+      "whatsNew": [
+        "Held buttons and LT: a nudged mouse no longer breaks them while you hold. Still being tested",
+        "With no button held, a moved mouse still switches to mouse and keys",
+        "Carts, barrels and crates are solid",
+        "Pale stand-in animals get their real look as soon as it has loaded",
+        "Copper walls are less bright"
+      ]
     },
     {
       "channel": "dev",
@@ -25,7 +33,15 @@
       "downloadTag": "dev-0.1.11.80-1350-903e36fda7",
       "downloadVersion": "0.1.11.80 #1350",
       "installerBytes": 765899066,
-      "installerSha256": "da530d3483f7267980325fe1cb8d4ed4792e6eaf5493eabced21668910deb562"
+      "installerSha256": "da530d3483f7267980325fe1cb8d4ed4792e6eaf5493eabced21668910deb562",
+      "whereToLook": "At a tree, tap A to climb and hold A to cut wood. Walls you build in towns show. With Windows installer.",
+      "whatsNew": [
+        "At a tree: tap A to climb, hold A to cut wood",
+        "Walls you build in towns show where you placed them",
+        "Tree roots sit in the ground",
+        "The sneaking eye reads as an eye",
+        "Copper walls are still too bright"
+      ]
     },
     {
       "channel": "dev",
@@ -35,7 +51,15 @@
       "lifetimeBuild": 1349,
       "id": "d333c5d7c688bdc6c0af",
       "staged": "2026-12-26T19:15:33.914Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Trees, rocks and troughs are solid. Mining swings with both hands, and the stone comes at the blow. Cows look like cows.",
+      "whatsNew": [
+        "Trees, rocks and troughs are solid: you walk around them",
+        "Mining swings with both hands, and the stone comes at the blow",
+        "Rounder animals and books",
+        "The hero gets up facing you and stretches",
+        "The view still swings behind everyone when you wake by the fire"
+      ]
     },
     {
       "channel": "dev",
@@ -52,7 +76,16 @@
       "downloadTag": "dev-0.1.11.78-1348-8d7fd809a2",
       "downloadVersion": "0.1.11.78 #1348",
       "installerBytes": 765776273,
-      "installerSha256": "e7da670a28c7e977b57c2b70d9d27e956f4657ce662ea8c8b8457f64e69ed003"
+      "installerSha256": "e7da670a28c7e977b57c2b70d9d27e956f4657ce662ea8c8b8457f64e69ed003",
+      "whereToLook": "Wash or drink at troughs, swing a pickaxe at rocks, train your own weapon, and see clearly when you sneak or pause.",
+      "whatsNew": [
+        "Your pack lies by the hospital bed, your weapon by the door",
+        "Training shows your own weapon's moves, and the hero stretches after sleep",
+        "Troughs: drink, wash, break the ice. Rocks: use a pickaxe",
+        "Clear signs for sneaking and for pause",
+        "Shallow water at the banks",
+        "Cutting wood does not work yet"
+      ]
     },
     {
       "channel": "dev",
@@ -69,7 +102,14 @@
       "downloadTag": "dev-0.1.11.77-1347-70638715e4",
       "downloadVersion": "0.1.11.77 #1347",
       "installerBytes": 763873819,
-      "installerSha256": "094e46ca7ee0b55599c189f9b3e949a7638c438646c718fedad73d83966eab23"
+      "installerSha256": "094e46ca7ee0b55599c189f9b3e949a7638c438646c718fedad73d83966eab23",
+      "whereToLook": "A held button acts once. Wading into lakes and streams no longer drops you or bends the ground. With Windows installer.",
+      "whatsNew": [
+        "A held button acts once until you let go",
+        "Wading into lakes and streams no longer drops you",
+        "The ground keeps its shape at the water",
+        "Your pack and sword in the hospital do not show yet"
+      ]
     },
     {
       "channel": "dev",
@@ -79,7 +119,12 @@
       "lifetimeBuild": 1346,
       "id": "9505c7dec64f833d48ee",
       "staged": "2026-12-26T18:15:31.660Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Animals are solid: you walk around them. Text no longer speaks about people in the third person while they talk.",
+      "whatsNew": [
+        "Animals are solid: you and your company walk around them",
+        "Lines under a name are spoken by that person (not yet seen everywhere)"
+      ]
     },
     {
       "channel": "dev",
@@ -89,7 +134,14 @@
       "lifetimeBuild": 1345,
       "id": "f22c6df8c72ae12b6d0d",
       "staged": "2026-12-26T18:03:44.872Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "A name you wrote stays when you go back. Body type 1 and 2. Choosing spells starts empty, with your picks at the top.",
+      "whatsNew": [
+        "A name you wrote stays when you go back",
+        "Body type 1 and Body type 2 instead of man and woman",
+        "Choosing spells starts empty, with your picks in a row at the top",
+        "Leaving without setting them keeps the default spells"
+      ]
     },
     {
       "channel": "dev",
@@ -99,7 +151,14 @@
       "lifetimeBuild": 1344,
       "id": "5011218fa9a49b1f55ca",
       "staged": "2026-12-26T17:54:02.177Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "LT with a direction acts once until let go. The hero's name changes only on Y or X. You see your own room when choosing.",
+      "whatsNew": [
+        "LT with a direction acts once until you let go (a moved mouse could still break it)",
+        "The hero's name rolls only on Y, or X on the keyboard",
+        "Rain and fights wear down what you have on",
+        "Faces look toward you when you wake"
+      ]
     },
     {
       "channel": "dev",
