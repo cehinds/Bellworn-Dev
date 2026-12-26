@@ -1,17 +1,10 @@
 {
   "channel": "dev",
-  "source": "edabad84500c7c47aca678196f58ca8c5196f4c7",
+  "source": "2043117a0af165168f2a94616591a28dcb9d38f2",
   "branch": "HEAD",
-  "version": "0.1.11.56",
-  "lifetimeBuild": 1326,
-  "id": "22632ce6a2be0d767b78",
-  "staged": "2026-12-26T12:25:29.974Z",
-  "downloads": [
-    "installer"
-  ],
-  "downloadRepo": "Bellworn-Dev",
-  "downloadTag": "dev-0.1.11.56-1326-22632ce6a2",
-  "downloadVersion": "0.1.11.56 #1326",
-  "installerBytes": 751295768,
-  "installerSha256": "b6068b9eae9ca722a8983064ad16befe9c195d3f48ffb08951e5c9458713597c"
+  "version": "0.1.11.57",
+  "lifetimeBuild": 1327,
+  "id": "b5eabfcb746bb606cfd4",
+  "staged": "2026-12-26T12:53:24.006Z",
+  "downloads": []
 }
