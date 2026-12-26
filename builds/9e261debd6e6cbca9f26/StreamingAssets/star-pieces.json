@@ -1,0 +1,53 @@
+{
+  "about": "The fragments of the star (Docs/Fragments.md): how many there are, how far apart they lie, who can't stand whom, and which discovery lets a nation feel magic. Words for the player are elsewhere. Read by StarPieces.cs and SenseHolders.cs.",
+  "whole": 5,
+  "splintersLeast": 4,
+  "splintersMost": 5,
+  "needed": 3,
+  "promised": 18,
+  "promisedMonths": 4,
+  "perPlace": 3,
+  "spacing": 120,
+  "apart": 14,
+  "nearTown": [ 14, 44 ],
+  "unseen": 26,
+  "sameMind": 70,
+  "majorWeight": 3,
+  "minorWeight": 1,
+  "rivalWeight": 2,
+  "togetherWithin": 12,
+  "title": "Something in the grass",
+  "take": "Take it",
+  "leave": "Leave it where it is",
+  "taken": "It fits in a pocket. The pocket stays warm.",
+  "cast": [
+    { "id": "notice", "rival": "heir", "always": true, "lies": "guild", "look": "CrystalQuartz_A", "finds": "A splinter, folded once like a letter. It is warm. Holding it, you remember that you owe somebody an answer." },
+    { "id": "blade", "rival": "village", "always": true, "lies": "crown", "relic": "sword", "look": "CrystalStorm_A", "finds": "A black splinter. The grass around it is cut, very cleanly, and nobody has been here with a scythe." },
+    { "id": "winter", "rival": "hill", "always": true, "lies": "field", "relic": "shield", "look": "CrystalFrost_A", "finds": "A splinter in a ring of frost. The frost doesn’t melt under your hand." },
+    { "id": "bell", "rival": "shares", "always": true, "lies": "crown", "look": "CrystalStorm_B", "finds": "A splinter that hums. For a moment it sounds like somebody saying your name in the next room." },
+    { "id": "beast", "rival": "cart", "always": true, "lies": "wild", "look": "CrystalGrave_A", "finds": "A splinter with tooth marks on it. Something has tried to eat it, and then slept beside it." },
+    { "id": "cart", "rival": "beast", "lies": "town", "look": "CrystalDawn_A", "finds": "A splinter under a scrap of cloth. Somebody has covered it up, as one covers a child." },
+    { "id": "shares", "rival": "bell", "lies": "market", "look": "CrystalQuartz_B", "finds": "A splinter among three buttons and a coin. You didn’t put them there. You’d like to keep them." },
+    { "id": "heir", "rival": "notice", "lies": "small", "look": "CrystalDawn_B", "finds": "A splinter as big as a marble. It rolls a little way off when you reach for it, and waits." },
+    { "id": "village", "rival": "blade", "lies": "far", "relic": "tome", "look": "CrystalVerdant_A", "finds": "A smooth splinter. You came here for something else, you think. It was something kind." },
+    { "id": "hill", "rival": "winter", "lies": "wild", "relic": "staff", "look": "CrystalVerdant_B", "finds": "A splinter, half in the ground, at the end of a furrow. The furrow comes from the south." }
+  ],
+  "ground": { "greatGift": 12, "smallGift": 2, "giftMost": 20, "spoiled": 40, "stayFull": 40, "stayGift": 10, "stayWeight": 3, "calm": 5, "perWeight": 4, "unrestMost": 40 },
+  "sense": {
+    "branches": [
+      { "branch": "technology", "field": "Craft" },
+      { "branch": "society", "field": "Lore" },
+      { "branch": "magic", "field": "Arcana" },
+      { "branch": "faith", "field": "Warding" }
+    ],
+    "tierOfRank": [ 0, 1, 1, 2, 3 ],
+    "first": 4,
+    "perRank": 9,
+    "perMonth": 5,
+    "most": 85,
+    "gateRank": 4,
+    "quietDays": 3,
+    "hunted": 12,
+    "huntedByPiece": 25
+  }
+}
