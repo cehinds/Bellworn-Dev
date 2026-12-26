@@ -1,0 +1,62 @@
+{
+ "about": "Second file for finding home. pieces: what any resident may know, by kind of piece. overheard: said aloud near the hospital or guild hall. comesUp: walks up to the hero. holdsBack: knows, won't say yet. {place}, {region}, {side} a direction, {mark} a landmark on the way, {road}, {party} the adventurers going there, {day}. moods as in findinghome.json. Version one: pieces, overheard, comesUp, holdsBack, marks, late. Later: arrival, survivors.",
+ "overheard": [
+  "“{place}. That was it! It’s been on my tongue all week.”",
+  "“There was a town {side} of here. I’m telling you. There was a town.”",
+  "“My aunt wrote to me from somewhere. I can’t read the name any more. The ink’s gone.”",
+  "“They sold me a map, and there’s a hole in it. Not a tear. A hole where a town should be.”"
+ ],
+ "comesUp": {
+  "open": ["“You’re the one asking about {place}, aren’t you?”", "“I’ve been trying to remember something for you.”"],
+  "short": ["“You. {place}. I know a bit.”"],
+  "wary": ["“Don’t look round. You asked about {place}.”"]
+ },
+ "holdsBack": {
+  "open": ["“There’s something about that name. Let me finish here first.”"],
+  "short": ["“Maybe. I’m working.”"],
+  "wary": ["“And who are you, that you want to know?”"]
+ },
+ "pieces": {
+  "where": {
+   "open": [["“{side} of here. Past {mark}. I remember the smell of the place, not the name.”"], ["“It’s in {region}. My father walked there for work. Two days, he said.”"]],
+   "short": [["“{region}. That’s all I’ve got.”"]],
+   "wary": [["“Look {side}. You didn’t hear it from me.”"]]
+  },
+  "way": {
+   "open": [["“Don’t take {road}. There’s an old cart track behind {mark}. Nobody’s mended it, but it goes.”"]],
+   "short": [["“Cart track. Behind {mark}.”"]],
+   "wary": [["“There’s a track the smugglers use. I’ve heard. From somebody.”"]]
+  },
+  "state": {
+   "open": [["“The birds don’t fly over it. I used to watch them turn.”"], ["“Somebody’s still there. I saw smoke from one chimney. One.”"]],
+   "short": [["“It’s bad there. Bring food.”"]],
+   "wary": [["“People went to look. One came back, and couldn’t say what for.”"]]
+  },
+  "company": {
+   "open": [["“{party} are going out that way on {day}. They’ve heard there’s good loot. Ask them.”"]],
+   "short": [["“{party}. They leave on {day}.”"]],
+   "wary": [["“{party} want to dig there. If it was your home, I’d go with them. To watch them.”"]]
+  }
+ },
+ "marks": ["“Give me your map. There. No, a bit left. There.”"],
+ "together": "Now I know where to go.",
+ "late": {
+  "early": ["“If anybody’s left out there, they won’t hold out for ever.”"],
+  "mid": ["“I saw smoke {side} of here last month. Not lately.”"],
+  "very": ["“Nobody’s come from that way in a long time.”"]
+ },
+ "arrival": {
+  "holding": ["“Stop there! … Wait. I know that walk.”"],
+  "half": ["“We laid the table. Then I looked up, and it was only me.”"],
+  "taken": ["“Lost? There’s nothing here. Never was. Move on.”"],
+  "strangers": ["“This is our house. My grandmother was born in that room.”", "“Why have you got a key?”"],
+  "ash": ["“You’re the first one who came back.”"]
+ },
+ "survivors": {
+  "avenger": { "first": ["“I know what did it. I’ve got its tooth. I want the rest.”"], "asks": ["“You were there too. Come and finish it with me.”"], "goes": ["“Then I’ll go alone. Don’t wake me if you mean to stop me.”"] },
+  "rebuilder": { "first": ["“Mind the wall. I only just got it to stand up.”"], "asks": ["“Twelve people and a roof before winter. That’s all a village is.”"], "goes": ["“Go, then. I’ll keep you a door.”"] },
+  "guilty": { "first": ["“You shouldn’t have come. I mean, I’m glad. I mean …”"], "asks": ["“Let me carry something. Please. I’ll carry anything.”"], "goes": ["“I’ll be here. I’m always here now.”"],
+      "truth": ["“I heard them calling, and I ran. I’ve told everybody I was asleep.”"] },
+  "seeker": { "first": ["“Did you pass a gray cart? With a bell on it?”"], "asks": ["“They took my brother out alive. So they can take others out alive.”"], "goes": ["“There’s a carter leaving at noon. I’m not waiting again.”"] }
+ }
+}
