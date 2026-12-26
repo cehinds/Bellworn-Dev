@@ -8,7 +8,14 @@
       "lifetimeBuild": 1327,
       "id": "b5eabfcb746bb606cfd4",
       "staged": "2026-12-26T12:53:24.006Z",
-      "downloads": []
+      "downloads": [
+        "installer"
+      ],
+      "downloadRepo": "Bellworn-Dev",
+      "downloadTag": "dev-0.1.11.57-1327-b5eabfcb74",
+      "downloadVersion": "0.1.11.57 #1327",
+      "installerBytes": 751323245,
+      "installerSha256": "36ac2d556542628143211de625a466f2db47564a1acb61850fa2cf647b9c90e8"
     },
     {
       "channel": "dev",
