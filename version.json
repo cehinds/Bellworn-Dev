@@ -6,5 +6,11 @@
   "lifetimeBuild": 1353,
   "id": "7aee77d020d1313904d0",
   "staged": "2026-12-26T20:21:28.676Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Enemies show in Around you, in red, and you can choose them. A moved mouse never takes over while you hold a button.",
+  "whatsNew": [
+    "Enemies and creatures show in Around you, first and in red, and you can choose them",
+    "A moved mouse never takes over while you hold a controller button",
+    "No more gray stand-in animals: a relative's look is worn until the real one has loaded"
+  ]
 }
