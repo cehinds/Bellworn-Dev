@@ -1,0 +1,72 @@
+{
+  "about": "Words for the scene halfway home (design doc: Halfway there). The person's scene; the lines are a draft. {coachman} and {passenger} are drawn like everybody else. Short pages, at most five choices. No numbers, no names of the weaknesses before the hero has seen one work.",
+  "wagon": [
+    "The horses stop before {coachman} tells them to.",
+    "“Why are we standing?” Nobody answers {passenger}. Everybody is looking at the road."
+  ],
+  "guards": [
+    "The two riders who went ahead are lying at the milestone. Their horses are still standing next to them.",
+    "The guard post has its door open and its lamp lit. Four bowls on the table. Four people on the floor."
+  ],
+  "soldier": [
+    "He is as tall as the wagon. The armor has grown into him, and there is a glow behind the ribs, like a stove with the door ajar.",
+    "He is not coming for you. He walks from milestone to milestone, touches each one, and turns round."
+  ],
+  "sky": [
+    "Behind him the blue simply ends. The sky over the hills is black, and underneath it runs a red line, like the edge of burning paper.",
+    "Things move below the line. Wolves, or what used to be. Dogs that are bent the wrong way. Too many to count, and none of them in a hurry."
+  ],
+  "people": [
+    "“Turn round. Turn round! What are you waiting for?”",
+    "“My sister lives over there.” Nobody says anything to that.",
+    "“If we’re quiet he’ll go past. They go past, don’t they? Somebody say they go past.”"
+  ],
+  "choices": {
+    "fight": "Step onto the road",
+    "watch": "Stay low and watch",
+    "people": "Get everybody back to the bend",
+    "run": "Turn the wagon round",
+    "past": "Slip through the trees"
+  },
+  "watch": {
+    "iron": "He puts his hand on the wheel the riders lost, and pulls it back. The iron has left a white line across his palm. It isn’t closing.",
+    "cold": "There is a ditch with old ice in it. You could step over it. He goes the long way round, every time.",
+    "bell": "The wind brings a bell from the village behind you. He stops. For a moment he stands like somebody who has forgotten what he came in for."
+  },
+  "hours": [
+    "The red line is closer. It was behind the second hill before.",
+    "No birds. There were some an hour ago.",
+    "The water in the barrel is warm.",
+    "You can read by it now, and it’s the middle of the night."
+  ],
+  "won": "He sits down on the milestone, quite slowly, as if his shift were over. The glow goes out. Along the red line, something has noticed.",
+  "lost": "The last thing you see is the milestone. The next thing you see is a barn roof.",
+  "saved": [
+    "“Don’t get up. I dragged you two miles, I’m not doing it again.”",
+    "“One of them. That was one. Do you know how many are standing round your village? You don’t need a sword. You need a king, and I’d bring more than one.”"
+  ],
+  "seenHome": [
+    "You know that roof. You know the crooked tree beside it. You have never seen what stands around them.",
+    "They stand in rows, shoulder to shoulder, facing inward. Nobody has given an order. In the middle, behind the wall, somebody has lit a lamp."
+  ]
+  ,"passengers": ["Edda", "Rollo", "Mercy", "Aldous"],
+  "name": "The Ashborn Soldier",
+  "comes": "He turns his head. The milestone he was touching has gone black.",
+  "driven": "“Then hold on. I’m not stopping until I see a chimney.”",
+  "bend": "{coachman} walks the horse backwards round the bend, whispering to it the whole way. “I won’t forget that you said that.”",
+  "left": "“You’re getting off? Here?” {coachman} doesn’t wait for the answer.",
+  "goal": "One of them walks the road, halfway home. There are more behind him.",
+  "seen": "He has seen you.",
+  "beaten": "{coachman} looks at him for a long time. “Up you get. Quickly.”",
+  "battle": "ashbornSoldier",
+  "molten": 46,
+  "hourMinutes": 60,
+  "mostHours": 3,
+  "mends": 9,
+  "coldEvery": 3,
+  "cards": [
+    { "id": "ashborn.iron", "knows": "iron", "name": "The Riders’ Wheel Iron", "art": "strike", "clip": "smash", "stance": "Smash", "element": "", "sp": 1, "hit": 9, "bleed": 3, "text": "The wound stays open. He stops healing" },
+    { "id": "ashborn.cold", "knows": "cold", "name": "Ice from the Ditch", "art": "frostNova", "clip": "cast", "stance": "Attack", "element": "Frost", "sp": 1, "magic": 7, "chill": 3, "text": "The glow gutters, and he loses his next move" },
+    { "id": "ashborn.bell", "knows": "bell", "name": "Wait for the Bell", "art": "guardCounter", "clip": "block", "stance": "Guard", "element": "", "sp": 1, "vulnerable": 4, "text": "He stands still, trying to remember, and lets his guard down" }
+  ]
+}
