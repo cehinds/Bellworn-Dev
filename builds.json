@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e122513aaf479eea5b292f89c7fdcf802ccc8bae",
+      "branch": "HEAD",
+      "version": "0.1.11.76",
+      "lifetimeBuild": 1346,
+      "id": "9505c7dec64f833d48ee",
+      "staged": "2026-12-26T18:15:31.660Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "2008393627cbaceb5fbb9563a9d6c39b9024e3da",
       "branch": "HEAD",
       "version": "0.1.11.75",
@@ -104,23 +114,6 @@
       "downloadVersion": "0.1.11.67 #1337",
       "installerBytes": 763845821,
       "installerSha256": "70204b2e3d6212f8cab5686e391aa65525332d1c48c9531a90c08a2b11052718"
-    },
-    {
-      "channel": "dev",
-      "source": "1c93a6cd6b0a3fdc47808e2e5a3337f471167198",
-      "branch": "HEAD",
-      "version": "0.1.11.64",
-      "lifetimeBuild": 1334,
-      "id": "a682061cad563fc0ac83",
-      "staged": "2026-12-26T14:51:53.093Z",
-      "downloads": [
-        "installer"
-      ],
-      "downloadRepo": "Bellworn-Dev",
-      "downloadTag": "dev-0.1.11.64-1334-a682061cad",
-      "downloadVersion": "0.1.11.64 #1334",
-      "installerBytes": 763839015,
-      "installerSha256": "466e127fc1c2924e02f342857972c659aea2e8268822601788addf051f2211c5"
     },
     {
       "channel": "dev",
