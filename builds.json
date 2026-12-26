@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "3a32a8cf1a51331ea2177888f87c05f5d1e7521b",
+      "branch": "HEAD",
+      "version": "0.1.11.82",
+      "lifetimeBuild": 1352,
+      "id": "e70cc1da6b932f477882",
+      "staged": "2026-12-26T20:11:12.369Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "0983298c902e079f5d9f272c91fb6abc09388995",
       "branch": "HEAD",
       "version": "0.1.11.81",
@@ -141,23 +151,6 @@
         "Body type 1 and Body type 2 instead of man and woman",
         "Choosing spells starts empty, with your picks in a row at the top",
         "Leaving without setting them keeps the default spells"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "cb0fe6c47afa72763249304dd2724a98fcd7e1ab",
-      "branch": "HEAD",
-      "version": "0.1.11.74",
-      "lifetimeBuild": 1344,
-      "id": "5011218fa9a49b1f55ca",
-      "staged": "2026-12-26T17:54:02.177Z",
-      "downloads": [],
-      "whereToLook": "LT with a direction acts once until let go. The hero's name changes only on Y or X. You see your own room when choosing.",
-      "whatsNew": [
-        "LT with a direction acts once until you let go (a moved mouse could still break it)",
-        "The hero's name rolls only on Y, or X on the keyboard",
-        "Rain and fights wear down what you have on",
-        "Faces look toward you when you wake"
       ]
     },
     {
