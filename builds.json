@@ -8,7 +8,15 @@
       "lifetimeBuild": 1352,
       "id": "e70cc1da6b932f477882",
       "staged": "2026-12-26T20:11:12.369Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Help somebody who is attacked: stand beside them and press A. A slimmer Victory page with larger cards.",
+      "whatsNew": [
+        "Help somebody who is attacked on the road: stand beside them and press A",
+        "Victory page: slimmer head, larger cards",
+        "The view stays with you when you wake by the fire",
+        "Left and right no longer roll another world in the small View menu",
+        "A line tells you when a newer build is out"
+      ]
     },
     {
       "channel": "dev",
@@ -19,9 +27,9 @@
       "id": "44fd1201a74195760e23",
       "staged": "2026-12-26T19:51:55.622Z",
       "downloads": [],
-      "whereToLook": "Held buttons and LT: a nudged mouse no longer breaks them while you hold. Still being tested. Carts and barrels are solid.",
+      "whereToLook": "Held buttons and LT: a nudged mouse no longer breaks them while you hold. Carts, barrels and crates are solid.",
       "whatsNew": [
-        "Held buttons and LT: a nudged mouse no longer breaks them while you hold. Still being tested",
+        "Held buttons and LT: a nudged mouse no longer breaks them while you hold (up to ten seconds)",
         "With no button held, a moved mouse still switches to mouse and keys",
         "Carts, barrels and crates are solid",
         "Pale stand-in animals get their real look as soon as it has loaded",
