@@ -6,5 +6,14 @@
   "lifetimeBuild": 1379,
   "id": "758949bb0fdd863676c6",
   "staged": "2026-12-27T23:26:47.642Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "At a tavern table, choose Talk to someone and pick a name. Ask your companion what they think of a job.",
+  "whatsNew": [
+    "New, you asked · Talk to someone opens a conversation with the person you choose at the table.",
+    "New · Your companion can agree to a job or turn it down. If they decline, you can stay together or part ways.",
+    "Fixed, you asked · Open Company and choose a temporary companion, such as Alden. Part ways names them before you confirm.",
+    "Fixed · Disband party is visible in Company. You keep your reserves.",
+    "Please try · Talk to someone other than the leader. Then open Company, choose Part ways and cancel.",
+    "Your choice · Turn on Places in the line in Dev combat to see possible moves in your next fight. It starts off."
+  ]
 }
