@@ -6,5 +6,14 @@
   "lifetimeBuild": 1354,
   "id": "485a41d531e4a571cd25",
   "staged": "2026-12-27T00:17:30.711Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Hold LT or RT to see your choices. The health and fatigue bars grow together as your maximum health rises.",
+  "whatsNew": [
+    "Hold a direction to move one row. Turn on Hold to scroll lists to keep moving.",
+    "LT and RT show a cross on each side, with the names beside the buttons.",
+    "Around you highlights the pack. Walking somewhere else clears your choice.",
+    "Health and fatigue bars grow together as your maximum health rises.",
+    "The combat log and portraits line up with the edges. Ground text stays clear of the cards.",
+    "Road prompts sit on a darker background in the center."
+  ]
 }
