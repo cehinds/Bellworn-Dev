@@ -1,19 +1,10 @@
 {
   "channel": "dev",
-  "source": "f3c9ed4656db2a5dec55c6b76961e988c4af7b97",
-  "branch": "chore/trial-1364",
-  "version": "0.1.11.94",
-  "lifetimeBuild": 1364,
-  "id": "304ae3b300ed5afcdfef",
-  "staged": "2026-12-27T10:41:22.879Z",
-  "downloads": [],
-  "whereToLook": "Choose a nearby object at the inn, turn the camera and step right then left. Try LT + left without letting go.",
-  "whatsNew": [
-    "Fixed, you asked — Select the nearest object ahead. Directions follow the screen. At the front desk you look at the desk.",
-    "Fixed — LT and RT shortcuts open on press. Items keeps its name.",
-    "Fixed — The bell carrier uses the conversation window. Spoken lines have a face and descriptions stand alone.",
-    "Fixed, you asked — Training or loading a save after a rough night could leave a black screen. Temporary penalties now wear off.",
-    "Please try — Train outside, hold an Items shortcut, step between two tables and speak to the bell carrier.",
-    "Known fault — Trading and storage still use a different layout from Inventory."
-  ]
+  "source": "e033a7ac3889faea48d2f5fe55fede0b05a6e42e",
+  "branch": "chore/trial-1365",
+  "version": "0.1.11.95",
+  "lifetimeBuild": 1365,
+  "id": "61ac97125bcf4ab81a9a",
+  "staged": "2026-12-27T11:29:44.106Z",
+  "downloads": []
 }

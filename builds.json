@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e033a7ac3889faea48d2f5fe55fede0b05a6e42e",
+      "branch": "chore/trial-1365",
+      "version": "0.1.11.95",
+      "lifetimeBuild": 1365,
+      "id": "61ac97125bcf4ab81a9a",
+      "staged": "2026-12-27T11:29:44.106Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "f3c9ed4656db2a5dec55c6b76961e988c4af7b97",
       "branch": "chore/trial-1364",
       "version": "0.1.11.94",
@@ -128,21 +138,6 @@
         "Creature labels stay clear of party names and road notices. The quest text has a tighter shadow.",
         "Your hero turns toward the speaker when waking by the fire.",
         "A solo cello accompanies road ambushes."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "1a93cb4ebae0d2628f0347979bd1ba2a1d897e78",
-      "branch": "chore/trial-1357",
-      "version": "0.1.11.87",
-      "lifetimeBuild": 1357,
-      "id": "55ec1fdc3212ad639230",
-      "staged": "2026-12-27T04:30:18.508Z",
-      "downloads": [],
-      "whereToLook": "Walk through a narrow town gate with a cart beside it, then stop just inside.",
-      "whatsNew": [
-        "Companions caught at the gate can back up and follow your footsteps through.",
-        "They take more care around the corners of carts, walls and market stalls."
       ]
     },
     {
