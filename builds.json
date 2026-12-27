@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c01b0548d6f4390477e5bfd48845c29a341773bc",
+      "branch": "chore/trial-1373",
+      "version": "0.1.11.103",
+      "lifetimeBuild": 1373,
+      "id": "eede7d6a17b363d063fd",
+      "staged": "2026-12-27T16:41:13.132Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "0709742d66171935320cd417e9f3a47a19caaf7c",
       "branch": "chore/trial-1372",
       "version": "0.1.11.102",
@@ -118,22 +128,6 @@
         "The face, neck and hands follow the chosen skin tone. Existing journeys keep their saved choices.",
         "The original class portraits remain available under Usual.",
         "Town guards posted to the square and patrol route wear the same uniform as the watch."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e033a7ac3889faea48d2f5fe55fede0b05a6e42e",
-      "branch": "chore/trial-1365",
-      "version": "0.1.11.95",
-      "lifetimeBuild": 1365,
-      "id": "61ac97125bcf4ab81a9a",
-      "staged": "2026-12-27T11:29:44.106Z",
-      "downloads": [],
-      "whereToLook": "Agree to a hand-to-hand bout while carrying a sword. Watch both fighters, then check your weapon after the bout.",
-      "whatsNew": [
-        "In hand-to-hand practice both fighters put their weapons away. Strikes use bare hands and a blunt impact.",
-        "Your road gear stays equipped when the bout ends.",
-        "The bell carrier’s heading now reads On the road while travelling."
       ]
     },
     {
