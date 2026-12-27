@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "188a205f3a1e5827675041d3962b88e574785ff7",
+      "branch": "chore/trial-1378",
+      "version": "0.1.11.108",
+      "lifetimeBuild": 1378,
+      "id": "e002aa425c5393fc942d",
+      "staged": "2026-12-27T21:50:44.650Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "016c3b51df4738e20a085d136d652587f3cc31c1",
       "branch": "chore/trial-1376",
       "version": "0.1.11.106",
@@ -128,22 +138,6 @@
         "Please try · Use RT under another leader. Call everyone back, then cover a friend in a crowded fight.",
         "Your choice · Places in the line stays off by default. Try it under Dev combat for more control over rank positions.",
         "Known fault · A side view can still hide one fighter behind another."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "3891568f142e091c19d50aa64fa56feeeef50d4c",
-      "branch": "chore/trial-1369",
-      "version": "0.1.11.99",
-      "lifetimeBuild": 1369,
-      "id": "3ff894ef0165c48f9c6e",
-      "staged": "2026-12-27T14:41:23.547Z",
-      "downloads": [],
-      "whereToLook": "Fight with companions. Pick Move in your hand, choose an ally or a clear spot, then turn the camera while covering a friend.",
-      "whatsNew": [
-        "Move shows where you can step. Pick a companion to swap places. A lone fighter can still move aside.",
-        "Cover keeps a companion behind their protector as you turn the camera.",
-        "Townsfolk prefer connected streets and use open ground to reach a doorstep or go around a blockage."
       ]
     },
     {
