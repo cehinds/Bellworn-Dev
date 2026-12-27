@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "ec810e03fc31b333870e084487484c1e3269908c",
+      "branch": "chore/trial-1371",
+      "version": "0.1.11.101",
+      "lifetimeBuild": 1371,
+      "id": "84ea455c7342afab55a9",
+      "staged": "2026-12-27T15:38:35.762Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "ecf2f64dafe855eae555c897e873037091af841b",
       "branch": "chore/trial-1370",
       "version": "0.1.11.100",
@@ -117,25 +127,6 @@
         "Fixed, you asked — Training or loading a save after a rough night could leave a black screen. Temporary penalties now wear off.",
         "Please try — Train outside, hold an Items shortcut, step between two tables and speak to the bell carrier.",
         "Known fault — Trading and storage still use a different layout from Inventory."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e0eeebf749cbdf77a911e03cd0ec23a54728b3f6",
-      "branch": "chore/trial-1363",
-      "version": "0.1.11.93",
-      "lifetimeBuild": 1363,
-      "id": "21057379206ae1795fb4",
-      "staged": "2026-12-27T09:55:27.508Z",
-      "downloads": [],
-      "whereToLook": "Hold RT and press Y in a crowd. Choose who to talk to, then watch the speaking face when the conversation changes hands.",
-      "whatsNew": [
-        "Fixed, you asked — RT + Y opens a list of nearby people. When an ambush is set, RT + A gives the sign.",
-        "Fixed — Staffed desks use the talking sound. In group talks the speaker rises over a gold background.",
-        "Fixed — Look under your hospital cot for the book.",
-        "Please try — Choose a listener, signal an ambush and follow a conversation with several speakers.",
-        "Your choice — The speaker lifts by default. Reduced motion keeps the gold highlight without the lift.",
-        "Known fault — Choosing objects can still feel out of order when the camera turns."
       ]
     },
     {
