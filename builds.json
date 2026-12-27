@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "016c3b51df4738e20a085d136d652587f3cc31c1",
+      "branch": "chore/trial-1376",
+      "version": "0.1.11.106",
+      "lifetimeBuild": 1376,
+      "id": "46fcb1ebdb03b3384b13",
+      "staged": "2026-12-27T18:55:48.713Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "46d129f0c39d307ffab403d3b8208c3fbb31c4c2",
       "branch": "chore/trial-1375",
       "version": "0.1.11.105",
@@ -125,22 +135,6 @@
         "Move shows where you can step. Pick a companion to swap places. A lone fighter can still move aside.",
         "Cover keeps a companion behind their protector as you turn the camera.",
         "Townsfolk prefer connected streets and use open ground to reach a doorstep or go around a blockage."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "8941ff50dd486d6548f39b3c6b7ecbc6897d4570",
-      "branch": "chore/trial-1368",
-      "version": "0.1.11.98",
-      "lifetimeBuild": 1368,
-      "id": "183f4242a489688ec65f",
-      "staged": "2026-12-27T13:59:09.932Z",
-      "downloads": [],
-      "whereToLook": "New hero → Looks → Face opens on Even. Look for the colored signs in town and ask a company about its job at a guild table.",
-      "whatsNew": [
-        "Face starts at Even 1/9 and wraps from Fine-boned 9/9. Older heroes keep the face they saved.",
-        "At a company table, listen to the story or ask to go with them on that job. The captain gets a say.",
-        "Look for a blue cup, gold flag, orange anvil and purple scales. A green cross marks care, including beds at inns."
       ]
     },
     {
