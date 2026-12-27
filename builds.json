@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "f3c9ed4656db2a5dec55c6b76961e988c4af7b97",
+      "branch": "chore/trial-1364",
+      "version": "0.1.11.94",
+      "lifetimeBuild": 1364,
+      "id": "304ae3b300ed5afcdfef",
+      "staged": "2026-12-27T10:41:22.879Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "e0eeebf749cbdf77a911e03cd0ec23a54728b3f6",
       "branch": "chore/trial-1363",
       "version": "0.1.11.93",
@@ -124,23 +134,6 @@
       "whatsNew": [
         "Companions caught at the gate can back up and follow your footsteps through.",
         "They take more care around the corners of carts, walls and market stalls."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ab3a0b078c7ddb0b8b662b2796d2d15c1b3a19ee",
-      "branch": "chore/trial-1356",
-      "version": "0.1.11.86",
-      "lifetimeBuild": 1356,
-      "id": "5719ca9eddd6de8e254c",
-      "staged": "2026-12-27T03:09:56.244Z",
-      "downloads": [],
-      "whereToLook": "Try RT Up on the road and check the material count.",
-      "whatsNew": [
-        "Build shows what a part costs and why it is locked.",
-        "Shops limit purchases to what fits on your belt.",
-        "Armed traps show through the snow.",
-        "Farm surfaces skip an unnecessary download."
       ]
     },
     {
