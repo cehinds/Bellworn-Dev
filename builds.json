@@ -8,7 +8,16 @@
       "lifetimeBuild": 1376,
       "id": "46fcb1ebdb03b3384b13",
       "staged": "2026-12-27T18:55:48.713Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Talk to a companion to disband the party or train. Open Dev tools with F6 to download this build.",
+      "whatsNew": [
+        "New, you asked · Download current build in Dev tools. Extract the ZIP and open Play.cmd on Windows.",
+        "Fixed, you asked · Disband current party with any travelling companion. You keep your membership and quest.",
+        "Fixed · Long lists of replies scroll beside the speaker. The conversation keeps its height.",
+        "Fixed · Practise where you stand. Companions line up for a drill and help you earn a party bonus.",
+        "Please try · Take one friend along, scroll the inn’s replies, then drill a skill or spar.",
+        "Known limit · Offline play has separate saves. Use the same browser and local address to keep them."
+      ]
     },
     {
       "channel": "dev",
