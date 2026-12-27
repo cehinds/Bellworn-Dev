@@ -1,16 +1,10 @@
 {
   "channel": "dev",
-  "source": "3891568f142e091c19d50aa64fa56feeeef50d4c",
-  "branch": "chore/trial-1369",
-  "version": "0.1.11.99",
-  "lifetimeBuild": 1369,
-  "id": "3ff894ef0165c48f9c6e",
-  "staged": "2026-12-27T14:41:23.547Z",
-  "downloads": [],
-  "whereToLook": "Fight with companions. Pick Move in your hand, choose an ally or a clear spot, then turn the camera while covering a friend.",
-  "whatsNew": [
-    "Move shows where you can step. Pick a companion to swap places. A lone fighter can still move aside.",
-    "Cover keeps a companion behind their protector as you turn the camera.",
-    "Townsfolk prefer connected streets and use open ground to reach a doorstep or go around a blockage."
-  ]
+  "source": "ecf2f64dafe855eae555c897e873037091af841b",
+  "branch": "chore/trial-1370",
+  "version": "0.1.11.100",
+  "lifetimeBuild": 1370,
+  "id": "fb8291e6047217423a35",
+  "staged": "2026-12-27T15:06:20.873Z",
+  "downloads": []
 }
