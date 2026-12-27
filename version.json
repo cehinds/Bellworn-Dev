@@ -1,17 +1,10 @@
 {
   "channel": "dev",
-  "source": "ab3a0b078c7ddb0b8b662b2796d2d15c1b3a19ee",
-  "branch": "chore/trial-1356",
-  "version": "0.1.11.86",
-  "lifetimeBuild": 1356,
-  "id": "5719ca9eddd6de8e254c",
-  "staged": "2026-12-27T03:09:56.244Z",
-  "downloads": [],
-  "whereToLook": "Try RT Up on the road and check the material count.",
-  "whatsNew": [
-    "Build shows what a part costs and why it is locked.",
-    "Shops limit purchases to what fits on your belt.",
-    "Armed traps show through the snow.",
-    "Farm surfaces skip an unnecessary download."
-  ]
+  "source": "1a93cb4ebae0d2628f0347979bd1ba2a1d897e78",
+  "branch": "chore/trial-1357",
+  "version": "0.1.11.87",
+  "lifetimeBuild": 1357,
+  "id": "55ec1fdc3212ad639230",
+  "staged": "2026-12-27T04:30:18.508Z",
+  "downloads": []
 }

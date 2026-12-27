@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "1a93cb4ebae0d2628f0347979bd1ba2a1d897e78",
+      "branch": "chore/trial-1357",
+      "version": "0.1.11.87",
+      "lifetimeBuild": 1357,
+      "id": "55ec1fdc3212ad639230",
+      "staged": "2026-12-27T04:30:18.508Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "ab3a0b078c7ddb0b8b662b2796d2d15c1b3a19ee",
       "branch": "chore/trial-1356",
       "version": "0.1.11.86",
@@ -130,24 +140,6 @@
         "Tree roots sit in the ground",
         "The sneaking eye reads as an eye",
         "Copper walls are still too bright"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "db84d7a3626bfd3c72092d123f07ec5298364650",
-      "branch": "HEAD",
-      "version": "0.1.11.79",
-      "lifetimeBuild": 1349,
-      "id": "d333c5d7c688bdc6c0af",
-      "staged": "2026-12-26T19:15:33.914Z",
-      "downloads": [],
-      "whereToLook": "Trees, rocks and troughs are solid. Mining swings with both hands, and the stone comes at the blow. Cows look like cows.",
-      "whatsNew": [
-        "Trees, rocks and troughs are solid: you walk around them",
-        "Mining swings with both hands, and the stone comes at the blow",
-        "Rounder animals and books",
-        "The hero gets up facing you and stretches",
-        "The view still swings behind everyone when you wake by the fire"
       ]
     },
     {
