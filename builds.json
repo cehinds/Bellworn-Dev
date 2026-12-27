@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "761d5c8f4c892a74441d699a996c4314f9cb049d",
+      "branch": "HEAD",
+      "version": "0.1.11.85",
+      "lifetimeBuild": 1355,
+      "id": "4de9ecb0f1e80a72c119",
+      "staged": "2026-12-27T01:50:19.412Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "c2187ddcb5b9e756a2af59de0ce8e82e65bb104b",
       "branch": "HEAD",
       "version": "0.1.11.84",
@@ -138,30 +148,6 @@
         "Clear signs for sneaking and for pause",
         "Shallow water at the banks",
         "Cutting wood does not work yet"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "acd746023b56b66554a41796ae451e5b86e23335",
-      "branch": "HEAD",
-      "version": "0.1.11.77",
-      "lifetimeBuild": 1347,
-      "id": "70638715e4fd5454bf7e",
-      "staged": "2026-12-26T18:28:05.183Z",
-      "downloads": [
-        "installer"
-      ],
-      "downloadRepo": "Bellworn-Dev",
-      "downloadTag": "dev-0.1.11.77-1347-70638715e4",
-      "downloadVersion": "0.1.11.77 #1347",
-      "installerBytes": 763873819,
-      "installerSha256": "094e46ca7ee0b55599c189f9b3e949a7638c438646c718fedad73d83966eab23",
-      "whereToLook": "A held button acts once. Wading into lakes and streams no longer drops you or bends the ground. With Windows installer.",
-      "whatsNew": [
-        "A held button acts once until you let go",
-        "Wading into lakes and streams no longer drops you",
-        "The ground keeps its shape at the water",
-        "Your pack and sword in the hospital do not show yet"
       ]
     },
     {

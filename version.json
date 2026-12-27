@@ -1,19 +1,10 @@
 {
   "channel": "dev",
-  "source": "c2187ddcb5b9e756a2af59de0ce8e82e65bb104b",
+  "source": "761d5c8f4c892a74441d699a996c4314f9cb049d",
   "branch": "HEAD",
-  "version": "0.1.11.84",
-  "lifetimeBuild": 1354,
-  "id": "485a41d531e4a571cd25",
-  "staged": "2026-12-27T00:17:30.711Z",
-  "downloads": [],
-  "whereToLook": "Hold LT or RT to see your choices. The health and fatigue bars grow together as your maximum health rises.",
-  "whatsNew": [
-    "Hold a direction to move one row. Turn on Hold to scroll lists to keep moving.",
-    "LT and RT show a cross on each side, with the names beside the buttons.",
-    "Around you highlights the pack. Walking somewhere else clears your choice.",
-    "Health and fatigue bars grow together as your maximum health rises.",
-    "The combat log and portraits line up with the edges. Ground text stays clear of the cards.",
-    "Road prompts sit on a darker background in the center."
-  ]
+  "version": "0.1.11.85",
+  "lifetimeBuild": 1355,
+  "id": "4de9ecb0f1e80a72c119",
+  "staged": "2026-12-27T01:50:19.412Z",
+  "downloads": []
 }
