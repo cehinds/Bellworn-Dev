@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "9f279c61ecd70fe570d9a6e4c48e5b866468bfc9",
+      "branch": "chore/trial-1379",
+      "version": "0.1.11.109",
+      "lifetimeBuild": 1379,
+      "id": "758949bb0fdd863676c6",
+      "staged": "2026-12-27T23:26:47.642Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "188a205f3a1e5827675041d3962b88e574785ff7",
       "branch": "chore/trial-1378",
       "version": "0.1.11.108",
@@ -128,25 +138,6 @@
         "Try · Stand back for half a minute to a minute. Each leader decides at their own pace who gets the bread.",
         "Your choice · Places in the line stays off in Dev combat. Turn it on to see the available places before moving.",
         "Known limit · The timed conversation starts with the inn delivery. Other jobs can still wait for your answer."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ecf2f64dafe855eae555c897e873037091af841b",
-      "branch": "chore/trial-1370",
-      "version": "0.1.11.100",
-      "lifetimeBuild": 1370,
-      "id": "fb8291e6047217423a35",
-      "staged": "2026-12-27T15:06:20.873Z",
-      "downloads": [],
-      "whereToLook": "Try RT near a wounded ally, cover a friend on the wing, and compare a walk in the rain with a clear day.",
-      "whatsNew": [
-        "Fixed, you asked · Combat RT offers orders your party can follow. A trained leader can answer a caster, a guard or a wound.",
-        "Changed · A protected ally uses the gap behind your rank when there is room. Turn the camera to check who stands where.",
-        "Changed · Rain, snow and storms tire walkers more quickly. The effect follows the companions who walk with you.",
-        "Please try · Use RT under another leader. Call everyone back, then cover a friend in a crowded fight.",
-        "Your choice · Places in the line stays off by default. Try it under Dev combat for more control over rank positions.",
-        "Known fault · A side view can still hide one fighter behind another."
       ]
     },
     {
