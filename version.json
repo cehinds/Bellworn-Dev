@@ -6,5 +6,10 @@
   "lifetimeBuild": 1357,
   "id": "55ec1fdc3212ad639230",
   "staged": "2026-12-27T04:30:18.508Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Walk through a narrow town gate with a cart beside it, then stop just inside.",
+  "whatsNew": [
+    "Companions caught at the gate can back up and follow your footsteps through.",
+    "They take more care around the corners of carts, walls and market stalls."
+  ]
 }
