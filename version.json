@@ -6,5 +6,14 @@
   "lifetimeBuild": 1375,
   "id": "5dda8da5a67227e5df62",
   "staged": "2026-12-27T18:23:46.328Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Travel alone before meeting the captain, leave a shared survey, then check who stays after payday.",
+  "whatsNew": [
+    "Changed · Travel solo keeps your booking. Meet the captain later and choose who comes along.",
+    "Fixed, you asked · Leaving a shared request can cost affinity. Leaving after the work is done is free.",
+    "Fixed · Keep all three chosen companions after pay, even with the captain at home. Splitting up offers eligible partners.",
+    "Please try · Take a survey together, leave and rejoin, then collect pay with three friends.",
+    "Your choice · Places in the line stays off for a clearer field. Switch it on in Dev combat to see where you can move.",
+    "Known limit · Existing requests without a record of who accepted the job keep their old departure rules."
+  ]
 }
