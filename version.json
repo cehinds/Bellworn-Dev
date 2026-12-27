@@ -1,19 +1,10 @@
 {
   "channel": "dev",
-  "source": "bcfb8ac19827ac0dac2d8c9d60d332b9b3badb5b",
-  "branch": "chore/trial-1374",
-  "version": "0.1.11.104",
-  "lifetimeBuild": 1374,
-  "id": "200ef743fda1cbc1a6ed",
-  "staged": "2026-12-27T17:14:07.128Z",
-  "downloads": [],
-  "whereToLook": "Ask a companion to drill outdoors in rain. Try an ordinary job after 9 p.m. and compare it with a night job.",
-  "whatsNew": [
-    "New · Companions can ask to wait for daylight or better weather before a drill. You can still choose to practice.",
-    "Changed · Tired townsfolk are more likely to turn in when it rains or gets late.",
-    "Fixed, you asked · Companions weigh darkness and bad weather when you ask about a job. Three night jobs welcome a late start.",
-    "Please try · Ask a friend to train in rain, take a job late, then ask again after dawn.",
-    "Your choice · Places in the line stays off to keep the fight clear. You can show the move markers in Dev combat.",
-    "Known limit · A companion who asks to wait leaves the timing to you. Waiting does not advance the clock on its own."
-  ]
+  "source": "46d129f0c39d307ffab403d3b8208c3fbb31c4c2",
+  "branch": "chore/trial-1375",
+  "version": "0.1.11.105",
+  "lifetimeBuild": 1375,
+  "id": "5dda8da5a67227e5df62",
+  "staged": "2026-12-27T18:23:46.328Z",
+  "downloads": []
 }
