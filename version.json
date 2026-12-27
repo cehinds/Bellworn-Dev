@@ -1,19 +1,10 @@
 {
   "channel": "dev",
-  "source": "e53e3665b19684b787e3015c4cbf1266be167625",
+  "source": "a539f7c32674c51ffd226825e14672cce9e223f9",
   "branch": "HEAD",
-  "version": "0.1.11.90",
-  "lifetimeBuild": 1360,
-  "id": "947c16232ad90df3f8fb",
-  "staged": "2026-12-27T07:45:14.711Z",
-  "downloads": [],
-  "whereToLook": "Try combat Move, Cover ally & Readied guard, team drills, inn tables/beds/chests, pickpocketing & keeper keys, and the road wolf signal.",
-  "whatsNew": [
-    "Combat adds free Move to open spaces, Cover Ally, and Readied Guard/Cover defenses.",
-    "Party travel supports parting ways, rejoining without stand-ins, and 5-day team drills.",
-    "Inn common tables, seats, beds, chests, and keeper spare keys now work cleanly indoors.",
-    "Pickpocketing tracks pockets, noticed hands, and witnesses consistently across reloads.",
-    "NPCs steer ahead around grain sacks and obstacles; hospital morning & rescue starts work.",
-    "Road ambushes add the wolf signal and company hold options."
-  ]
+  "version": "0.1.11.91",
+  "lifetimeBuild": 1361,
+  "id": "1afa085af8e0055bfad6",
+  "staged": "2026-12-27T07:57:38.948Z",
+  "downloads": []
 }

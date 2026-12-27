@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a539f7c32674c51ffd226825e14672cce9e223f9",
+      "branch": "HEAD",
+      "version": "0.1.11.91",
+      "lifetimeBuild": 1361,
+      "id": "1afa085af8e0055bfad6",
+      "staged": "2026-12-27T07:57:38.948Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "e53e3665b19684b787e3015c4cbf1266be167625",
       "branch": "HEAD",
       "version": "0.1.11.90",
@@ -125,22 +135,6 @@
         "Health and fatigue bars grow together as your maximum health rises.",
         "The combat log and portraits line up with the edges. Ground text stays clear of the cards.",
         "Road prompts sit on a darker background in the center."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c7eb8e2df461653a989331dd8fc18ca60c41c156",
-      "branch": "HEAD",
-      "version": "0.1.11.83",
-      "lifetimeBuild": 1353,
-      "id": "7aee77d020d1313904d0",
-      "staged": "2026-12-26T20:21:28.676Z",
-      "downloads": [],
-      "whereToLook": "Enemies show in Around you, in red, and you can choose them. A moved mouse never takes over while you hold a button.",
-      "whatsNew": [
-        "Enemies and creatures show in Around you, first and in red, and you can choose them",
-        "A moved mouse never takes over while you hold a controller button",
-        "No more gray stand-in animals: a relative's look is worn until the real one has loaded"
       ]
     },
     {
