@@ -1,16 +1,10 @@
 {
   "channel": "dev",
-  "source": "a539f7c32674c51ffd226825e14672cce9e223f9",
-  "branch": "HEAD",
-  "version": "0.1.11.91",
-  "lifetimeBuild": 1361,
-  "id": "1afa085af8e0055bfad6",
-  "staged": "2026-12-27T07:57:38.948Z",
-  "downloads": [],
-  "whereToLook": "Try a fight to feel the faster pace with hostile starting health cut to one third while hero and friendly bouts stay unchanged.",
-  "whatsNew": [
-    "Hostile starting health is cut to one third after encounter scaling (minimum 1 HP) across normal foes, bosses, reserves, and class trials.",
-    "Hero health, friendly bouts, and outgoing damage remain unchanged.",
-    "Includes all earlier merges from #1359-#1360 (combat Move/Cover/Readied, drills, inn fittings, pickpocketing, road signal)."
-  ]
+  "source": "dc1817379d13ed2f00494f564a6a875f48ce0087",
+  "branch": "chore/trial-1362",
+  "version": "0.1.11.92",
+  "lifetimeBuild": 1362,
+  "id": "6072e59d741276b30210",
+  "staged": "2026-12-27T09:09:38.542Z",
+  "downloads": []
 }

@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "dc1817379d13ed2f00494f564a6a875f48ce0087",
+      "branch": "chore/trial-1362",
+      "version": "0.1.11.92",
+      "lifetimeBuild": 1362,
+      "id": "6072e59d741276b30210",
+      "staged": "2026-12-27T09:09:38.542Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "a539f7c32674c51ffd226825e14672cce9e223f9",
       "branch": "HEAD",
       "version": "0.1.11.91",
@@ -122,25 +132,6 @@
         "Road notices and walking tips now line up above your hero.",
         "Around You keeps the pack outlined and shows its name in the list.",
         "Listen for new lines from travelers, guards and the people you meet on the road."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c2187ddcb5b9e756a2af59de0ce8e82e65bb104b",
-      "branch": "HEAD",
-      "version": "0.1.11.84",
-      "lifetimeBuild": 1354,
-      "id": "485a41d531e4a571cd25",
-      "staged": "2026-12-27T00:17:30.711Z",
-      "downloads": [],
-      "whereToLook": "Hold LT or RT to see your choices. The health and fatigue bars grow together as your maximum health rises.",
-      "whatsNew": [
-        "Hold a direction to move one row. Turn on Hold to scroll lists to keep moving.",
-        "LT and RT show a cross on each side, with the names beside the buttons.",
-        "Around you highlights the pack. Walking somewhere else clears your choice.",
-        "Health and fatigue bars grow together as your maximum health rises.",
-        "The combat log and portraits line up with the edges. Ground text stays clear of the cards.",
-        "Road prompts sit on a darker background in the center."
       ]
     },
     {
