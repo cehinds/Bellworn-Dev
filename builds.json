@@ -8,7 +8,14 @@
       "lifetimeBuild": 1356,
       "id": "5719ca9eddd6de8e254c",
       "staged": "2026-12-27T03:09:56.244Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Try RT Up on the road and check the material count.",
+      "whatsNew": [
+        "Build shows what a part costs and why it is locked.",
+        "Shops limit purchases to what fits on your belt.",
+        "Armed traps show through the snow.",
+        "Farm surfaces skip an unnecessary download."
+      ]
     },
     {
       "channel": "dev",
