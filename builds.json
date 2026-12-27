@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e53e3665b19684b787e3015c4cbf1266be167625",
+      "branch": "HEAD",
+      "version": "0.1.11.90",
+      "lifetimeBuild": 1360,
+      "id": "947c16232ad90df3f8fb",
+      "staged": "2026-12-27T07:45:14.711Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "fb2dd1978123fc57fee536d0cc793a2f3abc0dc1",
       "branch": "HEAD",
       "version": "0.1.11.89",
@@ -122,24 +132,6 @@
         "Enemies and creatures show in Around you, first and in red, and you can choose them",
         "A moved mouse never takes over while you hold a controller button",
         "No more gray stand-in animals: a relative's look is worn until the real one has loaded"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "3a32a8cf1a51331ea2177888f87c05f5d1e7521b",
-      "branch": "HEAD",
-      "version": "0.1.11.82",
-      "lifetimeBuild": 1352,
-      "id": "e70cc1da6b932f477882",
-      "staged": "2026-12-26T20:11:12.369Z",
-      "downloads": [],
-      "whereToLook": "Help somebody who is attacked: stand beside them and press A. A slimmer Victory page with larger cards.",
-      "whatsNew": [
-        "Help somebody who is attacked on the road: stand beside them and press A",
-        "Victory page: slimmer head, larger cards",
-        "The view stays with you when you wake by the fire",
-        "Left and right no longer roll another world in the small View menu",
-        "A line tells you when a newer build is out"
       ]
     },
     {

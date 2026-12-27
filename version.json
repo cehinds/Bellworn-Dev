@@ -1,19 +1,10 @@
 {
   "channel": "dev",
-  "source": "fb2dd1978123fc57fee536d0cc793a2f3abc0dc1",
+  "source": "e53e3665b19684b787e3015c4cbf1266be167625",
   "branch": "HEAD",
-  "version": "0.1.11.89",
-  "lifetimeBuild": 1359,
-  "id": "b6906eb763acb94fbd97",
-  "staged": "2026-12-27T07:28:26.218Z",
-  "downloads": [],
-  "whereToLook": "Try combat targeting (left/right, flasks, Back), sneak fade, camp watch, dry fight floors, quest skills, vault levers, and Go on.",
-  "whatsNew": [
-    "In combat, move left/right in screen order; Back cancels targeting without opening the menu, and personal flasks target directly.",
-    "Sneak transitions fade smoothly in both directions with a stance sound cue.",
-    "Camp night watch now faces real threats outside town, and Go on starts leading right away.",
-    "Combat vistas fit reachable dry floors and keep legal squares visible with walls.",
-    "Known light and heat skills are offered as choices at field quest decisions.",
-    "Dungeon vault levers and pressure plates animate their strokes."
-  ]
+  "version": "0.1.11.90",
+  "lifetimeBuild": 1360,
+  "id": "947c16232ad90df3f8fb",
+  "staged": "2026-12-27T07:45:14.711Z",
+  "downloads": []
 }
