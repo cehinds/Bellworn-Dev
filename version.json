@@ -6,5 +6,14 @@
   "lifetimeBuild": 1355,
   "id": "4de9ecb0f1e80a72c119",
   "staged": "2026-12-27T01:50:19.412Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Hold RT for Build, Tools, Powers and Craft. Try LT and RT on the road and in a fight to pause while you choose.",
+  "whatsNew": [
+    "Hold either trigger to pause the action while you choose.",
+    "RT opens Build, Tools, Powers and Craft on the road.",
+    "Aim company orders at a foe, just as you aim a skill.",
+    "Road notices and walking tips now line up above your hero.",
+    "Around You keeps the pack outlined and shows its name in the list.",
+    "Listen for new lines from travelers, guards and the people you meet on the road."
+  ]
 }
