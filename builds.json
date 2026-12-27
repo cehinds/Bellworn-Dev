@@ -8,7 +8,16 @@
       "lifetimeBuild": 1358,
       "id": "4bc5db2eefba40fbc3d2",
       "staged": "2026-12-27T05:53:26.928Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Inspect an enemy in a fight, then click the right stick to switch Auto on and off.",
+      "whatsNew": [
+        "Enemy cards show condition and block or stance. The Grey Knight has more health when the Burnt Pilgrim joins him.",
+        "Clicking the right stick toggles Auto directly in combat.",
+        "Heal orders only offer targets a companion can help. Friends keep useful cards when they draw to follow an order.",
+        "Creature labels stay clear of party names and road notices. The quest text has a tighter shadow.",
+        "Your hero turns toward the speaker when waking by the fire.",
+        "A solo cello accompanies road ambushes."
+      ]
     },
     {
       "channel": "dev",
