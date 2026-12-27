@@ -8,7 +8,16 @@
       "lifetimeBuild": 1370,
       "id": "fb8291e6047217423a35",
       "staged": "2026-12-27T15:06:20.873Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Try RT near a wounded ally, cover a friend on the wing, and compare a walk in the rain with a clear day.",
+      "whatsNew": [
+        "Fixed, you asked · Combat RT offers orders your party can follow. A trained leader can answer a caster, a guard or a wound.",
+        "Changed · A protected ally uses the gap behind your rank when there is room. Turn the camera to check who stands where.",
+        "Changed · Rain, snow and storms tire walkers more quickly. The effect follows the companions who walk with you.",
+        "Please try · Use RT under another leader. Call everyone back, then cover a friend in a crowded fight.",
+        "Your choice · Places in the line stays off by default. Try it under Dev combat for more control over rank positions.",
+        "Known fault · A side view can still hide one fighter behind another."
+      ]
     },
     {
       "channel": "dev",
