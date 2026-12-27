@@ -8,7 +8,16 @@
       "lifetimeBuild": 1378,
       "id": "e002aa425c5393fc942d",
       "staged": "2026-12-27T21:50:44.650Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Open Company to see who travels, who waits and why. Let your leader report at the guild desk.",
+      "whatsNew": [
+        "New · Ask one companion to travel or stay behind. Leave the party and rejoin without losing membership.",
+        "Changed · Your leader can report a finished job. Join them at the guild counter to ask for a turn.",
+        "Fixed, you asked · New journeys vary the first crew. Room actions now sit beside your inventory.",
+        "Also · Older saves, town news, a new story step and a correction to handwritten manual sales.",
+        "Please try · Compare two crews, open a chest with a controller and ask a reserve to join.",
+        "Your choice · Places in the line stays off for a clearer field. Turn it on in Dev combat to see possible moves."
+      ]
     },
     {
       "channel": "dev",
