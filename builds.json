@@ -8,7 +8,15 @@
       "lifetimeBuild": 1372,
       "id": "3e6c3db033dfb098a795",
       "staged": "2026-12-27T16:12:21.207Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Visit a merchant or open a chest. Compare your pack with the goods on the right and press View to change sides.",
+      "whatsNew": [
+        "Fixed, you asked · Your inventory stays on the left when you trade or use a chest. The health bar moves out of the way.",
+        "Changed · The active side uses gold. The other side turns gray. Each side remembers its selection and filters.",
+        "Please try · Buy an item, switch to your pack and check its worth. Leave something in a chest and take it back.",
+        "Your choice · Places in the line stays off in Dev combat. Turn it on to see all the places you can move to.",
+        "Known limit · The writing desk and quest board still use separate menus."
+      ]
     },
     {
       "channel": "dev",
