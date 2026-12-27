@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c2187ddcb5b9e756a2af59de0ce8e82e65bb104b",
+      "branch": "HEAD",
+      "version": "0.1.11.84",
+      "lifetimeBuild": 1354,
+      "id": "485a41d531e4a571cd25",
+      "staged": "2026-12-27T00:17:30.711Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "c7eb8e2df461653a989331dd8fc18ca60c41c156",
       "branch": "HEAD",
       "version": "0.1.11.83",
@@ -143,21 +153,6 @@
         "Wading into lakes and streams no longer drops you",
         "The ground keeps its shape at the water",
         "Your pack and sword in the hospital do not show yet"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e122513aaf479eea5b292f89c7fdcf802ccc8bae",
-      "branch": "HEAD",
-      "version": "0.1.11.76",
-      "lifetimeBuild": 1346,
-      "id": "9505c7dec64f833d48ee",
-      "staged": "2026-12-26T18:15:31.660Z",
-      "downloads": [],
-      "whereToLook": "Animals are solid: you walk around them. Text no longer speaks about people in the third person while they talk.",
-      "whatsNew": [
-        "Animals are solid: you and your company walk around them",
-        "Lines under a name are spoken by that person (not yet seen everywhere)"
       ]
     },
     {
