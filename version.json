@@ -1,15 +1,10 @@
 {
   "channel": "dev",
-  "source": "1a93cb4ebae0d2628f0347979bd1ba2a1d897e78",
-  "branch": "chore/trial-1357",
-  "version": "0.1.11.87",
-  "lifetimeBuild": 1357,
-  "id": "55ec1fdc3212ad639230",
-  "staged": "2026-12-27T04:30:18.508Z",
-  "downloads": [],
-  "whereToLook": "Walk through a narrow town gate with a cart beside it, then stop just inside.",
-  "whatsNew": [
-    "Companions caught at the gate can back up and follow your footsteps through.",
-    "They take more care around the corners of carts, walls and market stalls."
-  ]
+  "source": "b20a10b4ac53709008288d448c06e6428ac0a3c7",
+  "branch": "chore/trial-1358",
+  "version": "0.1.11.88",
+  "lifetimeBuild": 1358,
+  "id": "4bc5db2eefba40fbc3d2",
+  "staged": "2026-12-27T05:53:26.928Z",
+  "downloads": []
 }

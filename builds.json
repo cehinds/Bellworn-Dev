@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b20a10b4ac53709008288d448c06e6428ac0a3c7",
+      "branch": "chore/trial-1358",
+      "version": "0.1.11.88",
+      "lifetimeBuild": 1358,
+      "id": "4bc5db2eefba40fbc3d2",
+      "staged": "2026-12-27T05:53:26.928Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "1a93cb4ebae0d2628f0347979bd1ba2a1d897e78",
       "branch": "chore/trial-1357",
       "version": "0.1.11.87",
@@ -120,31 +130,6 @@
         "Carts, barrels and crates are solid",
         "Pale stand-in animals get their real look as soon as it has loaded",
         "Copper walls are less bright"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "a8c45d1222129b68c59fede597f3909ec03a35a5",
-      "branch": "HEAD",
-      "version": "0.1.11.80",
-      "lifetimeBuild": 1350,
-      "id": "903e36fda76c0ba652dc",
-      "staged": "2026-12-26T19:33:27.500Z",
-      "downloads": [
-        "installer"
-      ],
-      "downloadRepo": "Bellworn-Dev",
-      "downloadTag": "dev-0.1.11.80-1350-903e36fda7",
-      "downloadVersion": "0.1.11.80 #1350",
-      "installerBytes": 765899066,
-      "installerSha256": "da530d3483f7267980325fe1cb8d4ed4792e6eaf5493eabced21668910deb562",
-      "whereToLook": "At a tree, tap A to climb and hold A to cut wood. Walls you build in towns show. With Windows installer.",
-      "whatsNew": [
-        "At a tree: tap A to climb, hold A to cut wood",
-        "Walls you build in towns show where you placed them",
-        "Tree roots sit in the ground",
-        "The sneaking eye reads as an eye",
-        "Copper walls are still too bright"
       ]
     },
     {
