@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "ab3a0b078c7ddb0b8b662b2796d2d15c1b3a19ee",
+      "branch": "chore/trial-1356",
+      "version": "0.1.11.86",
+      "lifetimeBuild": 1356,
+      "id": "5719ca9eddd6de8e254c",
+      "staged": "2026-12-27T03:09:56.244Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "761d5c8f4c892a74441d699a996c4314f9cb049d",
       "branch": "HEAD",
       "version": "0.1.11.85",
@@ -131,32 +141,6 @@
         "Rounder animals and books",
         "The hero gets up facing you and stretches",
         "The view still swings behind everyone when you wake by the fire"
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "4884d8ab5a22e3cf98223f45f9871b06806a7dc7",
-      "branch": "HEAD",
-      "version": "0.1.11.78",
-      "lifetimeBuild": 1348,
-      "id": "8d7fd809a2439bc41550",
-      "staged": "2026-12-26T18:51:37.734Z",
-      "downloads": [
-        "installer"
-      ],
-      "downloadRepo": "Bellworn-Dev",
-      "downloadTag": "dev-0.1.11.78-1348-8d7fd809a2",
-      "downloadVersion": "0.1.11.78 #1348",
-      "installerBytes": 765776273,
-      "installerSha256": "e7da670a28c7e977b57c2b70d9d27e956f4657ce662ea8c8b8457f64e69ed003",
-      "whereToLook": "Wash or drink at troughs, swing a pickaxe at rocks, train your own weapon, and see clearly when you sneak or pause.",
-      "whatsNew": [
-        "Your pack lies by the hospital bed, your weapon by the door",
-        "Training shows your own weapon's moves, and the hero stretches after sleep",
-        "Troughs: drink, wash, break the ice. Rocks: use a pickaxe",
-        "Clear signs for sneaking and for pause",
-        "Shallow water at the banks",
-        "Cutting wood does not work yet"
       ]
     },
     {
