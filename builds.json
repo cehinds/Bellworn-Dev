@@ -8,7 +8,16 @@
       "lifetimeBuild": 1363,
       "id": "21057379206ae1795fb4",
       "staged": "2026-12-27T09:55:27.508Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "Hold RT and press Y in a crowd. Choose who to talk to, then watch the speaking face when the conversation changes hands.",
+      "whatsNew": [
+        "Fixed, you asked — RT + Y opens a list of nearby people. When an ambush is set, RT + A gives the sign.",
+        "Fixed — Staffed desks use the talking sound. In group talks the speaker rises over a gold background.",
+        "Fixed — Look under your hospital cot for the book.",
+        "Please try — Choose a listener, signal an ambush and follow a conversation with several speakers.",
+        "Your choice — The speaker lifts by default. Reduced motion keeps the gold highlight without the lift.",
+        "Known fault — Choosing objects can still feel out of order when the camera turns."
+      ]
     },
     {
       "channel": "dev",
