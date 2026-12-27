@@ -6,5 +6,11 @@
   "lifetimeBuild": 1367,
   "id": "e55a76d30eac6a220743",
   "staged": "2026-12-27T13:12:26.065Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Try LB and RB in Hero, follow a guide through an open gate and check the tracking prompt when you accept new work.",
+  "whatsNew": [
+    "LB and RB switch main Hero tabs. LT and RT switch pages or filters. Press up from the first row to focus those choices.",
+    "Guides walk through open town gates ahead of you. Closed gates and agreed meeting places still stop the group.",
+    "A new quest shows its title and a Track quest prompt for six seconds. Tap the tracker control or click the prompt."
+  ]
 }
