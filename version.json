@@ -6,5 +6,13 @@
   "lifetimeBuild": 1371,
   "id": "84ea455c7342afab55a9",
   "staged": "2026-12-27T15:38:35.762Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Bring the bread back with a companion leading. Watch the cook, then join them or let the leader choose.",
+  "whatsNew": [
+    "Fixed, you asked · Your leader goes to the cook and starts the conversation. Join at the table or let them handle the bread.",
+    "Try · Ask to speak for the party. A wary leader may want to hear your advice and keep the floor.",
+    "Try · Stand back for half a minute to a minute. Each leader decides at their own pace who gets the bread.",
+    "Your choice · Places in the line stays off in Dev combat. Turn it on to see the available places before moving.",
+    "Known limit · The timed conversation starts with the inn delivery. Other jobs can still wait for your answer."
+  ]
 }
