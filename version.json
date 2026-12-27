@@ -6,5 +6,11 @@
   "lifetimeBuild": 1365,
   "id": "61ac97125bcf4ab81a9a",
   "staged": "2026-12-27T11:29:44.106Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Agree to a hand-to-hand bout while carrying a sword. Watch both fighters, then check your weapon after the bout.",
+  "whatsNew": [
+    "In hand-to-hand practice both fighters put their weapons away. Strikes use bare hands and a blunt impact.",
+    "Your road gear stays equipped when the bout ends.",
+    "The bell carrier’s heading now reads On the road while travelling."
+  ]
 }
