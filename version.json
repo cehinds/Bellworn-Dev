@@ -6,5 +6,14 @@
   "lifetimeBuild": 1362,
   "id": "6072e59d741276b30210",
   "staged": "2026-12-27T09:09:38.542Z",
-  "downloads": []
+  "downloads": [],
+  "whereToLook": "Fight the Hollow Sexton. Watch the third move, slow the boss, then interrupt Final Toll and open Inspect.",
+  "whatsNew": [
+    "Fixed — The Sexton counts its own moves, so a change of speed no longer skips or repeats a toll.",
+    "Changed — On turn bars, the boss panel names the next strike and warns when Final Toll follows it.",
+    "Fixed — Inspect explains what happens after an interruption, including recovery or a new phase.",
+    "Changed — If you strike first with a badly hurt teammate, a free healer or cleric can act sooner to help.",
+    "Your choice — Auto starts off so you can time your defense. Click the right stick to switch it on or off.",
+    "Known fault — A high-level Starseer can still beat the Sexton too easily."
+  ]
 }
