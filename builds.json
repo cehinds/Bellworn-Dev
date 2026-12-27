@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "bcfb8ac19827ac0dac2d8c9d60d332b9b3badb5b",
+      "branch": "chore/trial-1374",
+      "version": "0.1.11.104",
+      "lifetimeBuild": 1374,
+      "id": "200ef743fda1cbc1a6ed",
+      "staged": "2026-12-27T17:14:07.128Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "c01b0548d6f4390477e5bfd48845c29a341773bc",
       "branch": "chore/trial-1373",
       "version": "0.1.11.103",
@@ -119,23 +129,6 @@
         "LB and RB switch main Hero tabs. LT and RT switch pages or filters. Press up from the first row to focus those choices.",
         "Guides walk through open town gates ahead of you. Closed gates and agreed meeting places still stop the group.",
         "A new quest shows its title and a Track quest prompt for six seconds. Tap the tracker control or click the prompt."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "5374999bcafdebe66dfbf99adde63e8bb42f4058",
-      "branch": "chore/trial-1366",
-      "version": "0.1.11.96",
-      "lifetimeBuild": 1366,
-      "id": "faf1d884876b3398a504",
-      "staged": "2026-12-27T12:22:48.397Z",
-      "downloads": [],
-      "whereToLook": "Open Looks, choose Face and turn the hero. Try the first and last skin swatches, then check the same face on your journey.",
-      "whatsNew": [
-        "Even through Fine-boned now use nine sculpted heads for each body type.",
-        "The face, neck and hands follow the chosen skin tone. Existing journeys keep their saved choices.",
-        "The original class portraits remain available under Usual.",
-        "Town guards posted to the square and patrol route wear the same uniform as the watch."
       ]
     },
     {

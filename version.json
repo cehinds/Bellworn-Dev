@@ -1,18 +1,10 @@
 {
   "channel": "dev",
-  "source": "c01b0548d6f4390477e5bfd48845c29a341773bc",
-  "branch": "chore/trial-1373",
-  "version": "0.1.11.103",
-  "lifetimeBuild": 1373,
-  "id": "eede7d6a17b363d063fd",
-  "staged": "2026-12-27T16:41:13.132Z",
-  "downloads": [],
-  "whereToLook": "Rent a writing desk or browse the guild board. Use View to check your belongings without leaving your place.",
-  "whatsNew": [
-    "Fixed, you asked · The writing desk and shared activity menus put choices beside your inventory. The health bar stays hidden.",
-    "Changed · The guild board uses the same layout. View changes sides. The active side is gold and the other fades to gray.",
-    "Please try · Pick a desk activity, check your pack and switch back. Browse a notice and read the next one.",
-    "Your choice · Places in the line stays off for a clearer fight. Turn it on in Dev combat to show all possible moves.",
-    "Known limit · The pack beside an activity is for checking items. Use Items to change your gear."
-  ]
+  "source": "bcfb8ac19827ac0dac2d8c9d60d332b9b3badb5b",
+  "branch": "chore/trial-1374",
+  "version": "0.1.11.104",
+  "lifetimeBuild": 1374,
+  "id": "200ef743fda1cbc1a6ed",
+  "staged": "2026-12-27T17:14:07.128Z",
+  "downloads": []
 }
