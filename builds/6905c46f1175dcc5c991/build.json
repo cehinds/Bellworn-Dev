@@ -1,0 +1,165 @@
+{
+  "loader": "tri1392.loader.js",
+  "framework": "tri1392.framework.js.unityweb",
+  "wasm": "tri1392.wasm.unityweb",
+  "version": "0.1.11.122",
+  "lifetimeBuild": 1392,
+  "data": "tri1392.data.unityweb",
+  "dataBytes": 401850807,
+  "parts": [
+    "tri1392.data.unityweb.000.bin",
+    "tri1392.data.unityweb.001.bin",
+    "tri1392.data.unityweb.002.bin",
+    "tri1392.data.unityweb.003.bin",
+    "tri1392.data.unityweb.004.bin",
+    "tri1392.data.unityweb.005.bin",
+    "tri1392.data.unityweb.006.bin",
+    "tri1392.data.unityweb.007.bin",
+    "tri1392.data.unityweb.008.bin",
+    "tri1392.data.unityweb.009.bin",
+    "tri1392.data.unityweb.010.bin",
+    "tri1392.data.unityweb.011.bin",
+    "tri1392.data.unityweb.012.bin",
+    "tri1392.data.unityweb.013.bin",
+    "tri1392.data.unityweb.014.bin",
+    "tri1392.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24363447
+  ],
+  "partSha256": [
+    "dd76610d30b67499a67cfb313358eae3d86243b5b22f5511a99a6d6dc9ff235e",
+    "c1636f1565ae08c2eee5ceffebd0eb31772cce4f3740572d6a4768e6ff6ad2db",
+    "29c0ac2ac5a8076d63d8cc82fb8438511806eab534d4ac0e7f2cfff7c5302133",
+    "d45bc7e2fc76680bc463a54e066178ae81c9b50a34f0f75ada1bbc93a14f1e2b",
+    "070116dbe593b3b9ea807471b3074b2d17d414e8d508b631a6cc57db8db42a18",
+    "3197fd489220829bb91f400f97e5718ab6ca608c29727650aae5503645211750",
+    "3873ce492ab9bf27780050730e7587ba7f269e784465dfda5e09e519d639243d",
+    "744a596a04c332fad965bc7aaf1d38b8fd4bf56e6415c9ff8f7c42e37b0d5ced",
+    "da16ac8782289f3de011f4d1e9dddeb456d79dd3cb48eee345affb3f77546357",
+    "1addc6543aacfd3256f42d07c374e6c7b36aa3949c8c55750903ea0dcf434770",
+    "d44f1a8e0a07e43b51cac1e34add14ae02265733485b67a40d999ea6352c3edb",
+    "445116258dfb9f4c3b369819aaa438054d1f94e968fc272eb32409c97db735f2",
+    "8ed876472514c7d00443794d9bfe3777988497ab0f6ae3321382e10886c0128c",
+    "d47949fe43f730910a3a6c886f6f0591e6d65cd525630d314795604e41c1597f",
+    "455e330f1b9f958263a3bd35d80431149241a96cb812bfdaee147cbc0f7d6c89",
+    "c5e1e21379d9f9b3ea3915f3756aea852d41a30dd86fda116fd299debef8e1bf"
+  ],
+  "id": "6905c46f1175dcc5c991",
+  "channel": "dev",
+  "source": "25b4102efd2afadeea261f71851801748593a8ae",
+  "branch": "chore/trial-1392",
+  "staged": "2026-12-28T20:45:42.337Z",
+  "downloads": [],
+  "whereToLook": "Check generated inns & guild halls, remapped buttons & map panes, cleaner combat VFX, Rest labels, crowded doors, and town distances.",
+  "whatsNew": [
+    "Fixed, you asked · Generated inns and guild halls now use varied shared layouts, regional crews, city maps, and clean service fronts.",
+    "Remapped button hints, journal tabs, and map panes/center stay consistent; lightning and rubble VFX stay cleanly behind combat HUD.",
+    "Companions cross crowded doors smoothly both ways; town patrols recall at dusk/rain, and inter-town distances/bearings match both ways.",
+    "Road camp prompts, menus, and dialogue now use Rest consistently; bread errand markers, journal reload, and quest notices stay in sync.",
+    "Reloading inside generated service interiors or shuttered towns recovers cleanly, and opening-battle story pacing matches its tuning."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "6905c46f1175dcc5c991",
+    "rawSha256": "cfb10898ac33f8abf3d2366a8055d28338604fbe54f08bcf760274d6cea880f9",
+    "dataBytes": 401850807,
+    "parts": [
+      {
+        "sha256": "dd76610d30b67499a67cfb313358eae3d86243b5b22f5511a99a6d6dc9ff235e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c1636f1565ae08c2eee5ceffebd0eb31772cce4f3740572d6a4768e6ff6ad2db",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "29c0ac2ac5a8076d63d8cc82fb8438511806eab534d4ac0e7f2cfff7c5302133",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d45bc7e2fc76680bc463a54e066178ae81c9b50a34f0f75ada1bbc93a14f1e2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "070116dbe593b3b9ea807471b3074b2d17d414e8d508b631a6cc57db8db42a18",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3197fd489220829bb91f400f97e5718ab6ca608c29727650aae5503645211750",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3873ce492ab9bf27780050730e7587ba7f269e784465dfda5e09e519d639243d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "744a596a04c332fad965bc7aaf1d38b8fd4bf56e6415c9ff8f7c42e37b0d5ced",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "da16ac8782289f3de011f4d1e9dddeb456d79dd3cb48eee345affb3f77546357",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1addc6543aacfd3256f42d07c374e6c7b36aa3949c8c55750903ea0dcf434770",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d44f1a8e0a07e43b51cac1e34add14ae02265733485b67a40d999ea6352c3edb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "445116258dfb9f4c3b369819aaa438054d1f94e968fc272eb32409c97db735f2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8ed876472514c7d00443794d9bfe3777988497ab0f6ae3321382e10886c0128c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d47949fe43f730910a3a6c886f6f0591e6d65cd525630d314795604e41c1597f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "455e330f1b9f958263a3bd35d80431149241a96cb812bfdaee147cbc0f7d6c89",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c5e1e21379d9f9b3ea3915f3756aea852d41a30dd86fda116fd299debef8e1bf",
+        "bytes": 24363447,
+        "shared": false
+      }
+    ]
+  }
+}

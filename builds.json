@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "25b4102efd2afadeea261f71851801748593a8ae",
+      "branch": "chore/trial-1392",
+      "version": "0.1.11.122",
+      "lifetimeBuild": 1392,
+      "id": "6905c46f1175dcc5c991",
+      "staged": "2026-12-28T20:45:42.337Z",
+      "downloads": [],
+      "whereToLook": "Check generated inns & guild halls, remapped buttons & map panes, cleaner combat VFX, Rest labels, crowded doors, and town distances.",
+      "whatsNew": [
+        "Fixed, you asked · Generated inns and guild halls now use varied shared layouts, regional crews, city maps, and clean service fronts.",
+        "Remapped button hints, journal tabs, and map panes/center stay consistent; lightning and rubble VFX stay cleanly behind combat HUD.",
+        "Companions cross crowded doors smoothly both ways; town patrols recall at dusk/rain, and inter-town distances/bearings match both ways.",
+        "Road camp prompts, menus, and dialogue now use Rest consistently; bread errand markers, journal reload, and quest notices stay in sync.",
+        "Reloading inside generated service interiors or shuttered towns recovers cleanly, and opening-battle story pacing matches its tuning."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "516eecd4c967b838a42924ba2799c95242685d18",
       "branch": "chore/trial-1391",
       "version": "0.1.11.121",
@@ -121,24 +139,6 @@
         "Choose your appearance, background and name before you set out.",
         "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
         "Ask your leader to show the way. Check the distance to the next town at the gate."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "578ae55361b2f332e24d77ea1e6c62a4783d3893",
-      "branch": "chore/trial-1384",
-      "version": "0.1.11.114",
-      "lifetimeBuild": 1384,
-      "id": "d98e783e7d82bede8ebb",
-      "staged": "2026-12-28T07:23:33.952Z",
-      "downloads": [],
-      "whereToLook": "Pick a quest in the Journal and try Show on map. Check the People pane for recent sightings.",
-      "whatsNew": [
-        "Fixed, you asked · Tap View for Hero, Items, Journal and Map. Hold View to open the full map.",
-        "Open the Bestiary from Hero. Read your Journal alongside the map.",
-        "Follow a quest to keep its marker on both maps when its destination is known.",
-        "Look for former companions in town. A sighting shows a rough area and the time someone last saw them.",
-        "Ask townsfolk about a missing companion for a fresher lead."
       ]
     },
     {

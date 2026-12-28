@@ -1,17 +1,18 @@
 {
   "channel": "dev",
-  "source": "516eecd4c967b838a42924ba2799c95242685d18",
-  "branch": "chore/trial-1391",
-  "version": "0.1.11.121",
-  "lifetimeBuild": 1391,
-  "id": "108e9e0df4e8c79fe5cb",
-  "staged": "2026-12-28T20:20:35.938Z",
+  "source": "25b4102efd2afadeea261f71851801748593a8ae",
+  "branch": "chore/trial-1392",
+  "version": "0.1.11.122",
+  "lifetimeBuild": 1392,
+  "id": "6905c46f1175dcc5c991",
+  "staged": "2026-12-28T20:45:42.337Z",
   "downloads": [],
-  "whereToLook": "Check camera drag, seated previews, nearby doors, road guard fights, Journal home directions, steward sightings, and map Center.",
+  "whereToLook": "Check generated inns & guild halls, remapped buttons & map panes, cleaner combat VFX, Rest labels, crowded doors, and town distances.",
   "whatsNew": [
-    "Fixed, you asked · Middle-mouse drag keeps camera heading when returning to start, and seated previews anchor cleanly to their feet.",
-    "Overlapping service doors now pick the nearer threshold, and road guards fight on clear ground with support within striking reach.",
-    "Journal keeps live home directions above long notes, and stewards guide newcomers to the home records contact and verify sightings.",
-    "Sleeping record readers stay off automatic routes; both maps keep Center reachable and respect custom arrow-key remaps."
+    "Fixed, you asked · Generated inns and guild halls now use varied shared layouts, regional crews, city maps, and clean service fronts.",
+    "Remapped button hints, journal tabs, and map panes/center stay consistent; lightning and rubble VFX stay cleanly behind combat HUD.",
+    "Companions cross crowded doors smoothly both ways; town patrols recall at dusk/rain, and inter-town distances/bearings match both ways.",
+    "Road camp prompts, menus, and dialogue now use Rest consistently; bread errand markers, journal reload, and quest notices stay in sync.",
+    "Reloading inside generated service interiors or shuttered towns recovers cleanly, and opening-battle story pacing matches its tuning."
   ]
 }
