@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "87562d7f32dde2bc4f93b6e31dba2017947f01e3",
-  "branch": "chore/trial-1389",
-  "version": "0.1.11.119",
-  "lifetimeBuild": 1389,
-  "id": "5c1e68f521140b1bc797",
-  "staged": "2026-12-28T19:13:31.077Z",
+  "source": "2991df8ddce3c899f6cff41df2929fa1023c3e7e",
+  "branch": "chore/trial-1390",
+  "version": "0.1.11.120",
+  "lifetimeBuild": 1390,
+  "id": "889f0cdb82374b15c125",
+  "staged": "2026-12-28T19:41:25.359Z",
   "downloads": [],
-  "whereToLook": "Check creation UI, opening battle gear & spells, hospital wake/escort, road-centered NPC pathing, and quest/gate dialogs.",
+  "whereToLook": "Check hospital wake, companion visitor persistence during room refresh, walk-to-guild escort, and guild registration.",
   "whatsNew": [
-    "Fixed, you asked · Open-gate NPC leading & cross-border quest markers, plus road-centered NavMesh2D street & party pathing.",
-    "Creation UI adds bordered Customize Class button, single green Confirm highlight, left-side Step 4 Name box, and opening-battle loadouts.",
-    "Hospital morning lets you get up immediately, tracks exact healer debt, and adds a physical visitor who walks you to the guild hall.",
-    "Guild steward now requires party registration before your first quest, and your first party leader offers to stay as main companion.",
-    "Wolf sneak, quiet ground, and town-gate guard encounters now use interactive dialog boxes with choices instead of overworld comments."
+    "Fixed, you asked · Hospital companion visitor now stays in the ward across TownResidents refreshes and escorts you to the guild.",
+    "Hospital visitor cleanup now preserves your focused target and clears state cleanly when starting or declining the guild escort.",
+    "Duplicate resident spawning is skipped when your companion is already visiting in the hospital ward."
   ]
 }

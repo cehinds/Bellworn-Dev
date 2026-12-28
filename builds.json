@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "2991df8ddce3c899f6cff41df2929fa1023c3e7e",
+      "branch": "chore/trial-1390",
+      "version": "0.1.11.120",
+      "lifetimeBuild": 1390,
+      "id": "889f0cdb82374b15c125",
+      "staged": "2026-12-28T19:41:25.359Z",
+      "downloads": [],
+      "whereToLook": "Check hospital wake, companion visitor persistence during room refresh, walk-to-guild escort, and guild registration.",
+      "whatsNew": [
+        "Fixed, you asked · Hospital companion visitor now stays in the ward across TownResidents refreshes and escorts you to the guild.",
+        "Hospital visitor cleanup now preserves your focused target and clears state cleanly when starting or declining the guild escort.",
+        "Duplicate resident spawning is skipped when your companion is already visiting in the hospital ward."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "87562d7f32dde2bc4f93b6e31dba2017947f01e3",
       "branch": "chore/trial-1389",
       "version": "0.1.11.119",
@@ -125,22 +141,6 @@
         "See how much training time remains and end a session early.",
         "Guild visitors turn in earlier. Look for sleeping groups in the bunks at night.",
         "Wash off road grime with water or take a hot bath. Staying dirty tires you out faster."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "71e02945026be98a1d7612ae090f8b31791dd33e",
-      "branch": "chore/trial-1382",
-      "version": "0.1.11.112",
-      "lifetimeBuild": 1382,
-      "id": "dcc04ce1d752e52f1b39",
-      "staged": "2026-12-28T03:52:23.366Z",
-      "downloads": [],
-      "whereToLook": "Start a new journey and open Looks. Choose Hawk-nosed and a Short beard, then turn your hero.",
-      "whatsNew": [
-        "Fixed, you asked · Short beards follow the cheeks and chin on the new faces.",
-        "Cropped hair now sits above the skin at the temples.",
-        "Please try · Turn your hero to check both sides, then compare another face with the same hair and beard."
       ]
     },
     {
