@@ -1,0 +1,164 @@
+{
+  "loader": "tri1381.loader.js",
+  "framework": "tri1381.framework.js.unityweb",
+  "wasm": "tri1381.wasm.unityweb",
+  "version": "0.1.11.111",
+  "lifetimeBuild": 1381,
+  "data": "tri1381.data.unityweb",
+  "dataBytes": 401826459,
+  "parts": [
+    "tri1381.data.unityweb.000.bin",
+    "tri1381.data.unityweb.001.bin",
+    "tri1381.data.unityweb.002.bin",
+    "tri1381.data.unityweb.003.bin",
+    "tri1381.data.unityweb.004.bin",
+    "tri1381.data.unityweb.005.bin",
+    "tri1381.data.unityweb.006.bin",
+    "tri1381.data.unityweb.007.bin",
+    "tri1381.data.unityweb.008.bin",
+    "tri1381.data.unityweb.009.bin",
+    "tri1381.data.unityweb.010.bin",
+    "tri1381.data.unityweb.011.bin",
+    "tri1381.data.unityweb.012.bin",
+    "tri1381.data.unityweb.013.bin",
+    "tri1381.data.unityweb.014.bin",
+    "tri1381.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24339099
+  ],
+  "partSha256": [
+    "049dd17a5c823cee5722348ec50af527681b8c76a0ac49a37a094daede415fe0",
+    "13463e8cff09f8578759540786ab510a848527fe0a8bd5b12726b89a66425668",
+    "e78970653862a9c85967519dd370aaee3ff0ccdc263b804250f1bcd412a38df2",
+    "503cb9795ead11ad62379775cdb18e71036137af497a2d2803c9d3dd0b387394",
+    "160bfd6700c644c31c93be06d02e45c8396917faab8a3202b1f759f0f981fa97",
+    "c8caa2d6a1dfa26bee2857e1364708a5f6f8398188bb7c2db9f9877aefb13043",
+    "b7c96af5e60531e01afbc5f8ef36b074b89718f01a9913a861c180c2883999e4",
+    "ac36f98d600c580315acf5a5703a5b644c2d06693d68066fba662f05b49207e4",
+    "13d577c5f04a59b14db9aeb3c6953b733ecea46f716d8c8a461525d922106bf2",
+    "9df6b06121919489a512d0af28240508d7d25123102802aa3cfa60606e69ad55",
+    "8c3d309cd607e13ed04da62808a3f1891510dc945b3655b26adfe601a176aa83",
+    "76e821c78ab4b644d9292378832f097cc6216bab6236e27b4f3cd5f828b161b3",
+    "b15859afe7075533d82c77cf54ef6aea3eceb5739fad28817ad78e76483c18b0",
+    "4d0c01a14fca705547ff33c0028def51cb51be209e633dbaa006d693b16eb270",
+    "e4560d1a98c516ac0af333f6ceef287d15d1df458bb4d7584b08703dddf83c49",
+    "3bbc3692ccc779f65d96a1a8b81ac197b23504710210bfa7437056147548fe1b"
+  ],
+  "id": "847e9dfe6ba3cc19f00e",
+  "channel": "dev",
+  "source": "ac67918361bfb1ba1c33b671faa5bcf2b9002c96",
+  "branch": "chore/trial-1381",
+  "staged": "2026-12-28T02:51:42.373Z",
+  "downloads": [],
+  "whereToLook": "Open Settings from the title screen and choose Download build. In a journey, press F6.",
+  "whatsNew": [
+    "New · Download build makes an offline ZIP of the version you’re playing.",
+    "The game checks the files before saving the ZIP. If a download fails, choose Retry ZIP.",
+    "At a tavern, Buy drinks for the table tells you who gets a drink before you spend your gold.",
+    "Please try · Download a copy, extract it and open Play.cmd on Windows."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "847e9dfe6ba3cc19f00e",
+    "rawSha256": "c8855dd6d69ea9413448fb9cb1cc82e2d2640db26837f756fc674869d62d9538",
+    "dataBytes": 401826459,
+    "parts": [
+      {
+        "sha256": "049dd17a5c823cee5722348ec50af527681b8c76a0ac49a37a094daede415fe0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "13463e8cff09f8578759540786ab510a848527fe0a8bd5b12726b89a66425668",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e78970653862a9c85967519dd370aaee3ff0ccdc263b804250f1bcd412a38df2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "503cb9795ead11ad62379775cdb18e71036137af497a2d2803c9d3dd0b387394",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "160bfd6700c644c31c93be06d02e45c8396917faab8a3202b1f759f0f981fa97",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c8caa2d6a1dfa26bee2857e1364708a5f6f8398188bb7c2db9f9877aefb13043",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b7c96af5e60531e01afbc5f8ef36b074b89718f01a9913a861c180c2883999e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ac36f98d600c580315acf5a5703a5b644c2d06693d68066fba662f05b49207e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "13d577c5f04a59b14db9aeb3c6953b733ecea46f716d8c8a461525d922106bf2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9df6b06121919489a512d0af28240508d7d25123102802aa3cfa60606e69ad55",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8c3d309cd607e13ed04da62808a3f1891510dc945b3655b26adfe601a176aa83",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "76e821c78ab4b644d9292378832f097cc6216bab6236e27b4f3cd5f828b161b3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b15859afe7075533d82c77cf54ef6aea3eceb5739fad28817ad78e76483c18b0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4d0c01a14fca705547ff33c0028def51cb51be209e633dbaa006d693b16eb270",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e4560d1a98c516ac0af333f6ceef287d15d1df458bb4d7584b08703dddf83c49",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3bbc3692ccc779f65d96a1a8b81ac197b23504710210bfa7437056147548fe1b",
+        "bytes": 24339099,
+        "shared": false
+      }
+    ]
+  }
+}

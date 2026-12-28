@@ -1,17 +1,17 @@
 {
   "channel": "dev",
-  "source": "97766bff05185e84ca7dcfafe4ead46d71cf2b21",
-  "branch": "chore/trial-1380",
-  "version": "0.1.11.110",
-  "lifetimeBuild": 1380,
-  "id": "0fc93a981bcdab4fdcdb",
-  "staged": "2026-12-28T00:58:48.652Z",
+  "source": "ac67918361bfb1ba1c33b671faa5bcf2b9002c96",
+  "branch": "chore/trial-1381",
+  "version": "0.1.11.111",
+  "lifetimeBuild": 1381,
+  "id": "847e9dfe6ba3cc19f00e",
+  "staged": "2026-12-28T02:51:42.373Z",
   "downloads": [],
-  "whereToLook": "At a company table, choose Recommend someone. Pick a local adventurer you’ve met and hear the captain’s answer.",
+  "whereToLook": "Open Settings from the title screen and choose Download build. In a journey, press F6.",
   "whatsNew": [
-    "New · A captain can take your recommendation or turn it down. Each company has its own needs and room for recruits.",
-    "Your choice · If the captain agrees, put the recruit on the roll or choose Let me think about it to go back.",
-    "New · A recruit joins the company in reserve. Your travelling party stays together.",
-    "Please try · Back out of a yes, ask again, then confirm. Reload your journey and check the company roll."
+    "New · Download build makes an offline ZIP of the version you’re playing.",
+    "The game checks the files before saving the ZIP. If a download fails, choose Retry ZIP.",
+    "At a tavern, Buy drinks for the table tells you who gets a drink before you spend your gold.",
+    "Please try · Download a copy, extract it and open Play.cmd on Windows."
   ]
 }
