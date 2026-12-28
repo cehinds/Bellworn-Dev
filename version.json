@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "583a4521453a16e273b824f810851282168e501c",
-  "branch": "chore/trial-1394",
-  "version": "0.1.11.124",
-  "lifetimeBuild": 1394,
-  "id": "607c34d873aee335a6c1",
-  "staged": "2026-12-28T22:48:28.647Z",
+  "source": "81946daecbf72573e960c7dd2b1a37fa6ffa9778",
+  "branch": "chore/trial-1395",
+  "version": "0.1.11.125",
+  "lifetimeBuild": 1395,
+  "id": "b954006ca0ff771fff87",
+  "staged": "2026-12-28T23:11:47.136Z",
   "downloads": [],
-  "whereToLook": "Check hospital companion escort & clinic bill, NPC reach, Tap confirm, Map Journal/Local modal & filters, 3D beards, doors, and town perf.",
+  "whereToLook": "Try AoE scan walk-to-collect, packable meals, Skyrim-style ally subtitles & HUD polish, NPC shifts/Appears inspect, and Debug Ruler Mode.",
   "whatsNew": [
-    "Fixed, you asked · Hospital escort crash fixed; companion uses unified NPC talk/recruit, and doctor states the 150g clinic bill up front.",
-    "NPC interact reach widened to 2.8m with counter & moving grace, and Dialog choice confirm now defaults cleanly to Tap in Settings.",
-    "Map adds controller Journal button, right-side modal Local map, 3-layer filter focus, universal pad reach, and flush-fitted 3D beards.",
-    "Silenced WebGL audio metadata warnings, fixed next-town teardown/memory leaks, and aligned the bread cart quest marker to the cart.",
-    "Strict interior/exterior door clearance and wall-setback structural load rules keep generated doorways and halls cleanly unobstructed."
+    "Fixed, you asked · Select mode & AoE search now walk you to collectable items, with a discovery modal on first pickup and packable food.",
+    "HUD adds bottom-right stacking item/skill/scroll feed, hidden full ally HP bars with class badges, speaking glow, and 38px action buttons.",
+    "Ally world chatter now uses Skyrim-style bottom-center faded-hairline subtitles stacked cleanly above interact prompts.",
+    "NPCs follow job shifts & gate watch handoffs with 5 Sims-style needs, gated 'Appears ...' inspect, and a Dev Tools live observer toggle.",
+    "Monthly ruler turns add 3-day dispatch, 5-stage build/demolish/farm projects, town criers & delegations, and World Map Debug Ruler Mode."
   ]
 }

@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "81946daecbf72573e960c7dd2b1a37fa6ffa9778",
+      "branch": "chore/trial-1395",
+      "version": "0.1.11.125",
+      "lifetimeBuild": 1395,
+      "id": "b954006ca0ff771fff87",
+      "staged": "2026-12-28T23:11:47.136Z",
+      "downloads": [],
+      "whereToLook": "Try AoE scan walk-to-collect, packable meals, Skyrim-style ally subtitles & HUD polish, NPC shifts/Appears inspect, and Debug Ruler Mode.",
+      "whatsNew": [
+        "Fixed, you asked · Select mode & AoE search now walk you to collectable items, with a discovery modal on first pickup and packable food.",
+        "HUD adds bottom-right stacking item/skill/scroll feed, hidden full ally HP bars with class badges, speaking glow, and 38px action buttons.",
+        "Ally world chatter now uses Skyrim-style bottom-center faded-hairline subtitles stacked cleanly above interact prompts.",
+        "NPCs follow job shifts & gate watch handoffs with 5 Sims-style needs, gated 'Appears ...' inspect, and a Dev Tools live observer toggle.",
+        "Monthly ruler turns add 3-day dispatch, 5-stage build/demolish/farm projects, town criers & delegations, and World Map Debug Ruler Mode."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "583a4521453a16e273b824f810851282168e501c",
       "branch": "chore/trial-1394",
       "version": "0.1.11.124",
@@ -120,24 +138,6 @@
         "Unified +-50 deg interaction targeting and silhouettes, direct quest markers, modal-only active updates, and Skyrim collision facing.",
         "Revamped opening/bread/bell quest pacing, refusable supper sitting, explicit party departure dialog, and proactive party leaders.",
         "NPC pathing now weights paved paths and main roads with wider obstacle detours, combat has fewer foes, and Mage spells match creation."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "4ce0fdbc841dda666dc3c0e056ba64f2dcac37d5",
-      "branch": "chore/trial-1387",
-      "version": "0.1.11.117",
-      "lifetimeBuild": 1387,
-      "id": "946c32db4689ebc48115",
-      "staged": "2026-12-28T16:17:04.945Z",
-      "downloads": [],
-      "whereToLook": "Check creation tabs, ask the steward about a companion, visit an inn, and try Sneak under Hero Actions at the bread cart.",
-      "whatsNew": [
-        "Fixed, you asked · Clearer character creation steps, naming and appearance previews.",
-        "The steward can now locate party companions, and guides show clearer names and bread-cart hints.",
-        "Sneaking instructions now point directly to Sneak under Hero Actions, with clearer ambush and trail prompts.",
-        "Session recaps, inn services, map panes and town quest lists stay aligned after travel and loading.",
-        "Healers no longer guess the distance to an unfamiliar homeland during the opening."
       ]
     },
     {

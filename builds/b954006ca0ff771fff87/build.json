@@ -1,0 +1,165 @@
+{
+  "loader": "tri1395.loader.js",
+  "framework": "tri1395.framework.js.unityweb",
+  "wasm": "tri1395.wasm.unityweb",
+  "version": "0.1.11.125",
+  "lifetimeBuild": 1395,
+  "data": "tri1395.data.unityweb",
+  "dataBytes": 401888649,
+  "parts": [
+    "tri1395.data.unityweb.000.bin",
+    "tri1395.data.unityweb.001.bin",
+    "tri1395.data.unityweb.002.bin",
+    "tri1395.data.unityweb.003.bin",
+    "tri1395.data.unityweb.004.bin",
+    "tri1395.data.unityweb.005.bin",
+    "tri1395.data.unityweb.006.bin",
+    "tri1395.data.unityweb.007.bin",
+    "tri1395.data.unityweb.008.bin",
+    "tri1395.data.unityweb.009.bin",
+    "tri1395.data.unityweb.010.bin",
+    "tri1395.data.unityweb.011.bin",
+    "tri1395.data.unityweb.012.bin",
+    "tri1395.data.unityweb.013.bin",
+    "tri1395.data.unityweb.014.bin",
+    "tri1395.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24401289
+  ],
+  "partSha256": [
+    "95ef9a82994c9f9c7b6f95ead6faeb75849bd4bb5352e1c5b59252c1c26ffef8",
+    "bcaadac3470b619a6ab493ed4d0db91cf565ccd078949413170a1546a2ac0dc3",
+    "7de501ebd50623a69c7992b5793aaa65313c517fe6fd474f719f2e1450375ef3",
+    "b2f784ee4845ba268f099b40d42428c57b803d06f03914a911901c1389d3c7b0",
+    "bfccac779ed4c6d0e5f4b0c21e1a8270b3df0a75575b5baef58b2f71c2970d46",
+    "6a1318b6c29ac9aaaa68c5adcabcd9b3e2ff991871591be66e844d192c048e98",
+    "9fd439af38db3b103252d5fc0ebe549e8050b459ec9911f8e400429a5be92fb1",
+    "c7dbec7f6ee548d0da0d195066d7220a8f1fc502228daa038f1497e6b945c122",
+    "c7377ebb4ff2c102ccdc0e9f6061f048f0c082809f1c672a5e85eccd5ef7f1f3",
+    "9efb87dcb96592280fc9ccb335176be9e0cd6893f8a0de9829c560e13e9443f4",
+    "a1af54dbd58ceb0437d7101438adab4e4d09fb50f290400aad3111f9de2d5530",
+    "c5635e581f9f9c534176defb8413d1b84618543d51838250cd4cb8d070761aea",
+    "b662fc1209e6e5fe5781d53f8873b1ecaf24b63ed477919abd99ff189dfadf49",
+    "df21ffd5514dc8683f4aa57eac7c7822b7bc847f639eeb24ef1c48ad5a7fa28f",
+    "8fc60c925da17c98fff3237cf620409eeb795be080485a5bf690eb5032c6d285",
+    "80b27c19fe24a5faf7aa8c47d15ff4c3d640f01b43b744271e620221d7d5ff68"
+  ],
+  "id": "b954006ca0ff771fff87",
+  "channel": "dev",
+  "source": "81946daecbf72573e960c7dd2b1a37fa6ffa9778",
+  "branch": "chore/trial-1395",
+  "staged": "2026-12-28T23:11:47.136Z",
+  "downloads": [],
+  "whereToLook": "Try AoE scan walk-to-collect, packable meals, Skyrim-style ally subtitles & HUD polish, NPC shifts/Appears inspect, and Debug Ruler Mode.",
+  "whatsNew": [
+    "Fixed, you asked · Select mode & AoE search now walk you to collectable items, with a discovery modal on first pickup and packable food.",
+    "HUD adds bottom-right stacking item/skill/scroll feed, hidden full ally HP bars with class badges, speaking glow, and 38px action buttons.",
+    "Ally world chatter now uses Skyrim-style bottom-center faded-hairline subtitles stacked cleanly above interact prompts.",
+    "NPCs follow job shifts & gate watch handoffs with 5 Sims-style needs, gated 'Appears ...' inspect, and a Dev Tools live observer toggle.",
+    "Monthly ruler turns add 3-day dispatch, 5-stage build/demolish/farm projects, town criers & delegations, and World Map Debug Ruler Mode."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "b954006ca0ff771fff87",
+    "rawSha256": "85ef78ed51163100281cc8307b6256d7f2ebab99feea5cdab1f5bf92f99ae6ea",
+    "dataBytes": 401888649,
+    "parts": [
+      {
+        "sha256": "95ef9a82994c9f9c7b6f95ead6faeb75849bd4bb5352e1c5b59252c1c26ffef8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bcaadac3470b619a6ab493ed4d0db91cf565ccd078949413170a1546a2ac0dc3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7de501ebd50623a69c7992b5793aaa65313c517fe6fd474f719f2e1450375ef3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b2f784ee4845ba268f099b40d42428c57b803d06f03914a911901c1389d3c7b0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bfccac779ed4c6d0e5f4b0c21e1a8270b3df0a75575b5baef58b2f71c2970d46",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6a1318b6c29ac9aaaa68c5adcabcd9b3e2ff991871591be66e844d192c048e98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9fd439af38db3b103252d5fc0ebe549e8050b459ec9911f8e400429a5be92fb1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c7dbec7f6ee548d0da0d195066d7220a8f1fc502228daa038f1497e6b945c122",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c7377ebb4ff2c102ccdc0e9f6061f048f0c082809f1c672a5e85eccd5ef7f1f3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9efb87dcb96592280fc9ccb335176be9e0cd6893f8a0de9829c560e13e9443f4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a1af54dbd58ceb0437d7101438adab4e4d09fb50f290400aad3111f9de2d5530",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c5635e581f9f9c534176defb8413d1b84618543d51838250cd4cb8d070761aea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b662fc1209e6e5fe5781d53f8873b1ecaf24b63ed477919abd99ff189dfadf49",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "df21ffd5514dc8683f4aa57eac7c7822b7bc847f639eeb24ef1c48ad5a7fa28f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8fc60c925da17c98fff3237cf620409eeb795be080485a5bf690eb5032c6d285",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80b27c19fe24a5faf7aa8c47d15ff4c3d640f01b43b744271e620221d7d5ff68",
+        "bytes": 24401289,
+        "shared": false
+      }
+    ]
+  }
+}
