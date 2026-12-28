@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "516eecd4c967b838a42924ba2799c95242685d18",
+      "branch": "chore/trial-1391",
+      "version": "0.1.11.121",
+      "lifetimeBuild": 1391,
+      "id": "108e9e0df4e8c79fe5cb",
+      "staged": "2026-12-28T20:20:35.938Z",
+      "downloads": [],
+      "whereToLook": "Check camera drag, seated previews, nearby doors, road guard fights, Journal home directions, steward sightings, and map Center.",
+      "whatsNew": [
+        "Fixed, you asked · Middle-mouse drag keeps camera heading when returning to start, and seated previews anchor cleanly to their feet.",
+        "Overlapping service doors now pick the nearer threshold, and road guards fight on clear ground with support within striking reach.",
+        "Journal keeps live home directions above long notes, and stewards guide newcomers to the home records contact and verify sightings.",
+        "Sleeping record readers stay off automatic routes; both maps keep Center reachable and respect custom arrow-key remaps."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "2991df8ddce3c899f6cff41df2929fa1023c3e7e",
       "branch": "chore/trial-1390",
       "version": "0.1.11.120",
@@ -122,25 +139,6 @@
         "Follow a quest to keep its marker on both maps when its destination is known.",
         "Look for former companions in town. A sighting shows a rough area and the time someone last saw them.",
         "Ask townsfolk about a missing companion for a fresher lead."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "6cc7e6c42e09fe4efc4cbbaae7b345b1429331e8",
-      "branch": "chore/trial-1383",
-      "version": "0.1.11.113",
-      "lifetimeBuild": 1383,
-      "id": "41f37ffb4ece34d6320f",
-      "staged": "2026-12-28T05:28:55.773Z",
-      "downloads": [],
-      "whereToLook": "Try setting up camp on the road, then sit with your companions. Visit the guild bunks after dark.",
-      "whatsNew": [
-        "Fixed, you asked · Set up camp with LT + A or R. If you cannot camp here, the game tells you why.",
-        "Talk, study or plan tactics from your seat. Ask companions what they know about finding home.",
-        "Practice cards explain unavailable choices and skip them as you move between cards.",
-        "See how much training time remains and end a session early.",
-        "Guild visitors turn in earlier. Look for sleeping groups in the bunks at night.",
-        "Wash off road grime with water or take a hot bath. Staying dirty tires you out faster."
       ]
     },
     {

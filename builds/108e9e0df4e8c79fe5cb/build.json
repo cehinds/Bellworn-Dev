@@ -1,0 +1,164 @@
+{
+  "loader": "tri1391.loader.js",
+  "framework": "tri1391.framework.js.unityweb",
+  "wasm": "tri1391.wasm.unityweb",
+  "version": "0.1.11.121",
+  "lifetimeBuild": 1391,
+  "data": "tri1391.data.unityweb",
+  "dataBytes": 401857550,
+  "parts": [
+    "tri1391.data.unityweb.000.bin",
+    "tri1391.data.unityweb.001.bin",
+    "tri1391.data.unityweb.002.bin",
+    "tri1391.data.unityweb.003.bin",
+    "tri1391.data.unityweb.004.bin",
+    "tri1391.data.unityweb.005.bin",
+    "tri1391.data.unityweb.006.bin",
+    "tri1391.data.unityweb.007.bin",
+    "tri1391.data.unityweb.008.bin",
+    "tri1391.data.unityweb.009.bin",
+    "tri1391.data.unityweb.010.bin",
+    "tri1391.data.unityweb.011.bin",
+    "tri1391.data.unityweb.012.bin",
+    "tri1391.data.unityweb.013.bin",
+    "tri1391.data.unityweb.014.bin",
+    "tri1391.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24370190
+  ],
+  "partSha256": [
+    "5e981d14184436cb7356e788263a75ec339c67e5409ebf1fbd53f44198e5170b",
+    "8e1abc9460d8159d7c42c5581d320f9c28afb92d14bd71a1505b266c55eaae9f",
+    "bda817621e559d35bb3c9e97adcfc67ee976d6a396c3bbacce0b6777ebc2dbfb",
+    "9b06d25e9954b413b9b492fff8d8d96897a937c2ca76aee2df0356ce68e27c40",
+    "c6a18b56280d2d4f87a7615823dc61b404865c928314d2021b8c8eae3e6631a9",
+    "5bcd279d908b3e542c6b3110de8bd7cd2e5cc911f8f9b64e17ed20dae80ae8fd",
+    "0830333251faedb5dee3a38ef274ce36a75b6e7f20c68341f15bf7138c8cf6ce",
+    "2feaae7474e95837ce7b772965fb2890c058be109a5ad7c2f5ca527bcc5a58a8",
+    "4cb56517e5301a0d07738d2f0fbbdc362a0e4d7537cbf6626851f492f608d7c2",
+    "40b17d91e89024a3542428d4370e7412a436728cb5f397be3e8dbfd2f95908b5",
+    "62c294c340cbde74d8dbaa85c00d47e05314d9afedb43c2b38c2951e58e013fa",
+    "73857356b2076c7b8cafb4f1112a64e7bab335504adb03ef1739cea336fde3a0",
+    "43f070c5323b501553682e57f56700297fc300be740ced2e4c4a911fade44db9",
+    "241128a376b254a8fe4817a79719e3e97c5f43ce4c1f07a32fdd13794203fb55",
+    "56c62f6bf290d1f3dee41c968cc87f3ccef68b61e80977a800467e79836d8fd9",
+    "bc476c59f6cb226ecd89534913f2fa897a87b6f55d670019df14e282429e9071"
+  ],
+  "id": "108e9e0df4e8c79fe5cb",
+  "channel": "dev",
+  "source": "516eecd4c967b838a42924ba2799c95242685d18",
+  "branch": "chore/trial-1391",
+  "staged": "2026-12-28T20:20:35.938Z",
+  "downloads": [],
+  "whereToLook": "Check camera drag, seated previews, nearby doors, road guard fights, Journal home directions, steward sightings, and map Center.",
+  "whatsNew": [
+    "Fixed, you asked · Middle-mouse drag keeps camera heading when returning to start, and seated previews anchor cleanly to their feet.",
+    "Overlapping service doors now pick the nearer threshold, and road guards fight on clear ground with support within striking reach.",
+    "Journal keeps live home directions above long notes, and stewards guide newcomers to the home records contact and verify sightings.",
+    "Sleeping record readers stay off automatic routes; both maps keep Center reachable and respect custom arrow-key remaps."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "108e9e0df4e8c79fe5cb",
+    "rawSha256": "6c833650b679f915dc493b1474ad3f962e3bcb4671759fc772ebdabc5d0250f8",
+    "dataBytes": 401857550,
+    "parts": [
+      {
+        "sha256": "5e981d14184436cb7356e788263a75ec339c67e5409ebf1fbd53f44198e5170b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e1abc9460d8159d7c42c5581d320f9c28afb92d14bd71a1505b266c55eaae9f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bda817621e559d35bb3c9e97adcfc67ee976d6a396c3bbacce0b6777ebc2dbfb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9b06d25e9954b413b9b492fff8d8d96897a937c2ca76aee2df0356ce68e27c40",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c6a18b56280d2d4f87a7615823dc61b404865c928314d2021b8c8eae3e6631a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5bcd279d908b3e542c6b3110de8bd7cd2e5cc911f8f9b64e17ed20dae80ae8fd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0830333251faedb5dee3a38ef274ce36a75b6e7f20c68341f15bf7138c8cf6ce",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2feaae7474e95837ce7b772965fb2890c058be109a5ad7c2f5ca527bcc5a58a8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4cb56517e5301a0d07738d2f0fbbdc362a0e4d7537cbf6626851f492f608d7c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40b17d91e89024a3542428d4370e7412a436728cb5f397be3e8dbfd2f95908b5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "62c294c340cbde74d8dbaa85c00d47e05314d9afedb43c2b38c2951e58e013fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "73857356b2076c7b8cafb4f1112a64e7bab335504adb03ef1739cea336fde3a0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "43f070c5323b501553682e57f56700297fc300be740ced2e4c4a911fade44db9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "241128a376b254a8fe4817a79719e3e97c5f43ce4c1f07a32fdd13794203fb55",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "56c62f6bf290d1f3dee41c968cc87f3ccef68b61e80977a800467e79836d8fd9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc476c59f6cb226ecd89534913f2fa897a87b6f55d670019df14e282429e9071",
+        "bytes": 24370190,
+        "shared": false
+      }
+    ]
+  }
+}
