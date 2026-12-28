@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "25b4102efd2afadeea261f71851801748593a8ae",
-  "branch": "chore/trial-1392",
-  "version": "0.1.11.122",
-  "lifetimeBuild": 1392,
-  "id": "6905c46f1175dcc5c991",
-  "staged": "2026-12-28T20:45:42.337Z",
+  "source": "de97e8079803a265f474b049e8b7b25d58df5ecb",
+  "branch": "chore/trial-1393",
+  "version": "0.1.11.123",
+  "lifetimeBuild": 1393,
+  "id": "99bf212010dc87f3e72e",
+  "staged": "2026-12-28T21:38:14.020Z",
   "downloads": [],
-  "whereToLook": "Check generated inns & guild halls, remapped buttons & map panes, cleaner combat VFX, Rest labels, crowded doors, and town distances.",
+  "whereToLook": "Check class creation drafts, wall-occluded interaction targeting, crowd chatter near prompts, steward replies, and full-inn archivists.",
   "whatsNew": [
-    "Fixed, you asked · Generated inns and guild halls now use varied shared layouts, regional crews, city maps, and clean service fronts.",
-    "Remapped button hints, journal tabs, and map panes/center stay consistent; lightning and rubble VFX stay cleanly behind combat HUD.",
-    "Companions cross crowded doors smoothly both ways; town patrols recall at dusk/rain, and inter-town distances/bearings match both ways.",
-    "Road camp prompts, menus, and dialogue now use Rest consistently; bread errand markers, journal reload, and quest notices stay in sync.",
-    "Reloading inside generated service interiors or shuttered towns recovers cleanly, and opening-battle story pacing matches its tuning."
+    "Fixed, you asked · Switching classes during creation now preserves each class's draft choices instead of wiping your previous picks.",
+    "Interaction targeting now strictly respects wall and door occlusion so targets behind barriers cannot steal focus.",
+    "Crowd speech clears around active prompts, mid-walk lead reversals recover smoothly, and steward person replies stay consistent.",
+    "Full inns now keep the active records archivist reserved across multi-quest tracking, with on-screen quest captions and party HUD bounds."
   ]
 }

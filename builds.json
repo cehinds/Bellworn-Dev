@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "de97e8079803a265f474b049e8b7b25d58df5ecb",
+      "branch": "chore/trial-1393",
+      "version": "0.1.11.123",
+      "lifetimeBuild": 1393,
+      "id": "99bf212010dc87f3e72e",
+      "staged": "2026-12-28T21:38:14.020Z",
+      "downloads": [],
+      "whereToLook": "Check class creation drafts, wall-occluded interaction targeting, crowd chatter near prompts, steward replies, and full-inn archivists.",
+      "whatsNew": [
+        "Fixed, you asked · Switching classes during creation now preserves each class's draft choices instead of wiping your previous picks.",
+        "Interaction targeting now strictly respects wall and door occlusion so targets behind barriers cannot steal focus.",
+        "Crowd speech clears around active prompts, mid-walk lead reversals recover smoothly, and steward person replies stay consistent.",
+        "Full inns now keep the active records archivist reserved across multi-quest tracking, with on-screen quest captions and party HUD bounds."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "25b4102efd2afadeea261f71851801748593a8ae",
       "branch": "chore/trial-1392",
       "version": "0.1.11.122",
@@ -121,24 +138,6 @@
         "Look for a local host at the inn. Guests can seek care at inns with a clinic.",
         "The bread errand gives clearer directions if you visit the stops out of order.",
         "Back returns you to an available offer. Arrival dialogue waits while you give orders."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
-      "branch": "chore/trial-1385",
-      "version": "0.1.11.115",
-      "lifetimeBuild": 1385,
-      "id": "bd3ecab48711e4dea0a5",
-      "staged": "2026-12-28T09:18:12.644Z",
-      "downloads": [],
-      "whereToLook": "Start a new journey, visit the guild and ask the steward about someone. Open the map and follow a quest.",
-      "whatsNew": [
-        "Fixed, you asked · Face someone nearby to interact. Turn the camera without changing your target.",
-        "Tap View to open the map. Look for People, Places and Journal, then switch to the local view.",
-        "Choose your appearance, background and name before you set out.",
-        "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
-        "Ask your leader to show the way. Check the distance to the next town at the gate."
       ]
     },
     {
