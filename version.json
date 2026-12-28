@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "4ce0fdbc841dda666dc3c0e056ba64f2dcac37d5",
-  "branch": "chore/trial-1387",
-  "version": "0.1.11.117",
-  "lifetimeBuild": 1387,
-  "id": "946c32db4689ebc48115",
-  "staged": "2026-12-28T16:17:04.945Z",
+  "source": "509a75f9f25b47b9e5d11c102a2c17ef51c0d846",
+  "branch": "chore/trial-1388",
+  "version": "0.1.11.118",
+  "lifetimeBuild": 1388,
+  "id": "7ab2c576d1125f47de82",
+  "staged": "2026-12-28T18:00:18.652Z",
   "downloads": [],
-  "whereToLook": "Check creation tabs, ask the steward about a companion, visit an inn, and try Sneak under Hero Actions at the bread cart.",
+  "whereToLook": "Check View tap/hold, the left Journal pane, multi-quest priorities, character creation steps, and the revamped opening quest.",
   "whatsNew": [
-    "Fixed, you asked · Clearer character creation steps, naming and appearance previews.",
-    "The steward can now locate party companions, and guides show clearer names and bread-cart hints.",
-    "Sneaking instructions now point directly to Sneak under Hero Actions, with clearer ambush and trail prompts.",
-    "Session recaps, inn services, map panes and town quest lists stay aligned after travel and loading.",
-    "Healers no longer guess the distance to an unfamiliar homeland during the opening."
+    "Fixed, you asked · Tap View opens the 4-card menu, hold View opens the map; View icon now sits beside the 4-diamond HUD button.",
+    "Map now separates Journal on the left from Places/People on the right, with Skyrim-style controller cursor and numbered multi-quest paths.",
+    "Unified +-50 deg interaction targeting and silhouettes, direct quest markers, modal-only active updates, and Skyrim collision facing.",
+    "Revamped opening/bread/bell quest pacing, refusable supper sitting, explicit party departure dialog, and proactive party leaders.",
+    "NPC pathing now weights paved paths and main roads with wider obstacle detours, combat has fewer foes, and Mage spells match creation."
   ]
 }

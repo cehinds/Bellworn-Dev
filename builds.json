@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "509a75f9f25b47b9e5d11c102a2c17ef51c0d846",
+      "branch": "chore/trial-1388",
+      "version": "0.1.11.118",
+      "lifetimeBuild": 1388,
+      "id": "7ab2c576d1125f47de82",
+      "staged": "2026-12-28T18:00:18.652Z",
+      "downloads": [],
+      "whereToLook": "Check View tap/hold, the left Journal pane, multi-quest priorities, character creation steps, and the revamped opening quest.",
+      "whatsNew": [
+        "Fixed, you asked · Tap View opens the 4-card menu, hold View opens the map; View icon now sits beside the 4-diamond HUD button.",
+        "Map now separates Journal on the left from Places/People on the right, with Skyrim-style controller cursor and numbered multi-quest paths.",
+        "Unified +-50 deg interaction targeting and silhouettes, direct quest markers, modal-only active updates, and Skyrim collision facing.",
+        "Revamped opening/bread/bell quest pacing, refusable supper sitting, explicit party departure dialog, and proactive party leaders.",
+        "NPC pathing now weights paved paths and main roads with wider obstacle detours, combat has fewer foes, and Mage spells match creation."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "4ce0fdbc841dda666dc3c0e056ba64f2dcac37d5",
       "branch": "chore/trial-1387",
       "version": "0.1.11.117",
@@ -122,23 +140,6 @@
         "The game checks the files before saving the ZIP. If a download fails, choose Retry ZIP.",
         "At a tavern, Buy drinks for the table tells you who gets a drink before you spend your gold.",
         "Please try · Download a copy, extract it and open Play.cmd on Windows."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "97766bff05185e84ca7dcfafe4ead46d71cf2b21",
-      "branch": "chore/trial-1380",
-      "version": "0.1.11.110",
-      "lifetimeBuild": 1380,
-      "id": "0fc93a981bcdab4fdcdb",
-      "staged": "2026-12-28T00:58:48.652Z",
-      "downloads": [],
-      "whereToLook": "At a company table, choose Recommend someone. Pick a local adventurer you’ve met and hear the captain’s answer.",
-      "whatsNew": [
-        "New · A captain can take your recommendation or turn it down. Each company has its own needs and room for recruits.",
-        "Your choice · If the captain agrees, put the recruit on the roll or choose Let me think about it to go back.",
-        "New · A recruit joins the company in reserve. Your travelling party stays together.",
-        "Please try · Back out of a yes, ask again, then confirm. Reload your journey and check the company roll."
       ]
     },
     {
