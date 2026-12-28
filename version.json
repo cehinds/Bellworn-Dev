@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "578ae55361b2f332e24d77ea1e6c62a4783d3893",
-  "branch": "chore/trial-1384",
-  "version": "0.1.11.114",
-  "lifetimeBuild": 1384,
-  "id": "d98e783e7d82bede8ebb",
-  "staged": "2026-12-28T07:23:33.952Z",
+  "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
+  "branch": "chore/trial-1385",
+  "version": "0.1.11.115",
+  "lifetimeBuild": 1385,
+  "id": "bd3ecab48711e4dea0a5",
+  "staged": "2026-12-28T09:18:12.644Z",
   "downloads": [],
-  "whereToLook": "Pick a quest in the Journal and try Show on map. Check the People pane for recent sightings.",
+  "whereToLook": "Start a new journey, visit the guild and ask the steward about someone. Open the map and follow a quest.",
   "whatsNew": [
-    "Fixed, you asked · Tap View for Hero, Items, Journal and Map. Hold View to open the full map.",
-    "Open the Bestiary from Hero. Read your Journal alongside the map.",
-    "Follow a quest to keep its marker on both maps when its destination is known.",
-    "Look for former companions in town. A sighting shows a rough area and the time someone last saw them.",
-    "Ask townsfolk about a missing companion for a fresher lead."
+    "Fixed, you asked · Face someone nearby to interact. Turn the camera without changing your target.",
+    "Tap View to open the map. Look for People, Places and Journal, then switch to the local view.",
+    "Choose your appearance, background and name before you set out.",
+    "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
+    "Ask your leader to show the way. Check the distance to the next town at the gate."
   ]
 }

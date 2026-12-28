@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
+      "branch": "chore/trial-1385",
+      "version": "0.1.11.115",
+      "lifetimeBuild": 1385,
+      "id": "bd3ecab48711e4dea0a5",
+      "staged": "2026-12-28T09:18:12.644Z",
+      "downloads": [],
+      "whereToLook": "Start a new journey, visit the guild and ask the steward about someone. Open the map and follow a quest.",
+      "whatsNew": [
+        "Fixed, you asked · Face someone nearby to interact. Turn the camera without changing your target.",
+        "Tap View to open the map. Look for People, Places and Journal, then switch to the local view.",
+        "Choose your appearance, background and name before you set out.",
+        "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
+        "Ask your leader to show the way. Check the distance to the next town at the gate."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "578ae55361b2f332e24d77ea1e6c62a4783d3893",
       "branch": "chore/trial-1384",
       "version": "0.1.11.114",
@@ -123,25 +141,6 @@
         "Also · Older saves, town news, a new story step and a correction to handwritten manual sales.",
         "Please try · Compare two crews, open a chest with a controller and ask a reserve to join.",
         "Your choice · Places in the line stays off for a clearer field. Turn it on in Dev combat to see possible moves."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "016c3b51df4738e20a085d136d652587f3cc31c1",
-      "branch": "chore/trial-1376",
-      "version": "0.1.11.106",
-      "lifetimeBuild": 1376,
-      "id": "46fcb1ebdb03b3384b13",
-      "staged": "2026-12-27T18:55:48.713Z",
-      "downloads": [],
-      "whereToLook": "Talk to a companion to disband the party or train. Open Dev tools with F6 to download this build.",
-      "whatsNew": [
-        "New, you asked · Download current build in Dev tools. Extract the ZIP and open Play.cmd on Windows.",
-        "Fixed, you asked · Disband current party with any travelling companion. You keep your membership and quest.",
-        "Fixed · Long lists of replies scroll beside the speaker. The conversation keeps its height.",
-        "Fixed · Practise where you stand. Companions line up for a drill and help you earn a party bonus.",
-        "Please try · Take one friend along, scroll the inn’s replies, then drill a skill or spar.",
-        "Known limit · Offline play has separate saves. Use the same browser and local address to keep them."
       ]
     },
     {

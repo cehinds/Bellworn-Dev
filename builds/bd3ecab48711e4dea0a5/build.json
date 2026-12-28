@@ -1,0 +1,165 @@
+{
+  "loader": "tri1385.loader.js",
+  "framework": "tri1385.framework.js.unityweb",
+  "wasm": "tri1385.wasm.unityweb",
+  "version": "0.1.11.115",
+  "lifetimeBuild": 1385,
+  "data": "tri1385.data.unityweb",
+  "dataBytes": 401834340,
+  "parts": [
+    "tri1385.data.unityweb.000.bin",
+    "tri1385.data.unityweb.001.bin",
+    "tri1385.data.unityweb.002.bin",
+    "tri1385.data.unityweb.003.bin",
+    "tri1385.data.unityweb.004.bin",
+    "tri1385.data.unityweb.005.bin",
+    "tri1385.data.unityweb.006.bin",
+    "tri1385.data.unityweb.007.bin",
+    "tri1385.data.unityweb.008.bin",
+    "tri1385.data.unityweb.009.bin",
+    "tri1385.data.unityweb.010.bin",
+    "tri1385.data.unityweb.011.bin",
+    "tri1385.data.unityweb.012.bin",
+    "tri1385.data.unityweb.013.bin",
+    "tri1385.data.unityweb.014.bin",
+    "tri1385.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24346980
+  ],
+  "partSha256": [
+    "7029d1fa78742286b685e536c80a0b27378e8f2ad11dca46c124244e52a772e2",
+    "03c4245723eaf54f045a3ef01599df42abd73aba1c9301c45d64aa4be4428e79",
+    "cb1d049deb059762d677e94a8398527d1a0cf71b9025a15aeb0339ae40989d5d",
+    "94d8ce8cc936bda9e6c80aa48ed5385512562fbb344b4f2bddbab682bbd75a36",
+    "77eea6ccb073a3fc7b09731dd4139028391ff5a204f29d84e398c07ad1de6dd8",
+    "a90f692f0c508ff5da86c3f59601631bad15ed59a690faac65fdf05818404bc1",
+    "4c2dbab01823e334e8090403c097e9b5df23f022f873cb7ee56e0e0cda0b8c59",
+    "51fd1f09d03e9301cf723f3e7cea24fcdffde1a48be4fb566fd007e0d908efa4",
+    "975e9bd815fc7474f7a3c09b1f3a2caa7d46b833135b2647a9781be87f2bba86",
+    "45ad06c63ec0d386d36ba9629d1bb6e847255bd3b40bdf23d120b21ee285c489",
+    "8d4654779ef4980dd3a5d437d27d76a448ba8d9d57f126a6a29c1c90ef2ca13d",
+    "c1f88823f3d8c3095c0cc20a42e602a663e9fbf8cc0b469e9f81b44f5a7e39c9",
+    "9bd5d7c8636097faa341e5b70294811394b14d9ac97224eba5ae67881c09f419",
+    "874d34b9cedf1ec96709d45444f9a939bb099b88601d62544969b5761a75d783",
+    "fcf820ed67c8745ae143406eba31280697db272c58b5a794915bc0c79d841fb9",
+    "d46b26fb8c4f2e363246976f4d60837e4be7dbae9928514bc6510bb4e3c24964"
+  ],
+  "id": "bd3ecab48711e4dea0a5",
+  "channel": "dev",
+  "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
+  "branch": "chore/trial-1385",
+  "staged": "2026-12-28T09:18:12.644Z",
+  "downloads": [],
+  "whereToLook": "Start a new journey, visit the guild and ask the steward about someone. Open the map and follow a quest.",
+  "whatsNew": [
+    "Fixed, you asked · Face someone nearby to interact. Turn the camera without changing your target.",
+    "Tap View to open the map. Look for People, Places and Journal, then switch to the local view.",
+    "Choose your appearance, background and name before you set out.",
+    "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
+    "Ask your leader to show the way. Check the distance to the next town at the gate."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "bd3ecab48711e4dea0a5",
+    "rawSha256": "da92c432d882fcf06eddd517a91d5de803bf10120e4b04bb2d04407f5127df36",
+    "dataBytes": 401834340,
+    "parts": [
+      {
+        "sha256": "7029d1fa78742286b685e536c80a0b27378e8f2ad11dca46c124244e52a772e2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "03c4245723eaf54f045a3ef01599df42abd73aba1c9301c45d64aa4be4428e79",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cb1d049deb059762d677e94a8398527d1a0cf71b9025a15aeb0339ae40989d5d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "94d8ce8cc936bda9e6c80aa48ed5385512562fbb344b4f2bddbab682bbd75a36",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "77eea6ccb073a3fc7b09731dd4139028391ff5a204f29d84e398c07ad1de6dd8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a90f692f0c508ff5da86c3f59601631bad15ed59a690faac65fdf05818404bc1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4c2dbab01823e334e8090403c097e9b5df23f022f873cb7ee56e0e0cda0b8c59",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "51fd1f09d03e9301cf723f3e7cea24fcdffde1a48be4fb566fd007e0d908efa4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "975e9bd815fc7474f7a3c09b1f3a2caa7d46b833135b2647a9781be87f2bba86",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "45ad06c63ec0d386d36ba9629d1bb6e847255bd3b40bdf23d120b21ee285c489",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8d4654779ef4980dd3a5d437d27d76a448ba8d9d57f126a6a29c1c90ef2ca13d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c1f88823f3d8c3095c0cc20a42e602a663e9fbf8cc0b469e9f81b44f5a7e39c9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9bd5d7c8636097faa341e5b70294811394b14d9ac97224eba5ae67881c09f419",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "874d34b9cedf1ec96709d45444f9a939bb099b88601d62544969b5761a75d783",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fcf820ed67c8745ae143406eba31280697db272c58b5a794915bc0c79d841fb9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d46b26fb8c4f2e363246976f4d60837e4be7dbae9928514bc6510bb4e3c24964",
+        "bytes": 24346980,
+        "shared": false
+      }
+    ]
+  }
+}
