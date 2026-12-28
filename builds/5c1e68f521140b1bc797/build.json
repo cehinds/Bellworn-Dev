@@ -1,0 +1,165 @@
+{
+  "loader": "tri1389.loader.js",
+  "framework": "tri1389.framework.js.unityweb",
+  "wasm": "tri1389.wasm.unityweb",
+  "version": "0.1.11.119",
+  "lifetimeBuild": 1389,
+  "data": "tri1389.data.unityweb",
+  "dataBytes": 401843692,
+  "parts": [
+    "tri1389.data.unityweb.000.bin",
+    "tri1389.data.unityweb.001.bin",
+    "tri1389.data.unityweb.002.bin",
+    "tri1389.data.unityweb.003.bin",
+    "tri1389.data.unityweb.004.bin",
+    "tri1389.data.unityweb.005.bin",
+    "tri1389.data.unityweb.006.bin",
+    "tri1389.data.unityweb.007.bin",
+    "tri1389.data.unityweb.008.bin",
+    "tri1389.data.unityweb.009.bin",
+    "tri1389.data.unityweb.010.bin",
+    "tri1389.data.unityweb.011.bin",
+    "tri1389.data.unityweb.012.bin",
+    "tri1389.data.unityweb.013.bin",
+    "tri1389.data.unityweb.014.bin",
+    "tri1389.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24356332
+  ],
+  "partSha256": [
+    "0871f8c995c242899fe69aee06126bb1ce4351a933683516a4c81a3d6360448f",
+    "1bbf9ed2b99b8ca40ddf0a3e54c11445c7924a40fb1b51efc48c5ad42628cef6",
+    "788220ae0d7dea532ce75341a9f870b1433791b7e1340dfb3a8c7308d7a96d55",
+    "1277ca8768bd3cfea7e433b75aeb0d0418125d6c9200f9fadcbbc1ae4501dd51",
+    "bf63a85a60a3e1988fc6ad8ff7872808ffb79ed9207ddd60809f604139d82417",
+    "0ba1b1d4c734bdba28071c394dd4a0310385690abc8d3b3ad8d3511b9ec8ca1a",
+    "321174b37010444dd9fced238dfbdc047a2e6ecc2559a71edf32f101ad0b6856",
+    "d920470c0955b470054aabafda9ed7a76ab5fa1fc7c8d123373bb0253ed87b05",
+    "3ee7158d0957c8110c7080869bcbf989f02a9a07ec0695c71141dcc5459a43b4",
+    "d430cd97389e528c629f9920e48a796af9da3239eb3efab5df6844a9260e1638",
+    "428b24f8fd4d31f50eaa36183fd7820c3e7958208b2cd5a5ccce8608007f27ea",
+    "dc43830d089c955f67da96d727c0540b0fb7f20d0a0d2696797e9fdc4a20dc7b",
+    "bb1292c3d917193275617ca761f4c574ffd9af1fe71829ac55d7a18b2756d7bc",
+    "842e43e52de96a375bd9d077e953902955295214ddf30bd79ff195958a9590eb",
+    "6933460e5e496a4273754037f3ead890127f0a7bc46ecb29cc7d51055c376624",
+    "ef63961fbc27afef224fde8fb0e51508539865f8f9582b808a8d86a865276f77"
+  ],
+  "id": "5c1e68f521140b1bc797",
+  "channel": "dev",
+  "source": "87562d7f32dde2bc4f93b6e31dba2017947f01e3",
+  "branch": "chore/trial-1389",
+  "staged": "2026-12-28T19:13:31.077Z",
+  "downloads": [],
+  "whereToLook": "Check creation UI, opening battle gear & spells, hospital wake/escort, road-centered NPC pathing, and quest/gate dialogs.",
+  "whatsNew": [
+    "Fixed, you asked · Open-gate NPC leading & cross-border quest markers, plus road-centered NavMesh2D street & party pathing.",
+    "Creation UI adds bordered Customize Class button, single green Confirm highlight, left-side Step 4 Name box, and opening-battle loadouts.",
+    "Hospital morning lets you get up immediately, tracks exact healer debt, and adds a physical visitor who walks you to the guild hall.",
+    "Guild steward now requires party registration before your first quest, and your first party leader offers to stay as main companion.",
+    "Wolf sneak, quiet ground, and town-gate guard encounters now use interactive dialog boxes with choices instead of overworld comments."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5c1e68f521140b1bc797",
+    "rawSha256": "7b677a16cdb071acc210bf944150e9970f0cbddcb291d1e5b0b7ff4ad9fd3260",
+    "dataBytes": 401843692,
+    "parts": [
+      {
+        "sha256": "0871f8c995c242899fe69aee06126bb1ce4351a933683516a4c81a3d6360448f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1bbf9ed2b99b8ca40ddf0a3e54c11445c7924a40fb1b51efc48c5ad42628cef6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "788220ae0d7dea532ce75341a9f870b1433791b7e1340dfb3a8c7308d7a96d55",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1277ca8768bd3cfea7e433b75aeb0d0418125d6c9200f9fadcbbc1ae4501dd51",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bf63a85a60a3e1988fc6ad8ff7872808ffb79ed9207ddd60809f604139d82417",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0ba1b1d4c734bdba28071c394dd4a0310385690abc8d3b3ad8d3511b9ec8ca1a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "321174b37010444dd9fced238dfbdc047a2e6ecc2559a71edf32f101ad0b6856",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d920470c0955b470054aabafda9ed7a76ab5fa1fc7c8d123373bb0253ed87b05",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3ee7158d0957c8110c7080869bcbf989f02a9a07ec0695c71141dcc5459a43b4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d430cd97389e528c629f9920e48a796af9da3239eb3efab5df6844a9260e1638",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "428b24f8fd4d31f50eaa36183fd7820c3e7958208b2cd5a5ccce8608007f27ea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dc43830d089c955f67da96d727c0540b0fb7f20d0a0d2696797e9fdc4a20dc7b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bb1292c3d917193275617ca761f4c574ffd9af1fe71829ac55d7a18b2756d7bc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "842e43e52de96a375bd9d077e953902955295214ddf30bd79ff195958a9590eb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6933460e5e496a4273754037f3ead890127f0a7bc46ecb29cc7d51055c376624",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ef63961fbc27afef224fde8fb0e51508539865f8f9582b808a8d86a865276f77",
+        "bytes": 24356332,
+        "shared": false
+      }
+    ]
+  }
+}

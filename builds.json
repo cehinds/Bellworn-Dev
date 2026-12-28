@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "87562d7f32dde2bc4f93b6e31dba2017947f01e3",
+      "branch": "chore/trial-1389",
+      "version": "0.1.11.119",
+      "lifetimeBuild": 1389,
+      "id": "5c1e68f521140b1bc797",
+      "staged": "2026-12-28T19:13:31.077Z",
+      "downloads": [],
+      "whereToLook": "Check creation UI, opening battle gear & spells, hospital wake/escort, road-centered NPC pathing, and quest/gate dialogs.",
+      "whatsNew": [
+        "Fixed, you asked · Open-gate NPC leading & cross-border quest markers, plus road-centered NavMesh2D street & party pathing.",
+        "Creation UI adds bordered Customize Class button, single green Confirm highlight, left-side Step 4 Name box, and opening-battle loadouts.",
+        "Hospital morning lets you get up immediately, tracks exact healer debt, and adds a physical visitor who walks you to the guild hall.",
+        "Guild steward now requires party registration before your first quest, and your first party leader offers to stay as main companion.",
+        "Wolf sneak, quiet ground, and town-gate guard encounters now use interactive dialog boxes with choices instead of overworld comments."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "509a75f9f25b47b9e5d11c102a2c17ef51c0d846",
       "branch": "chore/trial-1388",
       "version": "0.1.11.118",
@@ -123,23 +141,6 @@
         "Fixed, you asked · Short beards follow the cheeks and chin on the new faces.",
         "Cropped hair now sits above the skin at the temples.",
         "Please try · Turn your hero to check both sides, then compare another face with the same hair and beard."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ac67918361bfb1ba1c33b671faa5bcf2b9002c96",
-      "branch": "chore/trial-1381",
-      "version": "0.1.11.111",
-      "lifetimeBuild": 1381,
-      "id": "847e9dfe6ba3cc19f00e",
-      "staged": "2026-12-28T02:51:42.373Z",
-      "downloads": [],
-      "whereToLook": "Open Settings from the title screen and choose Download build. In a journey, press F6.",
-      "whatsNew": [
-        "New · Download build makes an offline ZIP of the version you’re playing.",
-        "The game checks the files before saving the ZIP. If a download fails, choose Retry ZIP.",
-        "At a tavern, Buy drinks for the table tells you who gets a drink before you spend your gold.",
-        "Please try · Download a copy, extract it and open Play.cmd on Windows."
       ]
     },
     {
