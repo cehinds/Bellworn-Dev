@@ -1,0 +1,165 @@
+{
+  "loader": "tri1384.loader.js",
+  "framework": "tri1384.framework.js.unityweb",
+  "wasm": "tri1384.wasm.unityweb",
+  "version": "0.1.11.114",
+  "lifetimeBuild": 1384,
+  "data": "tri1384.data.unityweb",
+  "dataBytes": 401832820,
+  "parts": [
+    "tri1384.data.unityweb.000.bin",
+    "tri1384.data.unityweb.001.bin",
+    "tri1384.data.unityweb.002.bin",
+    "tri1384.data.unityweb.003.bin",
+    "tri1384.data.unityweb.004.bin",
+    "tri1384.data.unityweb.005.bin",
+    "tri1384.data.unityweb.006.bin",
+    "tri1384.data.unityweb.007.bin",
+    "tri1384.data.unityweb.008.bin",
+    "tri1384.data.unityweb.009.bin",
+    "tri1384.data.unityweb.010.bin",
+    "tri1384.data.unityweb.011.bin",
+    "tri1384.data.unityweb.012.bin",
+    "tri1384.data.unityweb.013.bin",
+    "tri1384.data.unityweb.014.bin",
+    "tri1384.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24345460
+  ],
+  "partSha256": [
+    "d46edfcdc4b5232709726cc13bb6e0b2f3761539d34b0570cb01329e5be987e4",
+    "7aceb958a014d6571f5594e5f617782e05444388b4ee9427618ee05cbd1ca775",
+    "9046838f2ae2cabdb05be6c28749f454f2282c8baa1327a201aadfbdd76160ea",
+    "b413354ff80a2f83be842bd17cc600f9437dbee79474964f867ab0a04ad4b99f",
+    "55b0a96c7c4660215d8fb587437181bd65320609adb1e23b45c23576a2cd6c23",
+    "6268022afac5d435860b937d173c377ab4c918e4ef6a2d345336301242b643af",
+    "1836fd89b6dc6cc39f660de41e98c61c414b03bae7e04b717edb1711d9f6f21f",
+    "4881f59464324a2dbf8eb3653fbe3d07caaab1c9c200c7671055f96fb7fdf473",
+    "dab82ef3b6d75f8bab60244bd28fa3663a8007fc0a9325d54ae44553eeeba969",
+    "c227c5085e3112e02940d243bfa17ba82cdd04b94af61bd7e35807e1c4ebd289",
+    "37482ea49eb2ed1d9585e1e6386567697e60c0abc9a0adb9d85b56458505be04",
+    "6f77702d36d7d665fcbf66dccb74e1ba8ac76c12e31e51f897bcfa65905f9bbc",
+    "e7360baeb368c148cdf9796155f46127a240613df516607c32c8e4840b219166",
+    "4464ee1cadce45de0367dd2e1a3985e5bf589bbfdd58ff03f78e5807b0a1ba71",
+    "1f80f393c007c5f52c2dcc5094e5062dabaabf4d5de93dc89439b6b38adc1a39",
+    "774ffdfc2bf6c0f2b8e8a37a5253ba43816f430bc5ca204ab0e9c8f349828a4a"
+  ],
+  "id": "d98e783e7d82bede8ebb",
+  "channel": "dev",
+  "source": "578ae55361b2f332e24d77ea1e6c62a4783d3893",
+  "branch": "chore/trial-1384",
+  "staged": "2026-12-28T07:23:33.952Z",
+  "downloads": [],
+  "whereToLook": "Pick a quest in the Journal and try Show on map. Check the People pane for recent sightings.",
+  "whatsNew": [
+    "Fixed, you asked · Tap View for Hero, Items, Journal and Map. Hold View to open the full map.",
+    "Open the Bestiary from Hero. Read your Journal alongside the map.",
+    "Follow a quest to keep its marker on both maps when its destination is known.",
+    "Look for former companions in town. A sighting shows a rough area and the time someone last saw them.",
+    "Ask townsfolk about a missing companion for a fresher lead."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d98e783e7d82bede8ebb",
+    "rawSha256": "8ce46995b4b9a3f4729ba1f25be13fa6db8d0db4024c04f638358c48bfd0e099",
+    "dataBytes": 401832820,
+    "parts": [
+      {
+        "sha256": "d46edfcdc4b5232709726cc13bb6e0b2f3761539d34b0570cb01329e5be987e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7aceb958a014d6571f5594e5f617782e05444388b4ee9427618ee05cbd1ca775",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9046838f2ae2cabdb05be6c28749f454f2282c8baa1327a201aadfbdd76160ea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b413354ff80a2f83be842bd17cc600f9437dbee79474964f867ab0a04ad4b99f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "55b0a96c7c4660215d8fb587437181bd65320609adb1e23b45c23576a2cd6c23",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6268022afac5d435860b937d173c377ab4c918e4ef6a2d345336301242b643af",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1836fd89b6dc6cc39f660de41e98c61c414b03bae7e04b717edb1711d9f6f21f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4881f59464324a2dbf8eb3653fbe3d07caaab1c9c200c7671055f96fb7fdf473",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dab82ef3b6d75f8bab60244bd28fa3663a8007fc0a9325d54ae44553eeeba969",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c227c5085e3112e02940d243bfa17ba82cdd04b94af61bd7e35807e1c4ebd289",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "37482ea49eb2ed1d9585e1e6386567697e60c0abc9a0adb9d85b56458505be04",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6f77702d36d7d665fcbf66dccb74e1ba8ac76c12e31e51f897bcfa65905f9bbc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e7360baeb368c148cdf9796155f46127a240613df516607c32c8e4840b219166",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4464ee1cadce45de0367dd2e1a3985e5bf589bbfdd58ff03f78e5807b0a1ba71",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1f80f393c007c5f52c2dcc5094e5062dabaabf4d5de93dc89439b6b38adc1a39",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "774ffdfc2bf6c0f2b8e8a37a5253ba43816f430bc5ca204ab0e9c8f349828a4a",
+        "bytes": 24345460,
+        "shared": false
+      }
+    ]
+  }
+}

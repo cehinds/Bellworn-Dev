@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "578ae55361b2f332e24d77ea1e6c62a4783d3893",
+      "branch": "chore/trial-1384",
+      "version": "0.1.11.114",
+      "lifetimeBuild": 1384,
+      "id": "d98e783e7d82bede8ebb",
+      "staged": "2026-12-28T07:23:33.952Z",
+      "downloads": [],
+      "whereToLook": "Pick a quest in the Journal and try Show on map. Check the People pane for recent sightings.",
+      "whatsNew": [
+        "Fixed, you asked · Tap View for Hero, Items, Journal and Map. Hold View to open the full map.",
+        "Open the Bestiary from Hero. Read your Journal alongside the map.",
+        "Follow a quest to keep its marker on both maps when its destination is known.",
+        "Look for former companions in town. A sighting shows a rough area and the time someone last saw them.",
+        "Ask townsfolk about a missing companion for a fresher lead."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "6cc7e6c42e09fe4efc4cbbaae7b345b1429331e8",
       "branch": "chore/trial-1383",
       "version": "0.1.11.113",
@@ -124,25 +142,6 @@
         "Fixed · Practise where you stand. Companions line up for a drill and help you earn a party bonus.",
         "Please try · Take one friend along, scroll the inn’s replies, then drill a skill or spar.",
         "Known limit · Offline play has separate saves. Use the same browser and local address to keep them."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "46d129f0c39d307ffab403d3b8208c3fbb31c4c2",
-      "branch": "chore/trial-1375",
-      "version": "0.1.11.105",
-      "lifetimeBuild": 1375,
-      "id": "5dda8da5a67227e5df62",
-      "staged": "2026-12-27T18:23:46.328Z",
-      "downloads": [],
-      "whereToLook": "Travel alone before meeting the captain, leave a shared survey, then check who stays after payday.",
-      "whatsNew": [
-        "Changed · Travel solo keeps your booking. Meet the captain later and choose who comes along.",
-        "Fixed, you asked · Leaving a shared request can cost affinity. Leaving after the work is done is free.",
-        "Fixed · Keep all three chosen companions after pay, even with the captain at home. Splitting up offers eligible partners.",
-        "Please try · Take a survey together, leave and rejoin, then collect pay with three friends.",
-        "Your choice · Places in the line stays off for a clearer field. Switch it on in Dev combat to see where you can move.",
-        "Known limit · Existing requests without a record of who accepted the job keep their old departure rules."
       ]
     },
     {
