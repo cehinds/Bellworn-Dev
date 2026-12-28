@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "4dcbd6b0ec386fa5b5dd440a8665a7404b9f3c1a",
+      "branch": "chore/trial-1386",
+      "version": "0.1.11.116",
+      "lifetimeBuild": 1386,
+      "id": "070141e299e0448e33d0",
+      "staged": "2026-12-28T14:40:51.118Z",
+      "downloads": [],
+      "whereToLook": "Try zooming the map, visit a roadside inn and ask for care. Check the bread errand in your Journal.",
+      "whatsNew": [
+        "Fixed, you asked · Starting over in character creation clears the name you typed.",
+        "Map zoom now follows the trigger press that started it. Preview controls keep their own button presses.",
+        "Look for a local host at the inn. Guests can seek care at inns with a clinic.",
+        "The bread errand gives clearer directions if you visit the stops out of order.",
+        "Back returns you to an available offer. Arrival dialogue waits while you give orders."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
       "branch": "chore/trial-1385",
       "version": "0.1.11.115",
@@ -122,25 +140,6 @@
         "Fixed · Disband party is visible in Company. You keep your reserves.",
         "Please try · Talk to someone other than the leader. Then open Company, choose Part ways and cancel.",
         "Your choice · Turn on Places in the line in Dev combat to see possible moves in your next fight. It starts off."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "188a205f3a1e5827675041d3962b88e574785ff7",
-      "branch": "chore/trial-1378",
-      "version": "0.1.11.108",
-      "lifetimeBuild": 1378,
-      "id": "e002aa425c5393fc942d",
-      "staged": "2026-12-27T21:50:44.650Z",
-      "downloads": [],
-      "whereToLook": "Open Company to see who travels, who waits and why. Let your leader report at the guild desk.",
-      "whatsNew": [
-        "New · Ask one companion to travel or stay behind. Leave the party and rejoin without losing membership.",
-        "Changed · Your leader can report a finished job. Join them at the guild counter to ask for a turn.",
-        "Fixed, you asked · New journeys vary the first crew. Room actions now sit beside your inventory.",
-        "Also · Older saves, town news, a new story step and a correction to handwritten manual sales.",
-        "Please try · Compare two crews, open a chest with a controller and ask a reserve to join.",
-        "Your choice · Places in the line stays off for a clearer field. Turn it on in Dev combat to see possible moves."
       ]
     },
     {

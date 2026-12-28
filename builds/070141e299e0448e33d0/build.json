@@ -1,0 +1,165 @@
+{
+  "loader": "tri1386.loader.js",
+  "framework": "tri1386.framework.js.unityweb",
+  "wasm": "tri1386.wasm.unityweb",
+  "version": "0.1.11.116",
+  "lifetimeBuild": 1386,
+  "data": "tri1386.data.unityweb",
+  "dataBytes": 401840434,
+  "parts": [
+    "tri1386.data.unityweb.000.bin",
+    "tri1386.data.unityweb.001.bin",
+    "tri1386.data.unityweb.002.bin",
+    "tri1386.data.unityweb.003.bin",
+    "tri1386.data.unityweb.004.bin",
+    "tri1386.data.unityweb.005.bin",
+    "tri1386.data.unityweb.006.bin",
+    "tri1386.data.unityweb.007.bin",
+    "tri1386.data.unityweb.008.bin",
+    "tri1386.data.unityweb.009.bin",
+    "tri1386.data.unityweb.010.bin",
+    "tri1386.data.unityweb.011.bin",
+    "tri1386.data.unityweb.012.bin",
+    "tri1386.data.unityweb.013.bin",
+    "tri1386.data.unityweb.014.bin",
+    "tri1386.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24353074
+  ],
+  "partSha256": [
+    "5dee1c52ac27c0487679849de81a8728c38da95b10007a630cdbe773270ebaf8",
+    "1f97e27175bc1496e836dd75e8e45c25216f0d90f4c35d092dc2e35ee6c00e88",
+    "61c04a17d2f3207f3d900c127c6e9cb7ca8e08a3011329f2d4f390cad100b5f8",
+    "ecae827ff8c0105978a982b3b840c7da5e2f51ba50242a08f89ac0d013c445d7",
+    "817dd2a8687c8b2fc8bc986c69b0af6dcd38570b6d806da613b33407e484eb19",
+    "80a11435a6ffa3430c68129ebc3126901600c74653cdb62e8372197a2ca9be10",
+    "548590243b38c7a10ecb3c16a4b9e48d2100bd73ecca59f884318aa86a55cc26",
+    "3809070463cde6248410fed2332f6cfc49e84bcca1ff13a91292afd7ebd9093d",
+    "6da3b42985a104c0d4444e3c5eaed8c78c06bfabcb208fbfd10c409d9763cedf",
+    "156f1752309dbf4a2a49cce597d626c8f526f7b3b3f91ced5a93c659d61f36e5",
+    "7937d3d356dc7704834a4178824dde91906f5e87a30654f37ff1c109b3955be1",
+    "75041b15d921760df01b125fc5542f661c12291b3f5cd15a7b4c64f2bbc84719",
+    "e1d580c5127c913a41212ef9a5b7cde4a3025289fe5636888871c31cd3372d10",
+    "73a2a85b44dfddaa54e51f5d587a323eeb7450a95231603268219cc528043483",
+    "aedac579e5e5bd90c183d26a515e352297b861d62f0e1b4e44e9ccce52fbb143",
+    "0a46685094297c252a634e2fa5c6d43c4fe596b24f5858e4b51c7d2fa840f304"
+  ],
+  "id": "070141e299e0448e33d0",
+  "channel": "dev",
+  "source": "4dcbd6b0ec386fa5b5dd440a8665a7404b9f3c1a",
+  "branch": "chore/trial-1386",
+  "staged": "2026-12-28T14:40:51.118Z",
+  "downloads": [],
+  "whereToLook": "Try zooming the map, visit a roadside inn and ask for care. Check the bread errand in your Journal.",
+  "whatsNew": [
+    "Fixed, you asked · Starting over in character creation clears the name you typed.",
+    "Map zoom now follows the trigger press that started it. Preview controls keep their own button presses.",
+    "Look for a local host at the inn. Guests can seek care at inns with a clinic.",
+    "The bread errand gives clearer directions if you visit the stops out of order.",
+    "Back returns you to an available offer. Arrival dialogue waits while you give orders."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "070141e299e0448e33d0",
+    "rawSha256": "8936bbfba1e6fe6b4d541c51cedd06613ad515f2cd4e7b198336bdf4ce0f7b78",
+    "dataBytes": 401840434,
+    "parts": [
+      {
+        "sha256": "5dee1c52ac27c0487679849de81a8728c38da95b10007a630cdbe773270ebaf8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1f97e27175bc1496e836dd75e8e45c25216f0d90f4c35d092dc2e35ee6c00e88",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "61c04a17d2f3207f3d900c127c6e9cb7ca8e08a3011329f2d4f390cad100b5f8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ecae827ff8c0105978a982b3b840c7da5e2f51ba50242a08f89ac0d013c445d7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "817dd2a8687c8b2fc8bc986c69b0af6dcd38570b6d806da613b33407e484eb19",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80a11435a6ffa3430c68129ebc3126901600c74653cdb62e8372197a2ca9be10",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "548590243b38c7a10ecb3c16a4b9e48d2100bd73ecca59f884318aa86a55cc26",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3809070463cde6248410fed2332f6cfc49e84bcca1ff13a91292afd7ebd9093d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6da3b42985a104c0d4444e3c5eaed8c78c06bfabcb208fbfd10c409d9763cedf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "156f1752309dbf4a2a49cce597d626c8f526f7b3b3f91ced5a93c659d61f36e5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7937d3d356dc7704834a4178824dde91906f5e87a30654f37ff1c109b3955be1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "75041b15d921760df01b125fc5542f661c12291b3f5cd15a7b4c64f2bbc84719",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e1d580c5127c913a41212ef9a5b7cde4a3025289fe5636888871c31cd3372d10",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "73a2a85b44dfddaa54e51f5d587a323eeb7450a95231603268219cc528043483",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aedac579e5e5bd90c183d26a515e352297b861d62f0e1b4e44e9ccce52fbb143",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0a46685094297c252a634e2fa5c6d43c4fe596b24f5858e4b51c7d2fa840f304",
+        "bytes": 24353074,
+        "shared": false
+      }
+    ]
+  }
+}

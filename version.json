@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "15955a91ba244725a33157c3b25eeee65acfdd1b",
-  "branch": "chore/trial-1385",
-  "version": "0.1.11.115",
-  "lifetimeBuild": 1385,
-  "id": "bd3ecab48711e4dea0a5",
-  "staged": "2026-12-28T09:18:12.644Z",
+  "source": "4dcbd6b0ec386fa5b5dd440a8665a7404b9f3c1a",
+  "branch": "chore/trial-1386",
+  "version": "0.1.11.116",
+  "lifetimeBuild": 1386,
+  "id": "070141e299e0448e33d0",
+  "staged": "2026-12-28T14:40:51.118Z",
   "downloads": [],
-  "whereToLook": "Start a new journey, visit the guild and ask the steward about someone. Open the map and follow a quest.",
+  "whereToLook": "Try zooming the map, visit a roadside inn and ask for care. Check the bread errand in your Journal.",
   "whatsNew": [
-    "Fixed, you asked · Face someone nearby to interact. Turn the camera without changing your target.",
-    "Tap View to open the map. Look for People, Places and Journal, then switch to the local view.",
-    "Choose your appearance, background and name before you set out.",
-    "Look for clearer directions to the inn and the archivist, and updates as you learn more.",
-    "Ask your leader to show the way. Check the distance to the next town at the gate."
+    "Fixed, you asked · Starting over in character creation clears the name you typed.",
+    "Map zoom now follows the trigger press that started it. Preview controls keep their own button presses.",
+    "Look for a local host at the inn. Guests can seek care at inns with a clinic.",
+    "The bread errand gives clearer directions if you visit the stops out of order.",
+    "Back returns you to an available offer. Arrival dialogue waits while you give orders."
   ]
 }
