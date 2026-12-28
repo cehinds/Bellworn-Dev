@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "246bec69c3ade94fc9d4691e8d597b34e8ac5839",
+      "branch": "chore/trial-1396",
+      "version": "0.1.11.126",
+      "lifetimeBuild": 1396,
+      "id": "7463e3de2bd3dccdfc84",
+      "staged": "2026-12-28T23:39:12.360Z",
+      "downloads": [],
+      "whereToLook": "Open the Local Map modal from the World Map to check its header divider & clipped room bounds, and check console for clean WebGL boot.",
+      "whatsNew": [
+        "Fixed, you asked · Local Map modal header now separates the room title from the 'Local map' label with a clean divider and gap.",
+        "Local Map modal rendering now clips room floors, walls, markers, and goal pins strictly inside the framed modal viewport.",
+        "Eliminated all 38 WebGL boot audio metadata warnings by disabling preloadAudioData on Canticle/Score/Toll clips and deferring boot warm."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "81946daecbf72573e960c7dd2b1a37fa6ffa9778",
       "branch": "chore/trial-1395",
       "version": "0.1.11.125",
@@ -120,24 +136,6 @@
         "Hospital morning lets you get up immediately, tracks exact healer debt, and adds a physical visitor who walks you to the guild hall.",
         "Guild steward now requires party registration before your first quest, and your first party leader offers to stay as main companion.",
         "Wolf sneak, quiet ground, and town-gate guard encounters now use interactive dialog boxes with choices instead of overworld comments."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "509a75f9f25b47b9e5d11c102a2c17ef51c0d846",
-      "branch": "chore/trial-1388",
-      "version": "0.1.11.118",
-      "lifetimeBuild": 1388,
-      "id": "7ab2c576d1125f47de82",
-      "staged": "2026-12-28T18:00:18.652Z",
-      "downloads": [],
-      "whereToLook": "Check View tap/hold, the left Journal pane, multi-quest priorities, character creation steps, and the revamped opening quest.",
-      "whatsNew": [
-        "Fixed, you asked · Tap View opens the 4-card menu, hold View opens the map; View icon now sits beside the 4-diamond HUD button.",
-        "Map now separates Journal on the left from Places/People on the right, with Skyrim-style controller cursor and numbered multi-quest paths.",
-        "Unified +-50 deg interaction targeting and silhouettes, direct quest markers, modal-only active updates, and Skyrim collision facing.",
-        "Revamped opening/bread/bell quest pacing, refusable supper sitting, explicit party departure dialog, and proactive party leaders.",
-        "NPC pathing now weights paved paths and main roads with wider obstacle detours, combat has fewer foes, and Mage spells match creation."
       ]
     },
     {
