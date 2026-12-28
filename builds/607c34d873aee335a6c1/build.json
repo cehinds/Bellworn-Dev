@@ -1,0 +1,165 @@
+{
+  "loader": "tri1394.loader.js",
+  "framework": "tri1394.framework.js.unityweb",
+  "wasm": "tri1394.wasm.unityweb",
+  "version": "0.1.11.124",
+  "lifetimeBuild": 1394,
+  "data": "tri1394.data.unityweb",
+  "dataBytes": 401854086,
+  "parts": [
+    "tri1394.data.unityweb.000.bin",
+    "tri1394.data.unityweb.001.bin",
+    "tri1394.data.unityweb.002.bin",
+    "tri1394.data.unityweb.003.bin",
+    "tri1394.data.unityweb.004.bin",
+    "tri1394.data.unityweb.005.bin",
+    "tri1394.data.unityweb.006.bin",
+    "tri1394.data.unityweb.007.bin",
+    "tri1394.data.unityweb.008.bin",
+    "tri1394.data.unityweb.009.bin",
+    "tri1394.data.unityweb.010.bin",
+    "tri1394.data.unityweb.011.bin",
+    "tri1394.data.unityweb.012.bin",
+    "tri1394.data.unityweb.013.bin",
+    "tri1394.data.unityweb.014.bin",
+    "tri1394.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24366726
+  ],
+  "partSha256": [
+    "f5cb9c59c27c93c794baf5306aed69f7765573f52c7f463718fb96e38aeac5dc",
+    "8e0f44e4b283c1695e8713fc1cd024a5aeaa8b00157184f17d1b1ec3837729ad",
+    "1bc640a5fbb788bfdf43794bb0bb5fe313d0384c43b432f43925665e06c45618",
+    "e7243d95f69b6af59255b8a19a5249ee01edc7cdff4a0faac475738a90f4854a",
+    "bf6dcd7562febba3f66ed6d7f82c1fccc3a637b14d8712b003c04c45171b51c2",
+    "08cf601762ce22074d3247836dfc03e64f2db410065c6dcf1d74a80f9a56c2a2",
+    "f4123f09b7602a289c9ecc3bbac518ca994002c8565503089a1c382961121987",
+    "7ca8634ce14d023dce835d550c9dea9bc786b813db8564226e5f79a2cbda6831",
+    "a4be5bee7ecf0182fa6382c25c52dbeaa78128fb11f62925fef68f797fe1f956",
+    "6149b3f671093916f79ae7030c582633b7959395ec1167ad75fa0c4acab6dffb",
+    "1934523d2103f9d14b91e3fd83625a95c88be0ae6663d289c88b884f7d4cb018",
+    "c0b7789d9f4393865219a4624a46f39582a92a1c7511b3708c9e53e0db8b1db7",
+    "a8628bee67c40c2136e79ca9c99f9d39633460679dd90b86b3a6f01d4e0e1e22",
+    "d8509b0d72f67c8d57f18d2f52ae0b2419e1854d94185e24e152bda99a30a192",
+    "1d3029a746ada2769a6b911e5bc7d9409a91bf798774302ed06b4d34df0bf76e",
+    "f2cda0986b935ed5ee3b76bffee83d322585d41fb40a3f9c3f8b43796fa51bf0"
+  ],
+  "id": "607c34d873aee335a6c1",
+  "channel": "dev",
+  "source": "583a4521453a16e273b824f810851282168e501c",
+  "branch": "chore/trial-1394",
+  "staged": "2026-12-28T22:48:28.647Z",
+  "downloads": [],
+  "whereToLook": "Check hospital companion escort & clinic bill, NPC reach, Tap confirm, Map Journal/Local modal & filters, 3D beards, doors, and town perf.",
+  "whatsNew": [
+    "Fixed, you asked · Hospital escort crash fixed; companion uses unified NPC talk/recruit, and doctor states the 150g clinic bill up front.",
+    "NPC interact reach widened to 2.8m with counter & moving grace, and Dialog choice confirm now defaults cleanly to Tap in Settings.",
+    "Map adds controller Journal button, right-side modal Local map, 3-layer filter focus, universal pad reach, and flush-fitted 3D beards.",
+    "Silenced WebGL audio metadata warnings, fixed next-town teardown/memory leaks, and aligned the bread cart quest marker to the cart.",
+    "Strict interior/exterior door clearance and wall-setback structural load rules keep generated doorways and halls cleanly unobstructed."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "607c34d873aee335a6c1",
+    "rawSha256": "09975c58bac954ef0a2e7cc9a653fcdc533ec0d49f1c99ef3fb2a6809b219755",
+    "dataBytes": 401854086,
+    "parts": [
+      {
+        "sha256": "f5cb9c59c27c93c794baf5306aed69f7765573f52c7f463718fb96e38aeac5dc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e0f44e4b283c1695e8713fc1cd024a5aeaa8b00157184f17d1b1ec3837729ad",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1bc640a5fbb788bfdf43794bb0bb5fe313d0384c43b432f43925665e06c45618",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e7243d95f69b6af59255b8a19a5249ee01edc7cdff4a0faac475738a90f4854a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bf6dcd7562febba3f66ed6d7f82c1fccc3a637b14d8712b003c04c45171b51c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "08cf601762ce22074d3247836dfc03e64f2db410065c6dcf1d74a80f9a56c2a2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f4123f09b7602a289c9ecc3bbac518ca994002c8565503089a1c382961121987",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7ca8634ce14d023dce835d550c9dea9bc786b813db8564226e5f79a2cbda6831",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a4be5bee7ecf0182fa6382c25c52dbeaa78128fb11f62925fef68f797fe1f956",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6149b3f671093916f79ae7030c582633b7959395ec1167ad75fa0c4acab6dffb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1934523d2103f9d14b91e3fd83625a95c88be0ae6663d289c88b884f7d4cb018",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c0b7789d9f4393865219a4624a46f39582a92a1c7511b3708c9e53e0db8b1db7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a8628bee67c40c2136e79ca9c99f9d39633460679dd90b86b3a6f01d4e0e1e22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d8509b0d72f67c8d57f18d2f52ae0b2419e1854d94185e24e152bda99a30a192",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1d3029a746ada2769a6b911e5bc7d9409a91bf798774302ed06b4d34df0bf76e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f2cda0986b935ed5ee3b76bffee83d322585d41fb40a3f9c3f8b43796fa51bf0",
+        "bytes": 24366726,
+        "shared": false
+      }
+    ]
+  }
+}
