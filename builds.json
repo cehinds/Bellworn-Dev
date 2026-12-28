@@ -2,6 +2,16 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "97766bff05185e84ca7dcfafe4ead46d71cf2b21",
+      "branch": "chore/trial-1380",
+      "version": "0.1.11.110",
+      "lifetimeBuild": 1380,
+      "id": "0fc93a981bcdab4fdcdb",
+      "staged": "2026-12-28T00:58:48.652Z",
+      "downloads": []
+    },
+    {
+      "channel": "dev",
       "source": "9f279c61ecd70fe570d9a6e4c48e5b866468bfc9",
       "branch": "chore/trial-1379",
       "version": "0.1.11.109",
@@ -129,24 +139,6 @@
         "Please try · Buy an item, switch to your pack and check its worth. Leave something in a chest and take it back.",
         "Your choice · Places in the line stays off in Dev combat. Turn it on to see all the places you can move to.",
         "Known limit · The writing desk and quest board still use separate menus."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ec810e03fc31b333870e084487484c1e3269908c",
-      "branch": "chore/trial-1371",
-      "version": "0.1.11.101",
-      "lifetimeBuild": 1371,
-      "id": "84ea455c7342afab55a9",
-      "staged": "2026-12-27T15:38:35.762Z",
-      "downloads": [],
-      "whereToLook": "Bring the bread back with a companion leading. Watch the cook, then join them or let the leader choose.",
-      "whatsNew": [
-        "Fixed, you asked · Your leader goes to the cook and starts the conversation. Join at the table or let them handle the bread.",
-        "Try · Ask to speak for the party. A wary leader may want to hear your advice and keep the floor.",
-        "Try · Stand back for half a minute to a minute. Each leader decides at their own pace who gets the bread.",
-        "Your choice · Places in the line stays off in Dev combat. Turn it on to see the available places before moving.",
-        "Known limit · The timed conversation starts with the inn delivery. Other jobs can still wait for your answer."
       ]
     },
     {
