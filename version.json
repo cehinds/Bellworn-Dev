@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "4dcbd6b0ec386fa5b5dd440a8665a7404b9f3c1a",
-  "branch": "chore/trial-1386",
-  "version": "0.1.11.116",
-  "lifetimeBuild": 1386,
-  "id": "070141e299e0448e33d0",
-  "staged": "2026-12-28T14:40:51.118Z",
+  "source": "4ce0fdbc841dda666dc3c0e056ba64f2dcac37d5",
+  "branch": "chore/trial-1387",
+  "version": "0.1.11.117",
+  "lifetimeBuild": 1387,
+  "id": "946c32db4689ebc48115",
+  "staged": "2026-12-28T16:17:04.945Z",
   "downloads": [],
-  "whereToLook": "Try zooming the map, visit a roadside inn and ask for care. Check the bread errand in your Journal.",
+  "whereToLook": "Check creation tabs, ask the steward about a companion, visit an inn, and try Sneak under Hero Actions at the bread cart.",
   "whatsNew": [
-    "Fixed, you asked · Starting over in character creation clears the name you typed.",
-    "Map zoom now follows the trigger press that started it. Preview controls keep their own button presses.",
-    "Look for a local host at the inn. Guests can seek care at inns with a clinic.",
-    "The bread errand gives clearer directions if you visit the stops out of order.",
-    "Back returns you to an available offer. Arrival dialogue waits while you give orders."
+    "Fixed, you asked · Clearer character creation steps, naming and appearance previews.",
+    "The steward can now locate party companions, and guides show clearer names and bread-cart hints.",
+    "Sneaking instructions now point directly to Sneak under Hero Actions, with clearer ambush and trail prompts.",
+    "Session recaps, inn services, map panes and town quest lists stay aligned after travel and loading.",
+    "Healers no longer guess the distance to an unfamiliar homeland during the opening."
   ]
 }
