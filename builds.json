@@ -8,7 +8,14 @@
       "lifetimeBuild": 1380,
       "id": "0fc93a981bcdab4fdcdb",
       "staged": "2026-12-28T00:58:48.652Z",
-      "downloads": []
+      "downloads": [],
+      "whereToLook": "At a company table, choose Recommend someone. Pick a local adventurer you’ve met and hear the captain’s answer.",
+      "whatsNew": [
+        "New · A captain can take your recommendation or turn it down. Each company has its own needs and room for recruits.",
+        "Your choice · If the captain agrees, put the recruit on the roll or choose Let me think about it to go back.",
+        "New · A recruit joins the company in reserve. Your travelling party stays together.",
+        "Please try · Back out of a yes, ask again, then confirm. Reload your journey and check the company roll."
+      ]
     },
     {
       "channel": "dev",
