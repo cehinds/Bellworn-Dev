@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "6cc7e6c42e09fe4efc4cbbaae7b345b1429331e8",
+      "branch": "chore/trial-1383",
+      "version": "0.1.11.113",
+      "lifetimeBuild": 1383,
+      "id": "41f37ffb4ece34d6320f",
+      "staged": "2026-12-28T05:28:55.773Z",
+      "downloads": [],
+      "whereToLook": "Try setting up camp on the road, then sit with your companions. Visit the guild bunks after dark.",
+      "whatsNew": [
+        "Fixed, you asked · Set up camp with LT + A or R. If you cannot camp here, the game tells you why.",
+        "Talk, study or plan tactics from your seat. Ask companions what they know about finding home.",
+        "Practice cards explain unavailable choices and skip them as you move between cards.",
+        "See how much training time remains and end a session early.",
+        "Guild visitors turn in earlier. Look for sleeping groups in the bunks at night.",
+        "Wash off road grime with water or take a hot bath. Staying dirty tires you out faster."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "71e02945026be98a1d7612ae090f8b31791dd33e",
       "branch": "chore/trial-1382",
       "version": "0.1.11.112",
@@ -124,25 +143,6 @@
         "Please try · Take a survey together, leave and rejoin, then collect pay with three friends.",
         "Your choice · Places in the line stays off for a clearer field. Switch it on in Dev combat to see where you can move.",
         "Known limit · Existing requests without a record of who accepted the job keep their old departure rules."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "bcfb8ac19827ac0dac2d8c9d60d332b9b3badb5b",
-      "branch": "chore/trial-1374",
-      "version": "0.1.11.104",
-      "lifetimeBuild": 1374,
-      "id": "200ef743fda1cbc1a6ed",
-      "staged": "2026-12-27T17:14:07.128Z",
-      "downloads": [],
-      "whereToLook": "Ask a companion to drill outdoors in rain. Try an ordinary job after 9 p.m. and compare it with a night job.",
-      "whatsNew": [
-        "New · Companions can ask to wait for daylight or better weather before a drill. You can still choose to practice.",
-        "Changed · Tired townsfolk are more likely to turn in when it rains or gets late.",
-        "Fixed, you asked · Companions weigh darkness and bad weather when you ask about a job. Three night jobs welcome a late start.",
-        "Please try · Ask a friend to train in rain, take a job late, then ask again after dawn.",
-        "Your choice · Places in the line stays off to keep the fight clear. You can show the move markers in Dev combat.",
-        "Known limit · A companion who asks to wait leaves the timing to you. Waiting does not advance the clock on its own."
       ]
     },
     {

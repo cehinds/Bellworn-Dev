@@ -1,16 +1,19 @@
 {
   "channel": "dev",
-  "source": "71e02945026be98a1d7612ae090f8b31791dd33e",
-  "branch": "chore/trial-1382",
-  "version": "0.1.11.112",
-  "lifetimeBuild": 1382,
-  "id": "dcc04ce1d752e52f1b39",
-  "staged": "2026-12-28T03:52:23.366Z",
+  "source": "6cc7e6c42e09fe4efc4cbbaae7b345b1429331e8",
+  "branch": "chore/trial-1383",
+  "version": "0.1.11.113",
+  "lifetimeBuild": 1383,
+  "id": "41f37ffb4ece34d6320f",
+  "staged": "2026-12-28T05:28:55.773Z",
   "downloads": [],
-  "whereToLook": "Start a new journey and open Looks. Choose Hawk-nosed and a Short beard, then turn your hero.",
+  "whereToLook": "Try setting up camp on the road, then sit with your companions. Visit the guild bunks after dark.",
   "whatsNew": [
-    "Fixed, you asked · Short beards follow the cheeks and chin on the new faces.",
-    "Cropped hair now sits above the skin at the temples.",
-    "Please try · Turn your hero to check both sides, then compare another face with the same hair and beard."
+    "Fixed, you asked · Set up camp with LT + A or R. If you cannot camp here, the game tells you why.",
+    "Talk, study or plan tactics from your seat. Ask companions what they know about finding home.",
+    "Practice cards explain unavailable choices and skip them as you move between cards.",
+    "See how much training time remains and end a session early.",
+    "Guild visitors turn in earlier. Look for sleeping groups in the bunks at night.",
+    "Wash off road grime with water or take a hot bath. Staying dirty tires you out faster."
   ]
 }
