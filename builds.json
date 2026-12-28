@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "71e02945026be98a1d7612ae090f8b31791dd33e",
+      "branch": "chore/trial-1382",
+      "version": "0.1.11.112",
+      "lifetimeBuild": 1382,
+      "id": "dcc04ce1d752e52f1b39",
+      "staged": "2026-12-28T03:52:23.366Z",
+      "downloads": [],
+      "whereToLook": "Start a new journey and open Looks. Choose Hawk-nosed and a Short beard, then turn your hero.",
+      "whatsNew": [
+        "Fixed, you asked · Short beards follow the cheeks and chin on the new faces.",
+        "Cropped hair now sits above the skin at the temples.",
+        "Please try · Turn your hero to check both sides, then compare another face with the same hair and beard."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "ac67918361bfb1ba1c33b671faa5bcf2b9002c96",
       "branch": "chore/trial-1381",
       "version": "0.1.11.111",
@@ -127,24 +143,6 @@
         "Please try · Ask a friend to train in rain, take a job late, then ask again after dawn.",
         "Your choice · Places in the line stays off to keep the fight clear. You can show the move markers in Dev combat.",
         "Known limit · A companion who asks to wait leaves the timing to you. Waiting does not advance the clock on its own."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c01b0548d6f4390477e5bfd48845c29a341773bc",
-      "branch": "chore/trial-1373",
-      "version": "0.1.11.103",
-      "lifetimeBuild": 1373,
-      "id": "eede7d6a17b363d063fd",
-      "staged": "2026-12-27T16:41:13.132Z",
-      "downloads": [],
-      "whereToLook": "Rent a writing desk or browse the guild board. Use View to check your belongings without leaving your place.",
-      "whatsNew": [
-        "Fixed, you asked · The writing desk and shared activity menus put choices beside your inventory. The health bar stays hidden.",
-        "Changed · The guild board uses the same layout. View changes sides. The active side is gold and the other fades to gray.",
-        "Please try · Pick a desk activity, check your pack and switch back. Browse a notice and read the next one.",
-        "Your choice · Places in the line stays off for a clearer fight. Turn it on in Dev combat to show all possible moves.",
-        "Known limit · The pack beside an activity is for checking items. Use Items to change your gear."
       ]
     },
     {

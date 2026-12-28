@@ -1,17 +1,16 @@
 {
   "channel": "dev",
-  "source": "ac67918361bfb1ba1c33b671faa5bcf2b9002c96",
-  "branch": "chore/trial-1381",
-  "version": "0.1.11.111",
-  "lifetimeBuild": 1381,
-  "id": "847e9dfe6ba3cc19f00e",
-  "staged": "2026-12-28T02:51:42.373Z",
+  "source": "71e02945026be98a1d7612ae090f8b31791dd33e",
+  "branch": "chore/trial-1382",
+  "version": "0.1.11.112",
+  "lifetimeBuild": 1382,
+  "id": "dcc04ce1d752e52f1b39",
+  "staged": "2026-12-28T03:52:23.366Z",
   "downloads": [],
-  "whereToLook": "Open Settings from the title screen and choose Download build. In a journey, press F6.",
+  "whereToLook": "Start a new journey and open Looks. Choose Hawk-nosed and a Short beard, then turn your hero.",
   "whatsNew": [
-    "New · Download build makes an offline ZIP of the version you’re playing.",
-    "The game checks the files before saving the ZIP. If a download fails, choose Retry ZIP.",
-    "At a tavern, Buy drinks for the table tells you who gets a drink before you spend your gold.",
-    "Please try · Download a copy, extract it and open Play.cmd on Windows."
+    "Fixed, you asked · Short beards follow the cheeks and chin on the new faces.",
+    "Cropped hair now sits above the skin at the temples.",
+    "Please try · Turn your hero to check both sides, then compare another face with the same hair and beard."
   ]
 }
