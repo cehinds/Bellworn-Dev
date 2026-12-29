@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "d05ed1e35de5799f4609fa7bc47854a5a088caad",
+      "branch": "chore/trial-1425",
+      "version": "0.1.11.155",
+      "lifetimeBuild": 1425,
+      "id": "f77e2d6795a968c6e1da",
+      "staged": "2026-12-29T23:25:35.181Z",
+      "downloads": [],
+      "whereToLook": "Start a new journey: the late story is on, so the tower, the last talk and all five endings can now be reached.",
+      "whatsNew": [
+        "New journeys now hold the whole late story: talking flame, crusade or the way alone, blighted city, tower and last answers.",
+        "The last person standing in a fight may beg for their life: let them go or finish it. Those you spare may turn up at the inn.",
+        "Nations whose last town is abandoned now fall, so the crowns can call a crusade. The last three nations always stand.",
+        "Survivors at home and the lost person can join you for good. Ask what they hope for; sent away, they wait at the inn.",
+        "Tell people from elsewhere about your homeland. Read a book to its end and some people will want to hear of it."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "bd8ed4000ecbed2bb07d76de71d356bdfe98cd8d",
       "branch": "chore/trial-1424",
       "version": "0.1.11.154",
@@ -112,22 +130,6 @@
       "whatsNew": [
         "Fixed, you asked · Clicking the visible upper flame of an exposed inn hearth now picks the hearth cleanly above its floor footprint.",
         "Matched the Highwater council chamber layout to its grand hall and entrance for clean interior navigation."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
-      "branch": "chore/trial-1417",
-      "version": "0.1.11.147",
-      "lifetimeBuild": 1417,
-      "id": "5e968c2b0c99d9ba41b2",
-      "staged": "2026-12-29T19:03:01.396Z",
-      "downloads": [],
-      "whereToLook": "Open Skills or Classes from Character Sheet (map-style controller nav, zero screen switching), and check Realm & Logs LT/RT in Journal.",
-      "whatsNew": [
-        "Fixed, you asked · Mastery & Class Trees now open as BaseModal overlays over Character Sheet with map-style stick/D-pad/zoom nav.",
-        "Character Sheet now shows your current Class with direct Skills and Classes modal buttons, sculpted caps & hierarchical (B) Back.",
-        "Moved REALM into top-level Journal tabs and unified Talks, Rumors, Notes & Combat Log into one Logs tab with LT/RT sub-tab cycling."
       ]
     },
     {

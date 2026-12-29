@@ -1,16 +1,18 @@
 {
   "channel": "dev",
-  "source": "bd8ed4000ecbed2bb07d76de71d356bdfe98cd8d",
-  "branch": "chore/trial-1424",
-  "version": "0.1.11.154",
-  "lifetimeBuild": 1424,
-  "id": "48a6b65bc1710d70a3b1",
-  "staged": "2026-12-29T23:01:28.254Z",
+  "source": "d05ed1e35de5799f4609fa7bc47854a5a088caad",
+  "branch": "chore/trial-1425",
+  "version": "0.1.11.155",
+  "lifetimeBuild": 1425,
+  "id": "f77e2d6795a968c6e1da",
+  "staged": "2026-12-29T23:25:35.181Z",
   "downloads": [],
-  "whereToLook": "Light a field fire to meet passing strangers, buy treasure sketches from road pedlars, and read the clearer plain-words combat log.",
+  "whereToLook": "Start a new journey: the late story is on, so the tower, the last talk and all five endings can now be reached.",
   "whatsNew": [
-    "Passing shepherds, carters, fishers, miners & hunters can now ask to sit by your field campfire and share news of the long dusk.",
-    "Road pedlars now sell treasure sketches pointing to hidden places near home.",
-    "Combat Log now explains every blow in plain words, including openings, weaknesses, broken stances, and ward absorption vs Block."
+    "New journeys now hold the whole late story: talking flame, crusade or the way alone, blighted city, tower and last answers.",
+    "The last person standing in a fight may beg for their life: let them go or finish it. Those you spare may turn up at the inn.",
+    "Nations whose last town is abandoned now fall, so the crowns can call a crusade. The last three nations always stand.",
+    "Survivors at home and the lost person can join you for good. Ask what they hope for; sent away, they wait at the inn.",
+    "Tell people from elsewhere about your homeland. Read a book to its end and some people will want to hear of it."
   ]
 }
