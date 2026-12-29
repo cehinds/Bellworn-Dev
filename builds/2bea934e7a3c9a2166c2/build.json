@@ -1,0 +1,162 @@
+{
+  "loader": "tri1420.loader.js",
+  "framework": "tri1420.framework.js.unityweb",
+  "wasm": "tri1420.wasm.unityweb",
+  "version": "0.1.11.150",
+  "lifetimeBuild": 1420,
+  "data": "tri1420.data.unityweb",
+  "dataBytes": 402027450,
+  "parts": [
+    "tri1420.data.unityweb.000.bin",
+    "tri1420.data.unityweb.001.bin",
+    "tri1420.data.unityweb.002.bin",
+    "tri1420.data.unityweb.003.bin",
+    "tri1420.data.unityweb.004.bin",
+    "tri1420.data.unityweb.005.bin",
+    "tri1420.data.unityweb.006.bin",
+    "tri1420.data.unityweb.007.bin",
+    "tri1420.data.unityweb.008.bin",
+    "tri1420.data.unityweb.009.bin",
+    "tri1420.data.unityweb.010.bin",
+    "tri1420.data.unityweb.011.bin",
+    "tri1420.data.unityweb.012.bin",
+    "tri1420.data.unityweb.013.bin",
+    "tri1420.data.unityweb.014.bin",
+    "tri1420.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24540090
+  ],
+  "partSha256": [
+    "0cd31020346d3fa8eb7fd1e67b09605c7072b4421cad4836f66134bc4077a4e9",
+    "e3b15d22eb95c771301126f3bc70c04d7980c7f9c51bb43cc9d67801fb9e8b5c",
+    "27d4fc97651c9207dd8c52a9af2e39120041f9e8749dfcc27b64e07413aa8b77",
+    "c0bd5f56905c1bb3fd9acd549188a67d786846c84ad2f99ce7e6898a4195a469",
+    "99484c2623a082a82ffd3913bccc51d5eccadf64b2f44d8ed476a868438dcd68",
+    "5f85c17e1f0d92e8be7c38153fb382318e03581e1ac7b076b129e8528950e3d9",
+    "3f50ce424f044cd5fcae0e37c43f4c51dfd77d46dfd0e0ce0dbd7d90c444b4a8",
+    "0fe5c6b8f7b4a98ec3c396662d5876146678326021164a9084432145f6a62e9f",
+    "857d5de2a9fae506aa07b9036375f20f327e45c9f5b8168a686acb22c180a2a5",
+    "52556d9dba9f8bb9dee0778c7e89028807dc92b5db2c54abe0b8cd2d0799a6cf",
+    "4339bc7ebfcce28ad767a91160c3d208af17d6d659b01884f4856be9558ff256",
+    "2f56e3ff5b50a9905a94f3d7a2fb4fe236755373dc008571fbca5717b1673da9",
+    "11f95aec290b09b448f6509d7885e3fe05221ee78f0640ff7bd7ae418f461e2a",
+    "cb6a9ffae89b4fd7ceae3a52de1aa1c46e7d2ca781ce16e6b6d447ef89e57994",
+    "efdf331b0b5d98523c58210a283e0a8ab6b6c0c52c96caa3e60cca220eecb3c8",
+    "9ec3caf586e0469eccf74026a09de8dcd7d0bb2ef885f6dbc9b0dd22dc8b5b23"
+  ],
+  "id": "2bea934e7a3c9a2166c2",
+  "channel": "dev",
+  "source": "50aa650428ee1eb680d4772764095134b9220e0b",
+  "branch": "chore/trial-1420",
+  "staged": "2026-12-29T21:15:52.410Z",
+  "downloads": [],
+  "whereToLook": "Open Combat Actions (LT + Up) in any battle to use universal Attack (1 SP), Defend (1 SP), and Smash (2 SP) with live previews.",
+  "whatsNew": [
+    "Fixed, you asked · Added universal basic combat actions Attack (1 SP, 2+ dmg), Defend (1 SP, +2+ Block) & Smash (2 SP, 5+ blunt dmg).",
+    "Every character always has Attack, Defend & Smash in Combat Actions (LT + Up) with live stat/status previews and full combat log support."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "2bea934e7a3c9a2166c2",
+    "rawSha256": "1f58472df95a5dde22637f10a8da96e7a35ad65c09717983410d1cd158ff5964",
+    "dataBytes": 402027450,
+    "parts": [
+      {
+        "sha256": "0cd31020346d3fa8eb7fd1e67b09605c7072b4421cad4836f66134bc4077a4e9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e3b15d22eb95c771301126f3bc70c04d7980c7f9c51bb43cc9d67801fb9e8b5c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27d4fc97651c9207dd8c52a9af2e39120041f9e8749dfcc27b64e07413aa8b77",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c0bd5f56905c1bb3fd9acd549188a67d786846c84ad2f99ce7e6898a4195a469",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "99484c2623a082a82ffd3913bccc51d5eccadf64b2f44d8ed476a868438dcd68",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5f85c17e1f0d92e8be7c38153fb382318e03581e1ac7b076b129e8528950e3d9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3f50ce424f044cd5fcae0e37c43f4c51dfd77d46dfd0e0ce0dbd7d90c444b4a8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0fe5c6b8f7b4a98ec3c396662d5876146678326021164a9084432145f6a62e9f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "857d5de2a9fae506aa07b9036375f20f327e45c9f5b8168a686acb22c180a2a5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "52556d9dba9f8bb9dee0778c7e89028807dc92b5db2c54abe0b8cd2d0799a6cf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4339bc7ebfcce28ad767a91160c3d208af17d6d659b01884f4856be9558ff256",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2f56e3ff5b50a9905a94f3d7a2fb4fe236755373dc008571fbca5717b1673da9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "11f95aec290b09b448f6509d7885e3fe05221ee78f0640ff7bd7ae418f461e2a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cb6a9ffae89b4fd7ceae3a52de1aa1c46e7d2ca781ce16e6b6d447ef89e57994",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "efdf331b0b5d98523c58210a283e0a8ab6b6c0c52c96caa3e60cca220eecb3c8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9ec3caf586e0469eccf74026a09de8dcd7d0bb2ef885f6dbc9b0dd22dc8b5b23",
+        "bytes": 24540090,
+        "shared": false
+      }
+    ]
+  }
+}
