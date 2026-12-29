@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "645fd471c38eb2a11bacb30baf979ab960872e73",
-  "branch": "chore/trial-1398",
-  "version": "0.1.11.128",
-  "lifetimeBuild": 1398,
-  "id": "e9b2e8d279d1ce74491d",
-  "staged": "2026-12-29T00:29:41.813Z",
+  "source": "3cab968b2d72414d7093f686cc5359f5f70475ef",
+  "branch": "chore/trial-1399",
+  "version": "0.1.11.129",
+  "lifetimeBuild": 1399,
+  "id": "0e49ee1be9ab69f33bd0",
+  "staged": "2026-12-29T01:57:12.308Z",
   "downloads": [],
-  "whereToLook": "Inspect Quest Scrolls in your pack, share campfire food for ally banter, check L Local map / N Notes caps, and test audio & rebinds.",
+  "whereToLook": "Open character creation and browse classes & backgrounds: moving your cursor previews only, and Confirm turns green after you select one.",
   "whatsNew": [
-    "Fixed, you asked · World Map Local map & Dialogue Notes now display crisp L / N keyboard caps, and key rebinds work across every view.",
-    "Inspect active Quest Scrolls in your pack with POC/bearer roles & hand-in confirm, and share camp meals for ally banter & morale boosts.",
-    "Unified all audio sources onto one mute/volume bus, routed speech ticks to Voices, enforced Reduced Motion, and persisted combat speed.",
-    "Eliminated per-frame UI/quest/party rebuilds and routed outdoor crowd marches, rain shelter, and seat walks cleanly along NavMesh2D.",
-    "Centralized WorldClock, InteractionReach, RolePalette, PlaceIds, food/notice helpers, and seeded procedural RecoveryScenario templates."
+    "Fixed, you asked · Character creation now requires explicit class & background selection before the Confirm button turns green.",
+    "Browsing or hovering on Steps 1 & 3 previews your hero and loadout only; selecting stamps a gold Selected badge and unlocks green Confirm.",
+    "Back-navigation from later creation steps preserves your selection, with SSOT ActionButtonCap prompts across keyboard & controller."
   ]
 }

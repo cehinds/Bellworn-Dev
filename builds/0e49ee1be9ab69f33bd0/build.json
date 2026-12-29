@@ -1,0 +1,163 @@
+{
+  "loader": "tri1399.loader.js",
+  "framework": "tri1399.framework.js.unityweb",
+  "wasm": "tri1399.wasm.unityweb",
+  "version": "0.1.11.129",
+  "lifetimeBuild": 1399,
+  "data": "tri1399.data.unityweb",
+  "dataBytes": 401904693,
+  "parts": [
+    "tri1399.data.unityweb.000.bin",
+    "tri1399.data.unityweb.001.bin",
+    "tri1399.data.unityweb.002.bin",
+    "tri1399.data.unityweb.003.bin",
+    "tri1399.data.unityweb.004.bin",
+    "tri1399.data.unityweb.005.bin",
+    "tri1399.data.unityweb.006.bin",
+    "tri1399.data.unityweb.007.bin",
+    "tri1399.data.unityweb.008.bin",
+    "tri1399.data.unityweb.009.bin",
+    "tri1399.data.unityweb.010.bin",
+    "tri1399.data.unityweb.011.bin",
+    "tri1399.data.unityweb.012.bin",
+    "tri1399.data.unityweb.013.bin",
+    "tri1399.data.unityweb.014.bin",
+    "tri1399.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24417333
+  ],
+  "partSha256": [
+    "a254a5d85d9c92f2563a59760917bdb5db60d024a6c828e537b5fd8975e94f95",
+    "e4acaf7d711ddeddd935ca51e737b501aabce010b7e82ac67e8d6545f416f0a9",
+    "9bb010caf2d13949a70994f68f202c3817cb655df80a3a802789447d98f83cb5",
+    "fc1e33688972f4f1bcaa2a5351aeb13d5063b43a4e20f0a1c6befaa5b362b635",
+    "663074a744cb927d3c64ab2d72b773e45eaa97c71dc21c6339fe555095930db7",
+    "a6cb0223ba396f59d99a2650ba2ec4259560e12da47112a0a39aa11d9bf7134e",
+    "c1a505697844cb1b24d2397a9b9050f87504fac9f3cf0838118f7bd36eb31bc9",
+    "77ed77fb6ca6fd1d7f2d535fd5764f8c1c5c504f26c790fc58937f10fc7ecad7",
+    "47b4ae7df263332d950c5cc66159662d189d80847e1eb384b120c3e80b4bc73e",
+    "92d430d3a247fba641e36409fb22793fc949be345137d7d1408a49afe39384a4",
+    "1decae0c94a1b282b6199c4f2da8aaae551d9efd4d1d0b39eb1a1364908d0dae",
+    "4c4e4e660753172a0c227da5fc5b2fab8885ca1c533fe337c4b04b7757b6f61f",
+    "1cf3dc50eea897b22c628655908d5bd3d65608c1d67a2f46f0e866febedd8ddc",
+    "b593c0b9f922f49370e5e8f8e6d11985793efda69bd6962e254368f5101cae8a",
+    "7536fec44dbe20e3f429365de246865b1bc545d81a1bde4f66f5d48a7bf1d106",
+    "832ebc61146e717195a43b314776bb9cd8d41c2e95bcfe437373bd47df34871d"
+  ],
+  "id": "0e49ee1be9ab69f33bd0",
+  "channel": "dev",
+  "source": "3cab968b2d72414d7093f686cc5359f5f70475ef",
+  "branch": "chore/trial-1399",
+  "staged": "2026-12-29T01:57:12.308Z",
+  "downloads": [],
+  "whereToLook": "Open character creation and browse classes & backgrounds: moving your cursor previews only, and Confirm turns green after you select one.",
+  "whatsNew": [
+    "Fixed, you asked · Character creation now requires explicit class & background selection before the Confirm button turns green.",
+    "Browsing or hovering on Steps 1 & 3 previews your hero and loadout only; selecting stamps a gold Selected badge and unlocks green Confirm.",
+    "Back-navigation from later creation steps preserves your selection, with SSOT ActionButtonCap prompts across keyboard & controller."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0e49ee1be9ab69f33bd0",
+    "rawSha256": "48d9a7a73f3c9fe17069c820fe0855be23395e19683877556ac194871063537e",
+    "dataBytes": 401904693,
+    "parts": [
+      {
+        "sha256": "a254a5d85d9c92f2563a59760917bdb5db60d024a6c828e537b5fd8975e94f95",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e4acaf7d711ddeddd935ca51e737b501aabce010b7e82ac67e8d6545f416f0a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9bb010caf2d13949a70994f68f202c3817cb655df80a3a802789447d98f83cb5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fc1e33688972f4f1bcaa2a5351aeb13d5063b43a4e20f0a1c6befaa5b362b635",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "663074a744cb927d3c64ab2d72b773e45eaa97c71dc21c6339fe555095930db7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a6cb0223ba396f59d99a2650ba2ec4259560e12da47112a0a39aa11d9bf7134e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c1a505697844cb1b24d2397a9b9050f87504fac9f3cf0838118f7bd36eb31bc9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "77ed77fb6ca6fd1d7f2d535fd5764f8c1c5c504f26c790fc58937f10fc7ecad7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "47b4ae7df263332d950c5cc66159662d189d80847e1eb384b120c3e80b4bc73e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "92d430d3a247fba641e36409fb22793fc949be345137d7d1408a49afe39384a4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1decae0c94a1b282b6199c4f2da8aaae551d9efd4d1d0b39eb1a1364908d0dae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4c4e4e660753172a0c227da5fc5b2fab8885ca1c533fe337c4b04b7757b6f61f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1cf3dc50eea897b22c628655908d5bd3d65608c1d67a2f46f0e866febedd8ddc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b593c0b9f922f49370e5e8f8e6d11985793efda69bd6962e254368f5101cae8a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7536fec44dbe20e3f429365de246865b1bc545d81a1bde4f66f5d48a7bf1d106",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "832ebc61146e717195a43b314776bb9cd8d41c2e95bcfe437373bd47df34871d",
+        "bytes": 24417333,
+        "shared": false
+      }
+    ]
+  }
+}
