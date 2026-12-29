@@ -1,17 +1,19 @@
 {
   "channel": "dev",
-  "source": "2d25eeedde48135d1a7a6499e25f40510839dd7a",
-  "branch": "chore/trial-1421",
-  "version": "0.1.11.151",
-  "lifetimeBuild": 1421,
-  "id": "277129f22a5104ab67da",
-  "staged": "2026-12-29T21:51:04.393Z",
+  "source": "31241d802c1b3bb0447e4b86275d542a24b862e9",
+  "branch": "chore/trial-1422",
+  "version": "0.1.11.152",
+  "lifetimeBuild": 1422,
+  "id": "f47344646297803e9595",
+  "staged": "2026-12-29T22:19:04.153Z",
   "downloads": [],
-  "whereToLook": "Test class-tinted actions (Channel Mana/Second Wind/Feint Step), Class Modal LT/RT progression, background skill XP flow & companion stay.",
+  "whereToLook": "Look for a stone with a chalk drawing beside the roads near town, and ask a shopkeeper, smith or healer for work.",
   "whatsNew": [
-    "Fixed, you asked · Added class-tinted scaling signature actions (Channel Mana, Second Wind, Feint Step & subclasses) in Actions.",
-    "Added separate Class Level/XP, Class Tree prepared ability slots, 5 ability categories, Known Trainer learning & every-5-level milestones.",
-    "Added organic background skill XP (weapons, gear, endurance, crafting, tools, speech) with percentage-split class & subclass XP flow.",
-    "Added dynamic companion stay duration (~12h/sunset vs overnight), hidden stay meter (hunger/HP/rest/callouts) & paid/ration stay extension."
+    "Others chalk marks on stones: most help, some lie. Fallen bells lie in the ash; lift one, win, and the ash draws back.",
+    "Five new great quests: the covered cart, the debt, the heir's toy, the town nobody names and the hill that walks.",
+    "Work shifts for shopkeepers, smiths, healers and others, for pay and better prices. Pedlars sell hints about places nearby.",
+    "Sign the old marker outside a boss's door and the next fall to that boss wakes you there.",
+    "Live true to your hero's past and earn a second try in some talks. Smash now breaks a guarded foe's stance.",
+    "The last talk and five endings are built in but can't be reached yet: the late story is still off in a normal journey."
   ]
 }
