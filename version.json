@@ -1,17 +1,16 @@
 {
   "channel": "dev",
-  "source": "a98845488742e8533365c06676801274d591a0e9",
-  "branch": "chore/trial-1423",
-  "version": "0.1.11.153",
-  "lifetimeBuild": 1423,
-  "id": "c0b14eb8b3bbbe40c6d5",
-  "staged": "2026-12-29T22:38:53.426Z",
+  "source": "bd8ed4000ecbed2bb07d76de71d356bdfe98cd8d",
+  "branch": "chore/trial-1424",
+  "version": "0.1.11.154",
+  "lifetimeBuild": 1424,
+  "id": "48a6b65bc1710d70a3b1",
+  "staged": "2026-12-29T23:01:28.254Z",
   "downloads": [],
-  "whereToLook": "Climb jobs to Manager or Owner (heir/buyout/charter), check Town Hall Commerce Ledger, ask managers about staff, and check REALM offices.",
+  "whereToLook": "Light a field fire to meet passing strangers, buy treasure sketches from road pedlars, and read the clearer plain-words combat log.",
   "whatsNew": [
-    "Fixed, you asked · Extended jobs to Manager & Owner (Heir, Buyout, or Start Your Own Business with open lot, charter & 3-4 signatures).",
-    "Added dynamic business health, revenue, traffic, taxes, trade disruptions & closures tracked in the Town Hall District Commerce Ledger.",
-    "Added NpcWorkforce (~90% adult town employment, staggered multi-worker shifts, monthly turnover, rapport-gated manager reveals & rumors).",
-    "Added 3 Civic & Faction Office tracks (Guild Master, Governor, King/Emperor/President) with duties, Code of Conduct & perks in REALM."
+    "Passing shepherds, carters, fishers, miners & hunters can now ask to sit by your field campfire and share news of the long dusk.",
+    "Road pedlars now sell treasure sketches pointing to hidden places near home.",
+    "Combat Log now explains every blow in plain words, including openings, weaknesses, broken stances, and ward absorption vs Block."
   ]
 }
