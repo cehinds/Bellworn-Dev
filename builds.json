@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "645fd471c38eb2a11bacb30baf979ab960872e73",
+      "branch": "chore/trial-1398",
+      "version": "0.1.11.128",
+      "lifetimeBuild": 1398,
+      "id": "e9b2e8d279d1ce74491d",
+      "staged": "2026-12-29T00:29:41.813Z",
+      "downloads": [],
+      "whereToLook": "Inspect Quest Scrolls in your pack, share campfire food for ally banter, check L Local map / N Notes caps, and test audio & rebinds.",
+      "whatsNew": [
+        "Fixed, you asked · World Map Local map & Dialogue Notes now display crisp L / N keyboard caps, and key rebinds work across every view.",
+        "Inspect active Quest Scrolls in your pack with POC/bearer roles & hand-in confirm, and share camp meals for ally banter & morale boosts.",
+        "Unified all audio sources onto one mute/volume bus, routed speech ticks to Voices, enforced Reduced Motion, and persisted combat speed.",
+        "Eliminated per-frame UI/quest/party rebuilds and routed outdoor crowd marches, rain shelter, and seat walks cleanly along NavMesh2D.",
+        "Centralized WorldClock, InteractionReach, RolePalette, PlaceIds, food/notice helpers, and seeded procedural RecoveryScenario templates."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "4403d3bc3e2f80897a4b9af0acc8b210311f6f30",
       "branch": "chore/trial-1397",
       "version": "0.1.11.127",
@@ -120,22 +138,6 @@
         "Overlapping service doors now pick the nearer threshold, and road guards fight on clear ground with support within striking reach.",
         "Journal keeps live home directions above long notes, and stewards guide newcomers to the home records contact and verify sightings.",
         "Sleeping record readers stay off automatic routes; both maps keep Center reachable and respect custom arrow-key remaps."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "2991df8ddce3c899f6cff41df2929fa1023c3e7e",
-      "branch": "chore/trial-1390",
-      "version": "0.1.11.120",
-      "lifetimeBuild": 1390,
-      "id": "889f0cdb82374b15c125",
-      "staged": "2026-12-28T19:41:25.359Z",
-      "downloads": [],
-      "whereToLook": "Check hospital wake, companion visitor persistence during room refresh, walk-to-guild escort, and guild registration.",
-      "whatsNew": [
-        "Fixed, you asked · Hospital companion visitor now stays in the ward across TownResidents refreshes and escorts you to the guild.",
-        "Hospital visitor cleanup now preserves your focused target and clears state cleanly when starting or declining the guild escort.",
-        "Duplicate resident spawning is skipped when your companion is already visiting in the hospital ward."
       ]
     },
     {
