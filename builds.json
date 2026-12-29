@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "4d2cce600be80f844e8e991215f8d873dfb8a86d",
+      "branch": "chore/trial-1413",
+      "version": "0.1.11.143",
+      "lifetimeBuild": 1413,
+      "id": "0792621ad298ecadde7f",
+      "staged": "2026-12-29T16:02:51.429Z",
+      "downloads": [],
+      "whereToLook": "Test clicking the visible innkeeper across counters (approaching the open customer edge) and smooth WebGL2 figure portrait rendering.",
+      "whatsNew": [
+        "Fixed, you asked · Clicking the visible innkeeper or counter keeper now serves the click cleanly and walks to the open customer edge.",
+        "Restored the active render target before releasing resolved figure portrait buffers for cleaner WebGL2 portrait stability."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "24a673a81be157781efaca956c90c7de6631442b",
       "branch": "chore/trial-1412",
       "version": "0.1.11.142",
@@ -112,24 +127,6 @@
         "Visit the expanded Town Hall, speak with townspeople and watch the guards respond to danger.",
         "Use formation cover, opportunity strikes and shaped attacks. Upgrade sneak and ambush tactics on the usual upgrade page.",
         "Open and close Places and People on the map. Choose when to answer a companion's offer to practice."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "5583b23af68c1deb108a17fc01c5046cc9fe8321",
-      "branch": "chore/trial-1404",
-      "version": "0.1.11.134",
-      "lifetimeBuild": 1404,
-      "id": "421800b425ce57c8ada1",
-      "staged": "2026-12-29T06:34:47.044Z",
-      "downloads": [],
-      "whereToLook": "Test universal object triggers & outlines, rented inn room markers, training pace/until-tired, HUD auto-fade, LT+RT, and Bestiary.",
-      "whatsNew": [
-        "Fixed, you asked · All 3D interactable props (beds, desks, doors, chests, packs) now use bound trigger volumes & exact outlines.",
-        "Paid inn rooms now mark your doorway, bed, minimap & Local Map in gold with a Sleep until morning prompt from any side of the bed.",
-        "All training modes add Fast Forward (1x/2x/4x) & Normal speed controls plus sleep-style Train until tired fade-to-black simulation.",
-        "Hero top-left vitals & minimap now auto-fade cleanly (with idle/indoors Settings, 3-state minimap size cycle & configurable LT+RT chords).",
-        "Bestiary & People tabs now show only foes fought/studied and people met (no unmet families or placeholders) with unclipped headers."
       ]
     },
     {

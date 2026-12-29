@@ -1,0 +1,162 @@
+{
+  "loader": "tri1413.loader.js",
+  "framework": "tri1413.framework.js.unityweb",
+  "wasm": "tri1413.wasm.unityweb",
+  "version": "0.1.11.143",
+  "lifetimeBuild": 1413,
+  "data": "tri1413.data.unityweb",
+  "dataBytes": 402024337,
+  "parts": [
+    "tri1413.data.unityweb.000.bin",
+    "tri1413.data.unityweb.001.bin",
+    "tri1413.data.unityweb.002.bin",
+    "tri1413.data.unityweb.003.bin",
+    "tri1413.data.unityweb.004.bin",
+    "tri1413.data.unityweb.005.bin",
+    "tri1413.data.unityweb.006.bin",
+    "tri1413.data.unityweb.007.bin",
+    "tri1413.data.unityweb.008.bin",
+    "tri1413.data.unityweb.009.bin",
+    "tri1413.data.unityweb.010.bin",
+    "tri1413.data.unityweb.011.bin",
+    "tri1413.data.unityweb.012.bin",
+    "tri1413.data.unityweb.013.bin",
+    "tri1413.data.unityweb.014.bin",
+    "tri1413.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24536977
+  ],
+  "partSha256": [
+    "16a19a6255f6eabe590eb860742690a67168ca0410a95c617924809e07316e7c",
+    "4aa5ba242d1a80d1c985252d1a2ca30a2e027e24baa23d44791a8417bf36b28e",
+    "f3093590812a8557d95e14ff47b971ed2a6b9f402af21ce44304286a5a5c378d",
+    "d2728214d088dad6f55bae9c3d4b6acd1cbd717a956384cbe8fa6564435e6038",
+    "aa79b0efcc655c6220863a422948a5e8773a4a60ef6947adf16e0722347fa87f",
+    "2467109723f66c289880d3ce4fd120643c39145abbb4b5b57445a8cb8464c457",
+    "f46df746ca53d4ab498387e3a80dceeefbc01c0361d372f120c7cf67b61fcb36",
+    "97934ea08aeeeae246b2e89e978b4d453752bea94137825361162d52d999e002",
+    "18492c9b453c6e776dcaa87ba6eec5f1d4a3ccc0c9be960e35ddc38c754e0664",
+    "c01d4ad1e8063dcffd69bd080347cdc0804453405c9ade1610a2b1ff24bd391b",
+    "fd7e41bdd4dcc6ebf4c077ac6de2b5c10e7ff85d4a3f2c1c597a1577cf45c2b0",
+    "5569d206c8a22054686f1396f1523ed86be6db83bbf62dd72a37f3d888b09259",
+    "a224ef473d874b5a3f0499858c5150aea90b90e52405c50d410d3ff22bce8b1d",
+    "ad120567d551fabb15c0d9a1639282ad41af4a854d88268bfe06b3686b9c2499",
+    "98d36a5433deaa4e419e91331dd71e5adcf9c0be85f95d1fe979efb06711c88e",
+    "22304080eae5c4875bb0d34ed4b5f78d5895d26590733721b67c7b2ac17bcd5a"
+  ],
+  "id": "0792621ad298ecadde7f",
+  "channel": "dev",
+  "source": "4d2cce600be80f844e8e991215f8d873dfb8a86d",
+  "branch": "chore/trial-1413",
+  "staged": "2026-12-29T16:02:51.429Z",
+  "downloads": [],
+  "whereToLook": "Test clicking the visible innkeeper across counters (approaching the open customer edge) and smooth WebGL2 figure portrait rendering.",
+  "whatsNew": [
+    "Fixed, you asked · Clicking the visible innkeeper or counter keeper now serves the click cleanly and walks to the open customer edge.",
+    "Restored the active render target before releasing resolved figure portrait buffers for cleaner WebGL2 portrait stability."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0792621ad298ecadde7f",
+    "rawSha256": "faf9071972a204091370967251eeea3343de191b9be870df3208c42570785b41",
+    "dataBytes": 402024337,
+    "parts": [
+      {
+        "sha256": "16a19a6255f6eabe590eb860742690a67168ca0410a95c617924809e07316e7c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4aa5ba242d1a80d1c985252d1a2ca30a2e027e24baa23d44791a8417bf36b28e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f3093590812a8557d95e14ff47b971ed2a6b9f402af21ce44304286a5a5c378d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d2728214d088dad6f55bae9c3d4b6acd1cbd717a956384cbe8fa6564435e6038",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aa79b0efcc655c6220863a422948a5e8773a4a60ef6947adf16e0722347fa87f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2467109723f66c289880d3ce4fd120643c39145abbb4b5b57445a8cb8464c457",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f46df746ca53d4ab498387e3a80dceeefbc01c0361d372f120c7cf67b61fcb36",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "97934ea08aeeeae246b2e89e978b4d453752bea94137825361162d52d999e002",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "18492c9b453c6e776dcaa87ba6eec5f1d4a3ccc0c9be960e35ddc38c754e0664",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c01d4ad1e8063dcffd69bd080347cdc0804453405c9ade1610a2b1ff24bd391b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fd7e41bdd4dcc6ebf4c077ac6de2b5c10e7ff85d4a3f2c1c597a1577cf45c2b0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5569d206c8a22054686f1396f1523ed86be6db83bbf62dd72a37f3d888b09259",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a224ef473d874b5a3f0499858c5150aea90b90e52405c50d410d3ff22bce8b1d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ad120567d551fabb15c0d9a1639282ad41af4a854d88268bfe06b3686b9c2499",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "98d36a5433deaa4e419e91331dd71e5adcf9c0be85f95d1fe979efb06711c88e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "22304080eae5c4875bb0d34ed4b5f78d5895d26590733721b67c7b2ac17bcd5a",
+        "bytes": 24536977,
+        "shared": false
+      }
+    ]
+  }
+}

@@ -1,16 +1,15 @@
 {
   "channel": "dev",
-  "source": "24a673a81be157781efaca956c90c7de6631442b",
-  "branch": "chore/trial-1412",
-  "version": "0.1.11.142",
-  "lifetimeBuild": 1412,
-  "id": "77c6a243472ccf5f8dcf",
-  "staged": "2026-12-29T15:37:08.080Z",
+  "source": "4d2cce600be80f844e8e991215f8d873dfb8a86d",
+  "branch": "chore/trial-1413",
+  "version": "0.1.11.143",
+  "lifetimeBuild": 1413,
+  "id": "0792621ad298ecadde7f",
+  "staged": "2026-12-29T16:02:51.429Z",
   "downloads": [],
-  "whereToLook": "Try recruiting Harl or roadmates while already traveling with a companion, and grow your party up to 10 with realistic willingness.",
+  "whereToLook": "Test clicking the visible innkeeper across counters (approaching the open customer edge) and smooth WebGL2 figure portrait rendering.",
   "whatsNew": [
-    "Fixed, you asked · Removed the 1-companion hard block (You've somebody along already) and raised max party size to 10 (hero + 9 allies).",
-    "Added a deterministic diminishing willingness curve so most NPCs readily join small parties but prefer not to join large crowds.",
-    "Expanded 9-follower field formation offsets, multi-companion saves, and varied in-character refusal lines for large or full companies."
+    "Fixed, you asked · Clicking the visible innkeeper or counter keeper now serves the click cleanly and walks to the open customer edge.",
+    "Restored the active render target before releasing resolved figure portrait buffers for cleaner WebGL2 portrait stability."
   ]
 }
