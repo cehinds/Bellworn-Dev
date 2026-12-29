@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "224e6aeef31c4248c52a8f5b08a4c4d166d3dbc5",
+      "branch": "chore/trial-1418",
+      "version": "0.1.11.148",
+      "lifetimeBuild": 1418,
+      "id": "e315a13bc4eda2c888e3",
+      "staged": "2026-12-29T19:24:05.933Z",
+      "downloads": [],
+      "whereToLook": "Click the upper flames of an exposed inn hearth to interact with the fire, and visit Highwater's Town Hall council chamber.",
+      "whatsNew": [
+        "Fixed, you asked · Clicking the visible upper flame of an exposed inn hearth now picks the hearth cleanly above its floor footprint.",
+        "Matched the Highwater council chamber layout to its grand hall and entrance for clean interior navigation."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
       "branch": "chore/trial-1417",
       "version": "0.1.11.147",
@@ -107,22 +122,6 @@
         "Fixed, you asked · Rexstack, Highwater & generated towns now default open (95%+ open) with zero routine Morning watch lockouts.",
         "Every closed city gate window now runs a deterministic 2-5 in-game hour timer and opens automatically once that window expires.",
         "Pinned an exterior Gate Guard outside every closed gate (exempt from wandering) and added direct hail-the-watch on closed gates."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c95753830b48e36680ce0e3707aba43eb02813b2",
-      "branch": "chore/trial-1410",
-      "version": "0.1.11.140",
-      "lifetimeBuild": 1410,
-      "id": "122e880034712ee94878",
-      "staged": "2026-12-29T14:31:56.142Z",
-      "downloads": [],
-      "whereToLook": "Check WebGL2 stability in Sunken Abbey & room transitions, zero /favicon.ico 404s, and sculpted Fight/Run caps on travel encounters.",
-      "whatsNew": [
-        "Fixed, you asked · Eliminated WebGL2 AsyncGPUReadback TempJob 4-frame leaks and READ-usage buffer warnings across portraits & combat.",
-        "Added a defensive re-entrancy guard in CompanionStance.SuggestedStance alongside the Sunken Abbey stair recursion fix.",
-        "Travel encounter Fight and Run prompts now use sculpted ActionButtonCap buttons, and web pages ship a real /favicon.ico (zero 404s)."
       ]
     },
     {

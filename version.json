@@ -1,16 +1,15 @@
 {
   "channel": "dev",
-  "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
-  "branch": "chore/trial-1417",
-  "version": "0.1.11.147",
-  "lifetimeBuild": 1417,
-  "id": "5e968c2b0c99d9ba41b2",
-  "staged": "2026-12-29T19:03:01.396Z",
+  "source": "224e6aeef31c4248c52a8f5b08a4c4d166d3dbc5",
+  "branch": "chore/trial-1418",
+  "version": "0.1.11.148",
+  "lifetimeBuild": 1418,
+  "id": "e315a13bc4eda2c888e3",
+  "staged": "2026-12-29T19:24:05.933Z",
   "downloads": [],
-  "whereToLook": "Open Skills or Classes from Character Sheet (map-style controller nav, zero screen switching), and check Realm & Logs LT/RT in Journal.",
+  "whereToLook": "Click the upper flames of an exposed inn hearth to interact with the fire, and visit Highwater's Town Hall council chamber.",
   "whatsNew": [
-    "Fixed, you asked · Mastery & Class Trees now open as BaseModal overlays over Character Sheet with map-style stick/D-pad/zoom nav.",
-    "Character Sheet now shows your current Class with direct Skills and Classes modal buttons, sculpted caps & hierarchical (B) Back.",
-    "Moved REALM into top-level Journal tabs and unified Talks, Rumors, Notes & Combat Log into one Logs tab with LT/RT sub-tab cycling."
+    "Fixed, you asked · Clicking the visible upper flame of an exposed inn hearth now picks the hearth cleanly above its floor footprint.",
+    "Matched the Highwater council chamber layout to its grand hall and entrance for clean interior navigation."
   ]
 }

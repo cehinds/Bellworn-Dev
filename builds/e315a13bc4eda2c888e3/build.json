@@ -1,0 +1,162 @@
+{
+  "loader": "tri1418.loader.js",
+  "framework": "tri1418.framework.js.unityweb",
+  "wasm": "tri1418.wasm.unityweb",
+  "version": "0.1.11.148",
+  "lifetimeBuild": 1418,
+  "data": "tri1418.data.unityweb",
+  "dataBytes": 402027879,
+  "parts": [
+    "tri1418.data.unityweb.000.bin",
+    "tri1418.data.unityweb.001.bin",
+    "tri1418.data.unityweb.002.bin",
+    "tri1418.data.unityweb.003.bin",
+    "tri1418.data.unityweb.004.bin",
+    "tri1418.data.unityweb.005.bin",
+    "tri1418.data.unityweb.006.bin",
+    "tri1418.data.unityweb.007.bin",
+    "tri1418.data.unityweb.008.bin",
+    "tri1418.data.unityweb.009.bin",
+    "tri1418.data.unityweb.010.bin",
+    "tri1418.data.unityweb.011.bin",
+    "tri1418.data.unityweb.012.bin",
+    "tri1418.data.unityweb.013.bin",
+    "tri1418.data.unityweb.014.bin",
+    "tri1418.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24540519
+  ],
+  "partSha256": [
+    "575d4fd31e921bd6d5937e13ebc0a3b316f436ab6d8c1db726650bd9cc5872b5",
+    "befe44068d7ff1e7f1ffd7b7905153368f5db53b0f11828d4fda33224a60736e",
+    "2e7ca471a366544ae0ffca71a4c21c54abffee9033c3145347321e2e8be7ad20",
+    "38260a1a95c644d37a0ba7ba7ce0b3de130e419629b34c7c3d699bb4ec721fe0",
+    "1155cb69564b79c786ca3554bf324f0c9cf11a100047b1b490630bf2a7a0d5a4",
+    "931007dccbbd1e5a781510697843718874d65520836160c75f243a4b9e8ae8b7",
+    "bb144825aa4cfe28137647e01826b114ccffcc3c78c4ebcb6970e3938a1ad4c2",
+    "2834dbf83893f5bb4f67a39a7862a0744156d7558cb92768b3b021793af99a66",
+    "b8258def423e59c2894c5c677b6c87cd98a25d655a0aa02449ee5d94e600ae0b",
+    "960ad1971faf8193de8b65c91f8d9bfe2df4e7ba92f2e707bfc5d13168eb6676",
+    "913643b3a34c5f5a736e5d4858e69cc43b77501fbfe5d9dcd344ed6476861ae4",
+    "22c76d87cb7f7103ff1b9f4f5920812d9251e91542d611243305b5dbe02d5509",
+    "a2d9e5b7da1203d447e00e02e128347089d336f5740d37663f9da6441fb01add",
+    "72e03654a04ca118dc26443ed8a5244d497003d1de5ba26eb936fa45e6235156",
+    "ae415ea5903f4d84e7b9a32e878de3ec2cd9e441ee8362313de29b1369243162",
+    "430101cb8a2d4d4245ba32c48f907741f37aee6bc56b8bceb9fc102c8c3c5dc7"
+  ],
+  "id": "e315a13bc4eda2c888e3",
+  "channel": "dev",
+  "source": "224e6aeef31c4248c52a8f5b08a4c4d166d3dbc5",
+  "branch": "chore/trial-1418",
+  "staged": "2026-12-29T19:24:05.933Z",
+  "downloads": [],
+  "whereToLook": "Click the upper flames of an exposed inn hearth to interact with the fire, and visit Highwater's Town Hall council chamber.",
+  "whatsNew": [
+    "Fixed, you asked · Clicking the visible upper flame of an exposed inn hearth now picks the hearth cleanly above its floor footprint.",
+    "Matched the Highwater council chamber layout to its grand hall and entrance for clean interior navigation."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "e315a13bc4eda2c888e3",
+    "rawSha256": "536ab3e77d0003539394d87dfaaf6de9d6983583c1d72575727517c7c0438d92",
+    "dataBytes": 402027879,
+    "parts": [
+      {
+        "sha256": "575d4fd31e921bd6d5937e13ebc0a3b316f436ab6d8c1db726650bd9cc5872b5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "befe44068d7ff1e7f1ffd7b7905153368f5db53b0f11828d4fda33224a60736e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2e7ca471a366544ae0ffca71a4c21c54abffee9033c3145347321e2e8be7ad20",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "38260a1a95c644d37a0ba7ba7ce0b3de130e419629b34c7c3d699bb4ec721fe0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1155cb69564b79c786ca3554bf324f0c9cf11a100047b1b490630bf2a7a0d5a4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "931007dccbbd1e5a781510697843718874d65520836160c75f243a4b9e8ae8b7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bb144825aa4cfe28137647e01826b114ccffcc3c78c4ebcb6970e3938a1ad4c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2834dbf83893f5bb4f67a39a7862a0744156d7558cb92768b3b021793af99a66",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b8258def423e59c2894c5c677b6c87cd98a25d655a0aa02449ee5d94e600ae0b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "960ad1971faf8193de8b65c91f8d9bfe2df4e7ba92f2e707bfc5d13168eb6676",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "913643b3a34c5f5a736e5d4858e69cc43b77501fbfe5d9dcd344ed6476861ae4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "22c76d87cb7f7103ff1b9f4f5920812d9251e91542d611243305b5dbe02d5509",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a2d9e5b7da1203d447e00e02e128347089d336f5740d37663f9da6441fb01add",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "72e03654a04ca118dc26443ed8a5244d497003d1de5ba26eb936fa45e6235156",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ae415ea5903f4d84e7b9a32e878de3ec2cd9e441ee8362313de29b1369243162",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "430101cb8a2d4d4245ba32c48f907741f37aee6bc56b8bceb9fc102c8c3c5dc7",
+        "bytes": 24540519,
+        "shared": false
+      }
+    ]
+  }
+}
