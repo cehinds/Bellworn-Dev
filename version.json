@@ -1,16 +1,18 @@
 {
   "channel": "dev",
-  "source": "246bec69c3ade94fc9d4691e8d597b34e8ac5839",
-  "branch": "chore/trial-1396",
-  "version": "0.1.11.126",
-  "lifetimeBuild": 1396,
-  "id": "7463e3de2bd3dccdfc84",
-  "staged": "2026-12-28T23:39:12.360Z",
+  "source": "4403d3bc3e2f80897a4b9af0acc8b210311f6f30",
+  "branch": "chore/trial-1397",
+  "version": "0.1.11.127",
+  "lifetimeBuild": 1397,
+  "id": "70c5d737d45137f604c4",
+  "staged": "2026-12-29T00:07:28.969Z",
   "downloads": [],
-  "whereToLook": "Open the Local Map modal from the World Map to check its header divider & clipped room bounds, and check console for clean WebGL boot.",
+  "whereToLook": "Check 3D staged construction/farms & civic props, NPC work props & War Table, WebGL FPS smoothness, unified modals, and HUD polish.",
   "whatsNew": [
-    "Fixed, you asked · Local Map modal header now separates the room title from the 'Local map' label with a clean divider and gap.",
-    "Local Map modal rendering now clips room floors, walls, markers, and goal pins strictly inside the framed modal viewport.",
-    "Eliminated all 38 WebGL boot audio metadata warnings by disabling preloadAudioData on Canticle/Score/Toll clips and deferring boot warm."
+    "Fixed, you asked · WebGL perf pass eliminates READ-buffer stalls, smooths shader/surface hitches, batches town shadows, and trims GC.",
+    "Active construction, 3-month farms, destruction rubble, festival/curfew street props, and escorted delegations now render in 3D.",
+    "NPCs carry shift work props, Town Halls add an in-world Governor's War Table, and town criers ring bells to gather reacting crowds.",
+    "All modals now share one BaseModal chrome respecting Tap/Hold confirm, and prompts use single-source ActionButtonCap mapped keys.",
+    "Hardened ally subtitle/prompt spacing, 48px class badges, smooth bridge/gate road centering, hospital escort banter, and creation UI."
   ]
 }

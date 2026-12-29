@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "4403d3bc3e2f80897a4b9af0acc8b210311f6f30",
+      "branch": "chore/trial-1397",
+      "version": "0.1.11.127",
+      "lifetimeBuild": 1397,
+      "id": "70c5d737d45137f604c4",
+      "staged": "2026-12-29T00:07:28.969Z",
+      "downloads": [],
+      "whereToLook": "Check 3D staged construction/farms & civic props, NPC work props & War Table, WebGL FPS smoothness, unified modals, and HUD polish.",
+      "whatsNew": [
+        "Fixed, you asked · WebGL perf pass eliminates READ-buffer stalls, smooths shader/surface hitches, batches town shadows, and trims GC.",
+        "Active construction, 3-month farms, destruction rubble, festival/curfew street props, and escorted delegations now render in 3D.",
+        "NPCs carry shift work props, Town Halls add an in-world Governor's War Table, and town criers ring bells to gather reacting crowds.",
+        "All modals now share one BaseModal chrome respecting Tap/Hold confirm, and prompts use single-source ActionButtonCap mapped keys.",
+        "Hardened ally subtitle/prompt spacing, 48px class badges, smooth bridge/gate road centering, hospital escort banter, and creation UI."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "246bec69c3ade94fc9d4691e8d597b34e8ac5839",
       "branch": "chore/trial-1396",
       "version": "0.1.11.126",
@@ -118,24 +136,6 @@
         "Fixed, you asked · Hospital companion visitor now stays in the ward across TownResidents refreshes and escorts you to the guild.",
         "Hospital visitor cleanup now preserves your focused target and clears state cleanly when starting or declining the guild escort.",
         "Duplicate resident spawning is skipped when your companion is already visiting in the hospital ward."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "87562d7f32dde2bc4f93b6e31dba2017947f01e3",
-      "branch": "chore/trial-1389",
-      "version": "0.1.11.119",
-      "lifetimeBuild": 1389,
-      "id": "5c1e68f521140b1bc797",
-      "staged": "2026-12-28T19:13:31.077Z",
-      "downloads": [],
-      "whereToLook": "Check creation UI, opening battle gear & spells, hospital wake/escort, road-centered NPC pathing, and quest/gate dialogs.",
-      "whatsNew": [
-        "Fixed, you asked · Open-gate NPC leading & cross-border quest markers, plus road-centered NavMesh2D street & party pathing.",
-        "Creation UI adds bordered Customize Class button, single green Confirm highlight, left-side Step 4 Name box, and opening-battle loadouts.",
-        "Hospital morning lets you get up immediately, tracks exact healer debt, and adds a physical visitor who walks you to the guild hall.",
-        "Guild steward now requires party registration before your first quest, and your first party leader offers to stay as main companion.",
-        "Wolf sneak, quiet ground, and town-gate guard encounters now use interactive dialog boxes with choices instead of overworld comments."
       ]
     },
     {

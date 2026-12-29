@@ -1,0 +1,165 @@
+{
+  "loader": "tri1397.loader.js",
+  "framework": "tri1397.framework.js.unityweb",
+  "wasm": "tri1397.wasm.unityweb",
+  "version": "0.1.11.127",
+  "lifetimeBuild": 1397,
+  "data": "tri1397.data.unityweb",
+  "dataBytes": 401892764,
+  "parts": [
+    "tri1397.data.unityweb.000.bin",
+    "tri1397.data.unityweb.001.bin",
+    "tri1397.data.unityweb.002.bin",
+    "tri1397.data.unityweb.003.bin",
+    "tri1397.data.unityweb.004.bin",
+    "tri1397.data.unityweb.005.bin",
+    "tri1397.data.unityweb.006.bin",
+    "tri1397.data.unityweb.007.bin",
+    "tri1397.data.unityweb.008.bin",
+    "tri1397.data.unityweb.009.bin",
+    "tri1397.data.unityweb.010.bin",
+    "tri1397.data.unityweb.011.bin",
+    "tri1397.data.unityweb.012.bin",
+    "tri1397.data.unityweb.013.bin",
+    "tri1397.data.unityweb.014.bin",
+    "tri1397.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24405404
+  ],
+  "partSha256": [
+    "9229de0a0bb44f583851329e664b02e7f7f790187ec0bf0d1531a8b48c4df614",
+    "6117dacffdc840086da4fa603abc6b3e4850b18f7994edd27c733ecd061af226",
+    "627a9b5ea33f36768267f26483ee7682fbc6f4682d8fa52e4a452b5d3fc5582c",
+    "a4b0d96abb3c5467f66e0c83a2e39c2902bf7421304af2962df25a946563cdc6",
+    "b8745e18008f5e88aec770fbb1cd4e4ca616bea7b81b611c69303f4df2c2d3f6",
+    "6187baa43bd06e076e53ea8d26c3bf9cdf498f536dc94ccd27d12461447f3eef",
+    "16f995a342e36d63f7918b8ccde397a40766e8426508978d0bd3589fd57351cd",
+    "dcf0763131717858dd4c4def2b616f4f1e8fb769bf6ca6146fb42a57ed191ade",
+    "bd33d3ef8a5830000ed2f6ef3099f05c52549dc083a00f5621287537fb899b82",
+    "94b1f60432185d96b74813a9cafd86d88ec7173e35d701a226c5444cb6037f35",
+    "54a32a4167a6c89a7c8ed073aba1299a402027b8793e8a9132d05d38c6ff9eee",
+    "01f2d0526c7f44e6fe463f3e7b56d4a5c875768162c57acd0b88c4101f974bb6",
+    "39c9540a839bfab0754dfba0fcbb062631e0268e5d47bf8cf570c123b861593c",
+    "63efe9fe2d9bd78a7de1603e158bbf1f2778436ee76bd0e39189ba143109bec3",
+    "5ab763dc119b24918c4b5cfcdd4c0d45617a7fb209c1611ee56f62ff2ca26be2",
+    "32445663e1a8cb6dd83d6ad4d011841ef65d1b8cae4ac0977039ce751072fdb2"
+  ],
+  "id": "70c5d737d45137f604c4",
+  "channel": "dev",
+  "source": "4403d3bc3e2f80897a4b9af0acc8b210311f6f30",
+  "branch": "chore/trial-1397",
+  "staged": "2026-12-29T00:07:28.969Z",
+  "downloads": [],
+  "whereToLook": "Check 3D staged construction/farms & civic props, NPC work props & War Table, WebGL FPS smoothness, unified modals, and HUD polish.",
+  "whatsNew": [
+    "Fixed, you asked · WebGL perf pass eliminates READ-buffer stalls, smooths shader/surface hitches, batches town shadows, and trims GC.",
+    "Active construction, 3-month farms, destruction rubble, festival/curfew street props, and escorted delegations now render in 3D.",
+    "NPCs carry shift work props, Town Halls add an in-world Governor's War Table, and town criers ring bells to gather reacting crowds.",
+    "All modals now share one BaseModal chrome respecting Tap/Hold confirm, and prompts use single-source ActionButtonCap mapped keys.",
+    "Hardened ally subtitle/prompt spacing, 48px class badges, smooth bridge/gate road centering, hospital escort banter, and creation UI."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "70c5d737d45137f604c4",
+    "rawSha256": "88b0c3d44770bfad6fa2a15abfbc5ca6a6db6ff522f490081e49489c7521775b",
+    "dataBytes": 401892764,
+    "parts": [
+      {
+        "sha256": "9229de0a0bb44f583851329e664b02e7f7f790187ec0bf0d1531a8b48c4df614",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6117dacffdc840086da4fa603abc6b3e4850b18f7994edd27c733ecd061af226",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "627a9b5ea33f36768267f26483ee7682fbc6f4682d8fa52e4a452b5d3fc5582c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a4b0d96abb3c5467f66e0c83a2e39c2902bf7421304af2962df25a946563cdc6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b8745e18008f5e88aec770fbb1cd4e4ca616bea7b81b611c69303f4df2c2d3f6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6187baa43bd06e076e53ea8d26c3bf9cdf498f536dc94ccd27d12461447f3eef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "16f995a342e36d63f7918b8ccde397a40766e8426508978d0bd3589fd57351cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dcf0763131717858dd4c4def2b616f4f1e8fb769bf6ca6146fb42a57ed191ade",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bd33d3ef8a5830000ed2f6ef3099f05c52549dc083a00f5621287537fb899b82",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "94b1f60432185d96b74813a9cafd86d88ec7173e35d701a226c5444cb6037f35",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "54a32a4167a6c89a7c8ed073aba1299a402027b8793e8a9132d05d38c6ff9eee",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "01f2d0526c7f44e6fe463f3e7b56d4a5c875768162c57acd0b88c4101f974bb6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "39c9540a839bfab0754dfba0fcbb062631e0268e5d47bf8cf570c123b861593c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "63efe9fe2d9bd78a7de1603e158bbf1f2778436ee76bd0e39189ba143109bec3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5ab763dc119b24918c4b5cfcdd4c0d45617a7fb209c1611ee56f62ff2ca26be2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "32445663e1a8cb6dd83d6ad4d011841ef65d1b8cae4ac0977039ce751072fdb2",
+        "bytes": 24405404,
+        "shared": false
+      }
+    ]
+  }
+}
