@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "224e6aeef31c4248c52a8f5b08a4c4d166d3dbc5",
-  "branch": "chore/trial-1418",
-  "version": "0.1.11.148",
-  "lifetimeBuild": 1418,
-  "id": "e315a13bc4eda2c888e3",
-  "staged": "2026-12-29T19:24:05.933Z",
+  "source": "d04f257bf966d05c2b7a36dcf87075fe0a2d870b",
+  "branch": "chore/trial-1419",
+  "version": "0.1.11.149",
+  "lifetimeBuild": 1419,
+  "id": "d1ce6db34c915a9fb9b9",
+  "staged": "2026-12-29T20:48:02.733Z",
   "downloads": [],
-  "whereToLook": "Click the upper flames of an exposed inn hearth to interact with the fire, and visit Highwater's Town Hall council chamber.",
+  "whereToLook": "Ask someone to search the town records, rest past midnight and sleep again. The promised morning stays on the calendar.",
   "whatsNew": [
-    "Fixed, you asked · Clicking the visible upper flame of an exposed inn hearth now picks the hearth cleanly above its floor footprint.",
-    "Matched the Highwater council chamber layout to its grand hall and entrance for clean interior navigation."
+    "In a crowded inn, the reader you need gets a place. If the archivist is recovering, ask another resident to help.",
+    "Splitting a night between two rests no longer skips an appointment. Continue remembers the night you already counted."
   ]
 }
