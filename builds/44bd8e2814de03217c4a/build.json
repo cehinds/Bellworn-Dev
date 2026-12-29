@@ -1,0 +1,163 @@
+{
+  "loader": "tri1411.loader.js",
+  "framework": "tri1411.framework.js.unityweb",
+  "wasm": "tri1411.wasm.unityweb",
+  "version": "0.1.11.141",
+  "lifetimeBuild": 1411,
+  "data": "tri1411.data.unityweb",
+  "dataBytes": 402015827,
+  "parts": [
+    "tri1411.data.unityweb.000.bin",
+    "tri1411.data.unityweb.001.bin",
+    "tri1411.data.unityweb.002.bin",
+    "tri1411.data.unityweb.003.bin",
+    "tri1411.data.unityweb.004.bin",
+    "tri1411.data.unityweb.005.bin",
+    "tri1411.data.unityweb.006.bin",
+    "tri1411.data.unityweb.007.bin",
+    "tri1411.data.unityweb.008.bin",
+    "tri1411.data.unityweb.009.bin",
+    "tri1411.data.unityweb.010.bin",
+    "tri1411.data.unityweb.011.bin",
+    "tri1411.data.unityweb.012.bin",
+    "tri1411.data.unityweb.013.bin",
+    "tri1411.data.unityweb.014.bin",
+    "tri1411.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24528467
+  ],
+  "partSha256": [
+    "c9921c8607c89704e3da60d4cfc0c2b5955058717ed2f566c8bd902bc0bfbfcd",
+    "b39bff5ef0a4a4c07bd094519aabab66d07c98ac245cc6ba7d1fefc63c47ead9",
+    "2a98a592d085ef13bc865a6212db3fcdb3b50d64d1f428683105978a8a399bba",
+    "39c9c271c6c168637c0bec9fb0c91d86f0a3bee8a4be6a6e737349031fe3500c",
+    "c9e7aaec7371cac8e27686dca3c33ed29411ba6ef05d1525e532cac708e2430c",
+    "6651dbd1fcff9a07a729bd68bd60bfdd93dbe5d4cbb0dc0ab7c1971273aa7d22",
+    "3965e6ab4636f61bac34eec6a51497ce6d0fc1f0d210f09530a4702099ce8383",
+    "516d6894184b5ec2045635fdbc4c7d50d976b3f511af4c82bf90670c70b7d2aa",
+    "bfc14ac9f8953ac5c87d4e58ea915c43937de00c63a0fb0aabcbab71b6ba656d",
+    "c5a36cb0f7f9e2e7c15839f2201f9f1ecf18ae4ace3fa99fa572d40c400350f5",
+    "067cf47b82a8c8ead82f9ded5d6c37ad73a3e55f884fe6eda85382a83ee42d04",
+    "e1099726e8a58533ea838b40e198e26c7dd3542291498aa1cebbb4d87c6e9714",
+    "f04f140a6a995932231c4c3ef7ec9c99e8f06c8f517b05ecdb65e4d9be98ff9d",
+    "38a8a5ecae48ce2c89cd3382ee2fce7cfa34eec5c7b199ce75b718c7285cec01",
+    "0507377782f301bd6e9826fbf7b8f86431620c5a95f2c7877d0d8471ba093e6d",
+    "ba2b3286bee4b26c25184a1910c8b0675d33e7e5d650dd6cf74674101a002d9a"
+  ],
+  "id": "44bd8e2814de03217c4a",
+  "channel": "dev",
+  "source": "d9c39562ab882aecdb143d5287368e5be1438364",
+  "branch": "chore/trial-1411",
+  "staged": "2026-12-29T15:14:52.875Z",
+  "downloads": [],
+  "whereToLook": "Test Rexstack & generated town gates (open by default, rare closures), 2-5h auto-open windows, exterior Gate Guard & hail-the-watch.",
+  "whatsNew": [
+    "Fixed, you asked · Rexstack, Highwater & generated towns now default open (95%+ open) with zero routine Morning watch lockouts.",
+    "Every closed city gate window now runs a deterministic 2-5 in-game hour timer and opens automatically once that window expires.",
+    "Pinned an exterior Gate Guard outside every closed gate (exempt from wandering) and added direct hail-the-watch on closed gates."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "44bd8e2814de03217c4a",
+    "rawSha256": "87355419f48c6858de1f4091677fa4582d19b9180761863d1f8f677a82615745",
+    "dataBytes": 402015827,
+    "parts": [
+      {
+        "sha256": "c9921c8607c89704e3da60d4cfc0c2b5955058717ed2f566c8bd902bc0bfbfcd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b39bff5ef0a4a4c07bd094519aabab66d07c98ac245cc6ba7d1fefc63c47ead9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a98a592d085ef13bc865a6212db3fcdb3b50d64d1f428683105978a8a399bba",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "39c9c271c6c168637c0bec9fb0c91d86f0a3bee8a4be6a6e737349031fe3500c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c9e7aaec7371cac8e27686dca3c33ed29411ba6ef05d1525e532cac708e2430c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6651dbd1fcff9a07a729bd68bd60bfdd93dbe5d4cbb0dc0ab7c1971273aa7d22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3965e6ab4636f61bac34eec6a51497ce6d0fc1f0d210f09530a4702099ce8383",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "516d6894184b5ec2045635fdbc4c7d50d976b3f511af4c82bf90670c70b7d2aa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bfc14ac9f8953ac5c87d4e58ea915c43937de00c63a0fb0aabcbab71b6ba656d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c5a36cb0f7f9e2e7c15839f2201f9f1ecf18ae4ace3fa99fa572d40c400350f5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "067cf47b82a8c8ead82f9ded5d6c37ad73a3e55f884fe6eda85382a83ee42d04",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e1099726e8a58533ea838b40e198e26c7dd3542291498aa1cebbb4d87c6e9714",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f04f140a6a995932231c4c3ef7ec9c99e8f06c8f517b05ecdb65e4d9be98ff9d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "38a8a5ecae48ce2c89cd3382ee2fce7cfa34eec5c7b199ce75b718c7285cec01",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0507377782f301bd6e9826fbf7b8f86431620c5a95f2c7877d0d8471ba093e6d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba2b3286bee4b26c25184a1910c8b0675d33e7e5d650dd6cf74674101a002d9a",
+        "bytes": 24528467,
+        "shared": false
+      }
+    ]
+  }
+}
