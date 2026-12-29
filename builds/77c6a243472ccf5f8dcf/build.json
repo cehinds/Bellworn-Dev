@@ -1,0 +1,163 @@
+{
+  "loader": "tri1412.loader.js",
+  "framework": "tri1412.framework.js.unityweb",
+  "wasm": "tri1412.wasm.unityweb",
+  "version": "0.1.11.142",
+  "lifetimeBuild": 1412,
+  "data": "tri1412.data.unityweb",
+  "dataBytes": 402013417,
+  "parts": [
+    "tri1412.data.unityweb.000.bin",
+    "tri1412.data.unityweb.001.bin",
+    "tri1412.data.unityweb.002.bin",
+    "tri1412.data.unityweb.003.bin",
+    "tri1412.data.unityweb.004.bin",
+    "tri1412.data.unityweb.005.bin",
+    "tri1412.data.unityweb.006.bin",
+    "tri1412.data.unityweb.007.bin",
+    "tri1412.data.unityweb.008.bin",
+    "tri1412.data.unityweb.009.bin",
+    "tri1412.data.unityweb.010.bin",
+    "tri1412.data.unityweb.011.bin",
+    "tri1412.data.unityweb.012.bin",
+    "tri1412.data.unityweb.013.bin",
+    "tri1412.data.unityweb.014.bin",
+    "tri1412.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24526057
+  ],
+  "partSha256": [
+    "d4e5fc2ad185b4a2ba5e17bf0703cee52042b941c9b5f1a0127439c81477b73e",
+    "f05b8849bd577b721aab12dada8fc0a99acdd5e9b790b602bd24c95883a12160",
+    "ef053ca65133c3ec22e9cbaf4f9324d862a882943635547b2287f1528b8ef14c",
+    "79e11926c513ab4f66a0e1c2cc4fb9d05f99b871c114c640164cc08c94b94a07",
+    "dd3578525b816cc8a692fb15f4fc8a12124dadbd8949ef290fc2b684bc8d1e4c",
+    "2ecda6e73bb471265b21d966e3ab4cc4c2bf1f9a923daf9c042b292171b350a4",
+    "f24b338abf4b89b306fd2d834a1864d1a372384d777a42c91b04ff965550dc6e",
+    "ee3775d5481853693d3c68bda109cbb24f3b36d48c5874c95c187c7492629ca2",
+    "a7a120bb3cd7a07a63fdc8147af1645d4479fb4dda3956fcdd7a727fa6d6738d",
+    "ef7e0bdf27b0d223b353a993ee9a67a68e4611cfc0c2d0f05f39791bea541044",
+    "c978d1311a0cfaf5815eebabf2c817bac59f782765b7000d0d46fd2f11704be8",
+    "d44558a72e0ec33e9a2f2e8d36a2f38478a4facc55e9abe76197a2698e1184b9",
+    "d50c58aaa99efbf2da5e514e80c07fcf321ebb63f0832e2dc87d0b979f3e9494",
+    "564cb7e597fc4c7672ee2d4b0a4b4726860073eafe6988a2fbfde513ae8ae192",
+    "2aab7bc511bbd8291ffdab1907270dea24ed0b354f0843569850ff69f9b9daf3",
+    "efc2272e0a5103f069e2c672831561583d680b131197323d6e3b4f73f85599a0"
+  ],
+  "id": "77c6a243472ccf5f8dcf",
+  "channel": "dev",
+  "source": "24a673a81be157781efaca956c90c7de6631442b",
+  "branch": "chore/trial-1412",
+  "staged": "2026-12-29T15:37:08.080Z",
+  "downloads": [],
+  "whereToLook": "Try recruiting Harl or roadmates while already traveling with a companion, and grow your party up to 10 with realistic willingness.",
+  "whatsNew": [
+    "Fixed, you asked · Removed the 1-companion hard block (You've somebody along already) and raised max party size to 10 (hero + 9 allies).",
+    "Added a deterministic diminishing willingness curve so most NPCs readily join small parties but prefer not to join large crowds.",
+    "Expanded 9-follower field formation offsets, multi-companion saves, and varied in-character refusal lines for large or full companies."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "77c6a243472ccf5f8dcf",
+    "rawSha256": "ada6336ed2f1f8b2e41fe221df517bab3afa80131421a8b36f0186cb0d224ce0",
+    "dataBytes": 402013417,
+    "parts": [
+      {
+        "sha256": "d4e5fc2ad185b4a2ba5e17bf0703cee52042b941c9b5f1a0127439c81477b73e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f05b8849bd577b721aab12dada8fc0a99acdd5e9b790b602bd24c95883a12160",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ef053ca65133c3ec22e9cbaf4f9324d862a882943635547b2287f1528b8ef14c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "79e11926c513ab4f66a0e1c2cc4fb9d05f99b871c114c640164cc08c94b94a07",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dd3578525b816cc8a692fb15f4fc8a12124dadbd8949ef290fc2b684bc8d1e4c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2ecda6e73bb471265b21d966e3ab4cc4c2bf1f9a923daf9c042b292171b350a4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f24b338abf4b89b306fd2d834a1864d1a372384d777a42c91b04ff965550dc6e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ee3775d5481853693d3c68bda109cbb24f3b36d48c5874c95c187c7492629ca2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a7a120bb3cd7a07a63fdc8147af1645d4479fb4dda3956fcdd7a727fa6d6738d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ef7e0bdf27b0d223b353a993ee9a67a68e4611cfc0c2d0f05f39791bea541044",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c978d1311a0cfaf5815eebabf2c817bac59f782765b7000d0d46fd2f11704be8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d44558a72e0ec33e9a2f2e8d36a2f38478a4facc55e9abe76197a2698e1184b9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d50c58aaa99efbf2da5e514e80c07fcf321ebb63f0832e2dc87d0b979f3e9494",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "564cb7e597fc4c7672ee2d4b0a4b4726860073eafe6988a2fbfde513ae8ae192",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2aab7bc511bbd8291ffdab1907270dea24ed0b354f0843569850ff69f9b9daf3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "efc2272e0a5103f069e2c672831561583d680b131197323d6e3b4f73f85599a0",
+        "bytes": 24526057,
+        "shared": false
+      }
+    ]
+  }
+}

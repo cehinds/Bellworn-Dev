@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "24a673a81be157781efaca956c90c7de6631442b",
+      "branch": "chore/trial-1412",
+      "version": "0.1.11.142",
+      "lifetimeBuild": 1412,
+      "id": "77c6a243472ccf5f8dcf",
+      "staged": "2026-12-29T15:37:08.080Z",
+      "downloads": [],
+      "whereToLook": "Try recruiting Harl or roadmates while already traveling with a companion, and grow your party up to 10 with realistic willingness.",
+      "whatsNew": [
+        "Fixed, you asked · Removed the 1-companion hard block (You've somebody along already) and raised max party size to 10 (hero + 9 allies).",
+        "Added a deterministic diminishing willingness curve so most NPCs readily join small parties but prefer not to join large crowds.",
+        "Expanded 9-follower field formation offsets, multi-companion saves, and varied in-character refusal lines for large or full companies."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "d9c39562ab882aecdb143d5287368e5be1438364",
       "branch": "chore/trial-1411",
       "version": "0.1.11.141",
@@ -114,22 +130,6 @@
         "All training modes add Fast Forward (1x/2x/4x) & Normal speed controls plus sleep-style Train until tired fade-to-black simulation.",
         "Hero top-left vitals & minimap now auto-fade cleanly (with idle/indoors Settings, 3-state minimap size cycle & configurable LT+RT chords).",
         "Bestiary & People tabs now show only foes fought/studied and people met (no unmet families or placeholders) with unclipped headers."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e6c277a1efa0e0d0dd1167a08e435c9b970433ea",
-      "branch": "chore/trial-1403",
-      "version": "0.1.11.133",
-      "lifetimeBuild": 1403,
-      "id": "16cc2aaf18c15e6ea183",
-      "staged": "2026-12-29T06:06:58.130Z",
-      "downloads": [],
-      "whereToLook": "Check the swapped 4-card menu (Journal top, Hero right), companion (!) top outlined dialog choices, and keeping your opening party leader.",
-      "whatsNew": [
-        "Fixed, you asked · Opening party leader now stays in your party when asked to be your main companion (with automatic .132 save heal).",
-        "Strict single-source companion (!) cues: any overhead (!) now pins its outlined (!) option at the top of dialog and clears once heard.",
-        "Swapped the 4-card diamond menu so Journal sits on Top (Up) and Hero sits on the Right (Left = Items, Down = Map) with WASD support."
       ]
     },
     {

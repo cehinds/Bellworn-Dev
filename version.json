@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "d9c39562ab882aecdb143d5287368e5be1438364",
-  "branch": "chore/trial-1411",
-  "version": "0.1.11.141",
-  "lifetimeBuild": 1411,
-  "id": "44bd8e2814de03217c4a",
-  "staged": "2026-12-29T15:14:52.875Z",
+  "source": "24a673a81be157781efaca956c90c7de6631442b",
+  "branch": "chore/trial-1412",
+  "version": "0.1.11.142",
+  "lifetimeBuild": 1412,
+  "id": "77c6a243472ccf5f8dcf",
+  "staged": "2026-12-29T15:37:08.080Z",
   "downloads": [],
-  "whereToLook": "Test Rexstack & generated town gates (open by default, rare closures), 2-5h auto-open windows, exterior Gate Guard & hail-the-watch.",
+  "whereToLook": "Try recruiting Harl or roadmates while already traveling with a companion, and grow your party up to 10 with realistic willingness.",
   "whatsNew": [
-    "Fixed, you asked · Rexstack, Highwater & generated towns now default open (95%+ open) with zero routine Morning watch lockouts.",
-    "Every closed city gate window now runs a deterministic 2-5 in-game hour timer and opens automatically once that window expires.",
-    "Pinned an exterior Gate Guard outside every closed gate (exempt from wandering) and added direct hail-the-watch on closed gates."
+    "Fixed, you asked · Removed the 1-companion hard block (You've somebody along already) and raised max party size to 10 (hero + 9 allies).",
+    "Added a deterministic diminishing willingness curve so most NPCs readily join small parties but prefer not to join large crowds.",
+    "Expanded 9-follower field formation offsets, multi-companion saves, and varied in-character refusal lines for large or full companies."
   ]
 }
