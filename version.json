@@ -1,15 +1,17 @@
 {
   "channel": "dev",
-  "source": "50aa650428ee1eb680d4772764095134b9220e0b",
-  "branch": "chore/trial-1420",
-  "version": "0.1.11.150",
-  "lifetimeBuild": 1420,
-  "id": "2bea934e7a3c9a2166c2",
-  "staged": "2026-12-29T21:15:52.410Z",
+  "source": "2d25eeedde48135d1a7a6499e25f40510839dd7a",
+  "branch": "chore/trial-1421",
+  "version": "0.1.11.151",
+  "lifetimeBuild": 1421,
+  "id": "277129f22a5104ab67da",
+  "staged": "2026-12-29T21:51:04.393Z",
   "downloads": [],
-  "whereToLook": "Open Combat Actions (LT + Up) in any battle to use universal Attack (1 SP), Defend (1 SP), and Smash (2 SP) with live previews.",
+  "whereToLook": "Test class-tinted actions (Channel Mana/Second Wind/Feint Step), Class Modal LT/RT progression, background skill XP flow & companion stay.",
   "whatsNew": [
-    "Fixed, you asked · Added universal basic combat actions Attack (1 SP, 2+ dmg), Defend (1 SP, +2+ Block) & Smash (2 SP, 5+ blunt dmg).",
-    "Every character always has Attack, Defend & Smash in Combat Actions (LT + Up) with live stat/status previews and full combat log support."
+    "Fixed, you asked · Added class-tinted scaling signature actions (Channel Mana, Second Wind, Feint Step & subclasses) in Actions.",
+    "Added separate Class Level/XP, Class Tree prepared ability slots, 5 ability categories, Known Trainer learning & every-5-level milestones.",
+    "Added organic background skill XP (weapons, gear, endurance, crafting, tools, speech) with percentage-split class & subclass XP flow.",
+    "Added dynamic companion stay duration (~12h/sunset vs overnight), hidden stay meter (hunger/HP/rest/callouts) & paid/ration stay extension."
   ]
 }
