@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "bb77f1696866339fbfc35619669d9e0d22f17bb2",
-  "branch": "chore/trial-1408",
-  "version": "0.1.11.138",
-  "lifetimeBuild": 1408,
-  "id": "a33ea52fcbca7c2a5f43",
-  "staged": "2026-12-29T11:09:56.698Z",
+  "source": "8f86e2ad71c7ed28bc4d2f2ddbfb90406bf8a7ca",
+  "branch": "chore/trial-1409",
+  "version": "0.1.11.139",
+  "lifetimeBuild": 1409,
+  "id": "5e358e8093cf7adbdc01",
+  "staged": "2026-12-29T13:20:10.504Z",
   "downloads": [],
-  "whereToLook": "Follow your key to The Wagon. The map points upstairs, marks your own bed and shows the way back to your company.",
+  "whereToLook": "Enter the tower from the rope market. Help at the pump to drain the cistern, or buy a lift ticket you can use again.",
   "whatsNew": [
-    "Find a city map at The Last Crossing's counter. Use Q and E or the bumpers to choose how to rest.",
-    "A change to experienced allies leaves fights already in progress on the rules they started with.",
-    "The Warden names the two crowns in a dispute. Long arrival names leave space for the current quest."
+    "For a new journey, choose the Crusade and the Talking Flame separately in Rules of play. Both start off.",
+    "Read Mother Vesper’s letter in Quest Talks. See the town’s public buildings from an inn counter.",
+    "Rest by the abbey fire and follow the steps to the belfry. Map controls stay distinct after a D-pad change."
   ]
 }

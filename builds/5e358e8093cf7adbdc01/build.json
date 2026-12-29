@@ -1,0 +1,163 @@
+{
+  "loader": "tri1409.loader.js",
+  "framework": "tri1409.framework.js.unityweb",
+  "wasm": "tri1409.wasm.unityweb",
+  "version": "0.1.11.139",
+  "lifetimeBuild": 1409,
+  "data": "tri1409.data.unityweb",
+  "dataBytes": 402009218,
+  "parts": [
+    "tri1409.data.unityweb.000.bin",
+    "tri1409.data.unityweb.001.bin",
+    "tri1409.data.unityweb.002.bin",
+    "tri1409.data.unityweb.003.bin",
+    "tri1409.data.unityweb.004.bin",
+    "tri1409.data.unityweb.005.bin",
+    "tri1409.data.unityweb.006.bin",
+    "tri1409.data.unityweb.007.bin",
+    "tri1409.data.unityweb.008.bin",
+    "tri1409.data.unityweb.009.bin",
+    "tri1409.data.unityweb.010.bin",
+    "tri1409.data.unityweb.011.bin",
+    "tri1409.data.unityweb.012.bin",
+    "tri1409.data.unityweb.013.bin",
+    "tri1409.data.unityweb.014.bin",
+    "tri1409.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24521858
+  ],
+  "partSha256": [
+    "0acbf3046e04f5c7fdbdeb3559340326862549a3fc175ce49244edb7cc628112",
+    "b90bf0745b1b0723251a75dc5e705a5ac8914a25cdd90d293ca25fa85f0e592b",
+    "2557df5889d7c1a300847ead78c760bc481ca4cbe85317844ff2cf69f5d51085",
+    "afb4e69e9c4677c4255b4ac7880843d1e7a157da4a955bbcc7d5f62923057ee8",
+    "161df26c1a8a16abff84fc089e8d44015ca23450af90eb4e9309b4ff20334f0b",
+    "8e6c83b226ea02af15094d387e62ee15b6f3811c63430ac0164ce7a764e78a3b",
+    "d4ac6f7e15d4a29352460fc4764bcd5132a841f7a7d46dc61e166284bedc80c7",
+    "be00d2df5dea4af68ee674a0f3058e22a61e557e8a5bcc873b0ca5093c7a7edd",
+    "2221c5367072f0fc94ffdf75a9dd38e16f9230f202814c507493eeaa17608aef",
+    "13dda499cbe149920d8066810396526b930ae7b7aa3550e16145a40e64664c8a",
+    "8e481998bc8d3114b57aaa8b20b630bc73cb254ff9f2e36aca44e9d1d617e5b2",
+    "80a011d108dd75c532fd8766f4bd8d2481cc941bf58df785e21f0202c72e54cd",
+    "6d5c3b738227a43b7cb821a98bff6bd0168d89be6d3a639f394bdaf3e0b8680a",
+    "c2148eda3940b7b02f5dc589ed8938d4df5dd1f11c635f3df6b7a01842a2e506",
+    "8c4ac46ec7edb4e1df1a1e78bd3502bec11e126e5c4e6d5940eb1d2319b64f2b",
+    "8e007ad6cf25b3826f6191ef9dd558dfe2835358412e4562064a6ffaa6e3b15f"
+  ],
+  "id": "5e358e8093cf7adbdc01",
+  "channel": "dev",
+  "source": "8f86e2ad71c7ed28bc4d2f2ddbfb90406bf8a7ca",
+  "branch": "chore/trial-1409",
+  "staged": "2026-12-29T13:20:10.504Z",
+  "downloads": [],
+  "whereToLook": "Enter the tower from the rope market. Help at the pump to drain the cistern, or buy a lift ticket you can use again.",
+  "whatsNew": [
+    "For a new journey, choose the Crusade and the Talking Flame separately in Rules of play. Both start off.",
+    "Read Mother Vesper’s letter in Quest Talks. See the town’s public buildings from an inn counter.",
+    "Rest by the abbey fire and follow the steps to the belfry. Map controls stay distinct after a D-pad change."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5e358e8093cf7adbdc01",
+    "rawSha256": "f03d8c2d0710561cd41eac78eee3e2088e2397ad4f18c99489a3ad8e5261c375",
+    "dataBytes": 402009218,
+    "parts": [
+      {
+        "sha256": "0acbf3046e04f5c7fdbdeb3559340326862549a3fc175ce49244edb7cc628112",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b90bf0745b1b0723251a75dc5e705a5ac8914a25cdd90d293ca25fa85f0e592b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2557df5889d7c1a300847ead78c760bc481ca4cbe85317844ff2cf69f5d51085",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "afb4e69e9c4677c4255b4ac7880843d1e7a157da4a955bbcc7d5f62923057ee8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "161df26c1a8a16abff84fc089e8d44015ca23450af90eb4e9309b4ff20334f0b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e6c83b226ea02af15094d387e62ee15b6f3811c63430ac0164ce7a764e78a3b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d4ac6f7e15d4a29352460fc4764bcd5132a841f7a7d46dc61e166284bedc80c7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "be00d2df5dea4af68ee674a0f3058e22a61e557e8a5bcc873b0ca5093c7a7edd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2221c5367072f0fc94ffdf75a9dd38e16f9230f202814c507493eeaa17608aef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "13dda499cbe149920d8066810396526b930ae7b7aa3550e16145a40e64664c8a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e481998bc8d3114b57aaa8b20b630bc73cb254ff9f2e36aca44e9d1d617e5b2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80a011d108dd75c532fd8766f4bd8d2481cc941bf58df785e21f0202c72e54cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6d5c3b738227a43b7cb821a98bff6bd0168d89be6d3a639f394bdaf3e0b8680a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c2148eda3940b7b02f5dc589ed8938d4df5dd1f11c635f3df6b7a01842a2e506",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8c4ac46ec7edb4e1df1a1e78bd3502bec11e126e5c4e6d5940eb1d2319b64f2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e007ad6cf25b3826f6191ef9dd558dfe2835358412e4562064a6ffaa6e3b15f",
+        "bytes": 24521858,
+        "shared": false
+      }
+    ]
+  }
+}
