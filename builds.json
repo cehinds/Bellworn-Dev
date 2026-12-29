@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "08ab55773e7e8963f594371761f727e4c6daf1e3",
+      "branch": "chore/trial-1400",
+      "version": "0.1.11.130",
+      "lifetimeBuild": 1400,
+      "id": "f734e1663d7862c826c0",
+      "staged": "2026-12-29T02:27:34.261Z",
+      "downloads": [],
+      "whereToLook": "Try object outlines & hospital escort, lootable camp + leader tactics, Full Journal + Bestiary, NPC anti-spin, and living-world events.",
+      "whatsNew": [
+        "Fixed, you asked · Selection outlines now cover pack, sword, props & doors; hospital escort stays put; wedged NPCs stop & back up.",
+        "Opening food camp is now lootable for packable supplies, with procedural Leader Tactical Briefings and staggered companion subtitle acks.",
+        "4-card Journal opens an Expanded Full Journal with seamless Show-on-Map / Expand toggle, and Bestiary now lives cleanly inside Journal.",
+        "Town Notice Boards, Stage-0 Construction Blueprints, Steward's Seal ruler unlock, and Fire/Raid/Storm destruction + Governor repair loop.",
+        "NPCs physically fulfill critical needs in town, companions share packed camp meals, and highways feature delegations, carts & merchants."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "3cab968b2d72414d7093f686cc5359f5f70475ef",
       "branch": "chore/trial-1399",
       "version": "0.1.11.129",
@@ -119,24 +137,6 @@
         "Interaction targeting now strictly respects wall and door occlusion so targets behind barriers cannot steal focus.",
         "Crowd speech clears around active prompts, mid-walk lead reversals recover smoothly, and steward person replies stay consistent.",
         "Full inns now keep the active records archivist reserved across multi-quest tracking, with on-screen quest captions and party HUD bounds."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "25b4102efd2afadeea261f71851801748593a8ae",
-      "branch": "chore/trial-1392",
-      "version": "0.1.11.122",
-      "lifetimeBuild": 1392,
-      "id": "6905c46f1175dcc5c991",
-      "staged": "2026-12-28T20:45:42.337Z",
-      "downloads": [],
-      "whereToLook": "Check generated inns & guild halls, remapped buttons & map panes, cleaner combat VFX, Rest labels, crowded doors, and town distances.",
-      "whatsNew": [
-        "Fixed, you asked · Generated inns and guild halls now use varied shared layouts, regional crews, city maps, and clean service fronts.",
-        "Remapped button hints, journal tabs, and map panes/center stay consistent; lightning and rubble VFX stay cleanly behind combat HUD.",
-        "Companions cross crowded doors smoothly both ways; town patrols recall at dusk/rain, and inter-town distances/bearings match both ways.",
-        "Road camp prompts, menus, and dialogue now use Rest consistently; bread errand markers, journal reload, and quest notices stay in sync.",
-        "Reloading inside generated service interiors or shuttered towns recovers cleanly, and opening-battle story pacing matches its tuning."
       ]
     },
     {
