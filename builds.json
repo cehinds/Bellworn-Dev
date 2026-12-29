@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "fe1b1589947c7be61698aba433658eaa2f43aa86",
+      "branch": "chore/trial-1406",
+      "version": "0.1.11.136",
+      "lifetimeBuild": 1406,
+      "id": "08586101f0e343921c1b",
+      "staged": "2026-12-29T08:12:43.646Z",
+      "downloads": [],
+      "whereToLook": "Belfry Stair now lets you fight with a trusted companion. Training invitations wait until you speak to your companion.",
+      "whatsNew": [
+        "Fight the Bell Keeper without freezing when a companion chooses how to protect you.",
+        "Trade in larger batches and ask the Guild Steward about contracts and promotion exams.",
+        "Visit the expanded Town Hall, speak with townspeople and watch the guards respond to danger.",
+        "Use formation cover, opportunity strikes and shaped attacks. Upgrade sneak and ambush tactics on the usual upgrade page.",
+        "Open and close Places and People on the map. Choose when to answer a companion's offer to practice."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5583b23af68c1deb108a17fc01c5046cc9fe8321",
       "branch": "chore/trial-1404",
       "version": "0.1.11.134",
@@ -118,24 +136,6 @@
         "Unified all audio sources onto one mute/volume bus, routed speech ticks to Voices, enforced Reduced Motion, and persisted combat speed.",
         "Eliminated per-frame UI/quest/party rebuilds and routed outdoor crowd marches, rain shelter, and seat walks cleanly along NavMesh2D.",
         "Centralized WorldClock, InteractionReach, RolePalette, PlaceIds, food/notice helpers, and seeded procedural RecoveryScenario templates."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "4403d3bc3e2f80897a4b9af0acc8b210311f6f30",
-      "branch": "chore/trial-1397",
-      "version": "0.1.11.127",
-      "lifetimeBuild": 1397,
-      "id": "70c5d737d45137f604c4",
-      "staged": "2026-12-29T00:07:28.969Z",
-      "downloads": [],
-      "whereToLook": "Check 3D staged construction/farms & civic props, NPC work props & War Table, WebGL FPS smoothness, unified modals, and HUD polish.",
-      "whatsNew": [
-        "Fixed, you asked · WebGL perf pass eliminates READ-buffer stalls, smooths shader/surface hitches, batches town shadows, and trims GC.",
-        "Active construction, 3-month farms, destruction rubble, festival/curfew street props, and escorted delegations now render in 3D.",
-        "NPCs carry shift work props, Town Halls add an in-world Governor's War Table, and town criers ring bells to gather reacting crowds.",
-        "All modals now share one BaseModal chrome respecting Tap/Hold confirm, and prompts use single-source ActionButtonCap mapped keys.",
-        "Hardened ally subtitle/prompt spacing, 48px class badges, smooth bridge/gate road centering, hospital escort banter, and creation UI."
       ]
     },
     {
