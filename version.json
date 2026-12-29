@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "ad660a39dca8d91df294bfaf529eea1b146449cc",
-  "branch": "chore/trial-1407",
-  "version": "0.1.11.137",
-  "lifetimeBuild": 1407,
-  "id": "493bd68f3d0352b7aa67",
-  "staged": "2026-12-29T09:47:26.429Z",
+  "source": "bb77f1696866339fbfc35619669d9e0d22f17bb2",
+  "branch": "chore/trial-1408",
+  "version": "0.1.11.138",
+  "lifetimeBuild": 1408,
+  "id": "a33ea52fcbca7c2a5f43",
+  "staged": "2026-12-29T11:09:56.698Z",
   "downloads": [],
-  "whereToLook": "Report the wolves at the bread cart. Your party leader asks for a room and sets a time to meet at the guild map.",
+  "whereToLook": "Follow your key to The Wagon. The map points upstairs, marks your own bed and shows the way back to your company.",
   "whatsNew": [
-    "Follow the leader to find Mother Vesper. If she's away, try her door, ask around or return after dawn.",
-    "First-job directions stay in Quest Talks. Buying food shows the next objective once the innkeeper finishes.",
-    "On the map, RT toggles Places and People, LT toggles the Journal, bumpers switch sections and the right stick zooms."
+    "Find a city map at The Last Crossing's counter. Use Q and E or the bumpers to choose how to rest.",
+    "A change to experienced allies leaves fights already in progress on the rules they started with.",
+    "The Warden names the two crowns in a dispute. Long arrival names leave space for the current quest."
   ]
 }
