@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "0fc52d382b1fcf5c6edd3219835288e10630070a",
+      "branch": "chore/trial-1414",
+      "version": "0.1.11.144",
+      "lifetimeBuild": 1414,
+      "id": "81e121652dd1840d9262",
+      "staged": "2026-12-29T16:25:24.669Z",
+      "downloads": [],
+      "whereToLook": "Approach a closed city gate from outside and verify the gate watch answers your approach cleanly from a comfortable hailing distance.",
+      "whatsNew": [
+        "Fixed, you asked · City gate watch now answers an approach beyond close furniture reach so hailing a closed gate works smoothly.",
+        "Approaching a closed gate from the outer road now triggers the watch prompt reliably without needing to step inside furniture reach."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "4d2cce600be80f844e8e991215f8d873dfb8a86d",
       "branch": "chore/trial-1413",
       "version": "0.1.11.143",
@@ -109,24 +124,6 @@
         "Follow the leader to find Mother Vesper. If she's away, try her door, ask around or return after dawn.",
         "First-job directions stay in Quest Talks. Buying food shows the next objective once the innkeeper finishes.",
         "On the map, RT toggles Places and People, LT toggles the Journal, bumpers switch sections and the right stick zooms."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "fe1b1589947c7be61698aba433658eaa2f43aa86",
-      "branch": "chore/trial-1406",
-      "version": "0.1.11.136",
-      "lifetimeBuild": 1406,
-      "id": "08586101f0e343921c1b",
-      "staged": "2026-12-29T08:12:43.646Z",
-      "downloads": [],
-      "whereToLook": "Belfry Stair now lets you fight with a trusted companion. Training invitations wait until you speak to your companion.",
-      "whatsNew": [
-        "Fight the Bell Keeper without freezing when a companion chooses how to protect you.",
-        "Trade in larger batches and ask the Guild Steward about contracts and promotion exams.",
-        "Visit the expanded Town Hall, speak with townspeople and watch the guards respond to danger.",
-        "Use formation cover, opportunity strikes and shaped attacks. Upgrade sneak and ambush tactics on the usual upgrade page.",
-        "Open and close Places and People on the map. Choose when to answer a companion's offer to practice."
       ]
     },
     {

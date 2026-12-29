@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "4d2cce600be80f844e8e991215f8d873dfb8a86d",
-  "branch": "chore/trial-1413",
-  "version": "0.1.11.143",
-  "lifetimeBuild": 1413,
-  "id": "0792621ad298ecadde7f",
-  "staged": "2026-12-29T16:02:51.429Z",
+  "source": "0fc52d382b1fcf5c6edd3219835288e10630070a",
+  "branch": "chore/trial-1414",
+  "version": "0.1.11.144",
+  "lifetimeBuild": 1414,
+  "id": "81e121652dd1840d9262",
+  "staged": "2026-12-29T16:25:24.669Z",
   "downloads": [],
-  "whereToLook": "Test clicking the visible innkeeper across counters (approaching the open customer edge) and smooth WebGL2 figure portrait rendering.",
+  "whereToLook": "Approach a closed city gate from outside and verify the gate watch answers your approach cleanly from a comfortable hailing distance.",
   "whatsNew": [
-    "Fixed, you asked · Clicking the visible innkeeper or counter keeper now serves the click cleanly and walks to the open customer edge.",
-    "Restored the active render target before releasing resolved figure portrait buffers for cleaner WebGL2 portrait stability."
+    "Fixed, you asked · City gate watch now answers an approach beyond close furniture reach so hailing a closed gate works smoothly.",
+    "Approaching a closed gate from the outer road now triggers the watch prompt reliably without needing to step inside furniture reach."
   ]
 }
