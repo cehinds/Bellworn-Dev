@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5000d8ac6327e1ce3d001a6deb786866875f634a",
+      "branch": "chore/trial-1401",
+      "version": "0.1.11.131",
+      "lifetimeBuild": 1401,
+      "id": "a8cd2a18eaeb560c0ef8",
+      "staged": "2026-12-29T02:53:54.509Z",
+      "downloads": [],
+      "whereToLook": "Check persistent gold & menus in inventory/shops, companion ! cues & class-colored speech outlines, leader pennant, and guild vouch.",
+      "whatsNew": [
+        "Fixed, you asked · Removed redundant View icon; top-right menus and live bottom-right gold now stay visible in inventory, shops & armory.",
+        "Optional companion talks now show an overhead ! cue instead of forcing dialog, while mandatory quest beats engage directly as expected.",
+        "Speaking companions lift with RolePalette class outlines on portraits, bubbles & subtitles, and leader uses one gold pennant icon.",
+        "Full Guild Member status now unlocks only after your party leader submits the opening quest and vouches for you with the guild steward."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "08ab55773e7e8963f594371761f727e4c6daf1e3",
       "branch": "chore/trial-1400",
       "version": "0.1.11.130",
@@ -120,23 +137,6 @@
         "Map adds controller Journal button, right-side modal Local map, 3-layer filter focus, universal pad reach, and flush-fitted 3D beards.",
         "Silenced WebGL audio metadata warnings, fixed next-town teardown/memory leaks, and aligned the bread cart quest marker to the cart.",
         "Strict interior/exterior door clearance and wall-setback structural load rules keep generated doorways and halls cleanly unobstructed."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "de97e8079803a265f474b049e8b7b25d58df5ecb",
-      "branch": "chore/trial-1393",
-      "version": "0.1.11.123",
-      "lifetimeBuild": 1393,
-      "id": "99bf212010dc87f3e72e",
-      "staged": "2026-12-28T21:38:14.020Z",
-      "downloads": [],
-      "whereToLook": "Check class creation drafts, wall-occluded interaction targeting, crowd chatter near prompts, steward replies, and full-inn archivists.",
-      "whatsNew": [
-        "Fixed, you asked · Switching classes during creation now preserves each class's draft choices instead of wiping your previous picks.",
-        "Interaction targeting now strictly respects wall and door occlusion so targets behind barriers cannot steal focus.",
-        "Crowd speech clears around active prompts, mid-walk lead reversals recover smoothly, and steward person replies stay consistent.",
-        "Full inns now keep the active records archivist reserved across multi-quest tracking, with on-screen quest captions and party HUD bounds."
       ]
     },
     {

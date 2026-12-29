@@ -1,0 +1,164 @@
+{
+  "loader": "tri1401.loader.js",
+  "framework": "tri1401.framework.js.unityweb",
+  "wasm": "tri1401.wasm.unityweb",
+  "version": "0.1.11.131",
+  "lifetimeBuild": 1401,
+  "data": "tri1401.data.unityweb",
+  "dataBytes": 401937877,
+  "parts": [
+    "tri1401.data.unityweb.000.bin",
+    "tri1401.data.unityweb.001.bin",
+    "tri1401.data.unityweb.002.bin",
+    "tri1401.data.unityweb.003.bin",
+    "tri1401.data.unityweb.004.bin",
+    "tri1401.data.unityweb.005.bin",
+    "tri1401.data.unityweb.006.bin",
+    "tri1401.data.unityweb.007.bin",
+    "tri1401.data.unityweb.008.bin",
+    "tri1401.data.unityweb.009.bin",
+    "tri1401.data.unityweb.010.bin",
+    "tri1401.data.unityweb.011.bin",
+    "tri1401.data.unityweb.012.bin",
+    "tri1401.data.unityweb.013.bin",
+    "tri1401.data.unityweb.014.bin",
+    "tri1401.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24450517
+  ],
+  "partSha256": [
+    "530e52b31232398f3aa832ddc23fa2d129250ebb1fdc894b77b682154a179f3e",
+    "246503a9ca7ea2bd6ba9989fe52b5fa6dec011488bbb296735c2d5bea79a1e73",
+    "56a20e6e1585e9aec76020c5b9682749282e214260621bf394abccb1de8e5701",
+    "83d796cda8663dd3fdaf93cb0c21957d485aa2d87c2da16795e5a998ea1ce6b1",
+    "f01a5c5af80010e0cdc59f49e6d9bb4e729608f300982ddf782c59f461307b39",
+    "0a46e1f1345c8cb694a0fd0a54c730b9c0e1437bc10643aac7e7df0e322e5da0",
+    "1bf487526a255c66b7f680747d66426c21514f31bf2dba04f81a6fcd85f8b943",
+    "04151aab4377e9ea79740e85d0f6a1d9d8a0ca4d6cff3541ab0b3f0b6f01b857",
+    "5ec94f659d7d7d76b116e3b05b09c6bcabbf89072437717bb50921d3680a9340",
+    "7ff3b80a3eec544fd225a63c16fc8e26ea84a65f7274a90ab475e72233264c69",
+    "8bc6531bd08437cf95d96cf6025e02bf4b5d8b2a2e238b04edf6398b9883db8c",
+    "753c8ef01eac41d129dada943ac4a43220a1c22dd2e5589af333294e0004d28f",
+    "28c920df20f9443f0aac967c61710f2b987c947367caed7275d07d6c58f6be4b",
+    "27a8441aa58664f58bd52b570de8c5ccc07636983c577cc7ecfa0425a4d4cc32",
+    "419d49c2229afc486985606c2a331ab4a8a75696ec10ad2fa47e3c22a66a9725",
+    "505eca4ea7bcdf37184d10598f04c460cf3eb1276862a9f83c182fd57506d522"
+  ],
+  "id": "a8cd2a18eaeb560c0ef8",
+  "channel": "dev",
+  "source": "5000d8ac6327e1ce3d001a6deb786866875f634a",
+  "branch": "chore/trial-1401",
+  "staged": "2026-12-29T02:53:54.509Z",
+  "downloads": [],
+  "whereToLook": "Check persistent gold & menus in inventory/shops, companion ! cues & class-colored speech outlines, leader pennant, and guild vouch.",
+  "whatsNew": [
+    "Fixed, you asked · Removed redundant View icon; top-right menus and live bottom-right gold now stay visible in inventory, shops & armory.",
+    "Optional companion talks now show an overhead ! cue instead of forcing dialog, while mandatory quest beats engage directly as expected.",
+    "Speaking companions lift with RolePalette class outlines on portraits, bubbles & subtitles, and leader uses one gold pennant icon.",
+    "Full Guild Member status now unlocks only after your party leader submits the opening quest and vouches for you with the guild steward."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "a8cd2a18eaeb560c0ef8",
+    "rawSha256": "46de39c7cf87d0a2e9f70a079c2ea670a2aef435604d9ecc899b317ae484863c",
+    "dataBytes": 401937877,
+    "parts": [
+      {
+        "sha256": "530e52b31232398f3aa832ddc23fa2d129250ebb1fdc894b77b682154a179f3e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "246503a9ca7ea2bd6ba9989fe52b5fa6dec011488bbb296735c2d5bea79a1e73",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "56a20e6e1585e9aec76020c5b9682749282e214260621bf394abccb1de8e5701",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "83d796cda8663dd3fdaf93cb0c21957d485aa2d87c2da16795e5a998ea1ce6b1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f01a5c5af80010e0cdc59f49e6d9bb4e729608f300982ddf782c59f461307b39",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0a46e1f1345c8cb694a0fd0a54c730b9c0e1437bc10643aac7e7df0e322e5da0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1bf487526a255c66b7f680747d66426c21514f31bf2dba04f81a6fcd85f8b943",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "04151aab4377e9ea79740e85d0f6a1d9d8a0ca4d6cff3541ab0b3f0b6f01b857",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5ec94f659d7d7d76b116e3b05b09c6bcabbf89072437717bb50921d3680a9340",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7ff3b80a3eec544fd225a63c16fc8e26ea84a65f7274a90ab475e72233264c69",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8bc6531bd08437cf95d96cf6025e02bf4b5d8b2a2e238b04edf6398b9883db8c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "753c8ef01eac41d129dada943ac4a43220a1c22dd2e5589af333294e0004d28f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "28c920df20f9443f0aac967c61710f2b987c947367caed7275d07d6c58f6be4b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27a8441aa58664f58bd52b570de8c5ccc07636983c577cc7ecfa0425a4d4cc32",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "419d49c2229afc486985606c2a331ab4a8a75696ec10ad2fa47e3c22a66a9725",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "505eca4ea7bcdf37184d10598f04c460cf3eb1276862a9f83c182fd57506d522",
+        "bytes": 24450517,
+        "shared": false
+      }
+    ]
+  }
+}

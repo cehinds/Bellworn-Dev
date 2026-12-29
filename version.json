@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "08ab55773e7e8963f594371761f727e4c6daf1e3",
-  "branch": "chore/trial-1400",
-  "version": "0.1.11.130",
-  "lifetimeBuild": 1400,
-  "id": "f734e1663d7862c826c0",
-  "staged": "2026-12-29T02:27:34.261Z",
+  "source": "5000d8ac6327e1ce3d001a6deb786866875f634a",
+  "branch": "chore/trial-1401",
+  "version": "0.1.11.131",
+  "lifetimeBuild": 1401,
+  "id": "a8cd2a18eaeb560c0ef8",
+  "staged": "2026-12-29T02:53:54.509Z",
   "downloads": [],
-  "whereToLook": "Try object outlines & hospital escort, lootable camp + leader tactics, Full Journal + Bestiary, NPC anti-spin, and living-world events.",
+  "whereToLook": "Check persistent gold & menus in inventory/shops, companion ! cues & class-colored speech outlines, leader pennant, and guild vouch.",
   "whatsNew": [
-    "Fixed, you asked · Selection outlines now cover pack, sword, props & doors; hospital escort stays put; wedged NPCs stop & back up.",
-    "Opening food camp is now lootable for packable supplies, with procedural Leader Tactical Briefings and staggered companion subtitle acks.",
-    "4-card Journal opens an Expanded Full Journal with seamless Show-on-Map / Expand toggle, and Bestiary now lives cleanly inside Journal.",
-    "Town Notice Boards, Stage-0 Construction Blueprints, Steward's Seal ruler unlock, and Fire/Raid/Storm destruction + Governor repair loop.",
-    "NPCs physically fulfill critical needs in town, companions share packed camp meals, and highways feature delegations, carts & merchants."
+    "Fixed, you asked · Removed redundant View icon; top-right menus and live bottom-right gold now stay visible in inventory, shops & armory.",
+    "Optional companion talks now show an overhead ! cue instead of forcing dialog, while mandatory quest beats engage directly as expected.",
+    "Speaking companions lift with RolePalette class outlines on portraits, bubbles & subtitles, and leader uses one gold pennant icon.",
+    "Full Guild Member status now unlocks only after your party leader submits the opening quest and vouches for you with the guild steward."
   ]
 }
