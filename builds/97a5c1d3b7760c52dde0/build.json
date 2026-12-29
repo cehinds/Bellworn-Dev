@@ -1,0 +1,164 @@
+{
+  "loader": "tri1402.loader.js",
+  "framework": "tri1402.framework.js.unityweb",
+  "wasm": "tri1402.wasm.unityweb",
+  "version": "0.1.11.132",
+  "lifetimeBuild": 1402,
+  "data": "tri1402.data.unityweb",
+  "dataBytes": 401944376,
+  "parts": [
+    "tri1402.data.unityweb.000.bin",
+    "tri1402.data.unityweb.001.bin",
+    "tri1402.data.unityweb.002.bin",
+    "tri1402.data.unityweb.003.bin",
+    "tri1402.data.unityweb.004.bin",
+    "tri1402.data.unityweb.005.bin",
+    "tri1402.data.unityweb.006.bin",
+    "tri1402.data.unityweb.007.bin",
+    "tri1402.data.unityweb.008.bin",
+    "tri1402.data.unityweb.009.bin",
+    "tri1402.data.unityweb.010.bin",
+    "tri1402.data.unityweb.011.bin",
+    "tri1402.data.unityweb.012.bin",
+    "tri1402.data.unityweb.013.bin",
+    "tri1402.data.unityweb.014.bin",
+    "tri1402.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24457016
+  ],
+  "partSha256": [
+    "d72adc4698500d732bd8fbb50f398c46a5113fa2c66ae552769661cbb674c75a",
+    "848bd5eaa84f85426601b78d6324f729aef233d1eae70e5fb4b6cac445690735",
+    "677402fde8efee19834ae32867b4e2b1b4f3205b4da027e37e1d3bdd26e8c5d9",
+    "98f6a472841e10fbc5153d932a6a39faef16cbb2a4521fbea6fc6704703abda9",
+    "bca7c58997ae9d4f35e545b977aea56745e3f573b0b67c116f04603a1f287402",
+    "14e4103ca6858fdd6f5d69a7579d892f47b0e597592432361c92a54f583d7123",
+    "adef46e9f429ded35f8dd0707c64cc62109e30f025e96e993d40a06fb4393d60",
+    "3fb24861be99a7b7f4d0e881d3d992e1ae9f30ae86544681945a2405d0458b7e",
+    "6cb5f26be1f68878d3f2b47b779ace69e785fe797918b2a3601549ed0f029b5c",
+    "aae2116adca48672c17d01161315355fb5919ae723085abf7fdd9530b18f1d25",
+    "86c1b0435b10e39d80495d0250e3e02ff876128d43d50e95ba65f8404306bba6",
+    "83e266cc6b88e50ffccfc49f1ec3424810163ec45106dcb24aa0d4d80b157797",
+    "292da4282d6678fafa7ef0d10ff69ae7ee371b53c4de2844ead381fcf5e7f00f",
+    "ccab940b3c55fd986c6e0aed7d9883da1638cd6037381d4626498a22b77604f7",
+    "224fd002de9d465e27cf747cc18346ef2454fce06dbc8f72c9a7d0e321982a78",
+    "939bd1d15f8d70fc8c9d71e047894d84ea6a5c907e5bd3fb8d37cad3c1ac329c"
+  ],
+  "id": "97a5c1d3b7760c52dde0",
+  "channel": "dev",
+  "source": "1eade6feadf3acaea1f0d54fb3e6f24f83a81a73",
+  "branch": "chore/trial-1402",
+  "staged": "2026-12-29T03:54:55.840Z",
+  "downloads": [],
+  "whereToLook": "Loot the Camp supply cart in Open Country, watch speaking companion portraits lift with bold class outlines, and check (!) dialog choices.",
+  "whatsNew": [
+    "Fixed, you asked · Camp supply cart is now reliably targetable, outlined, and lootable from a 3m perimeter without cart self-occlusion.",
+    "Fixed speaking companion portraits not lifting or glowing: portraits now pop with bold 4px RolePalette outlines on all speech paths.",
+    "Pending companion (!) talks now pin at the top of AskParley with a matching gold (!) badge on the right side of the choice row.",
+    "Targeting a hospital Bed now outlines only the bed itself, excluding structural partition posts and beams behind it."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "97a5c1d3b7760c52dde0",
+    "rawSha256": "452507184f499cea5ceb1fc725a70fd9a89ecea7b0f8790b7d181aceb913b204",
+    "dataBytes": 401944376,
+    "parts": [
+      {
+        "sha256": "d72adc4698500d732bd8fbb50f398c46a5113fa2c66ae552769661cbb674c75a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "848bd5eaa84f85426601b78d6324f729aef233d1eae70e5fb4b6cac445690735",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "677402fde8efee19834ae32867b4e2b1b4f3205b4da027e37e1d3bdd26e8c5d9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "98f6a472841e10fbc5153d932a6a39faef16cbb2a4521fbea6fc6704703abda9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bca7c58997ae9d4f35e545b977aea56745e3f573b0b67c116f04603a1f287402",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "14e4103ca6858fdd6f5d69a7579d892f47b0e597592432361c92a54f583d7123",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "adef46e9f429ded35f8dd0707c64cc62109e30f025e96e993d40a06fb4393d60",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3fb24861be99a7b7f4d0e881d3d992e1ae9f30ae86544681945a2405d0458b7e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6cb5f26be1f68878d3f2b47b779ace69e785fe797918b2a3601549ed0f029b5c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aae2116adca48672c17d01161315355fb5919ae723085abf7fdd9530b18f1d25",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "86c1b0435b10e39d80495d0250e3e02ff876128d43d50e95ba65f8404306bba6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "83e266cc6b88e50ffccfc49f1ec3424810163ec45106dcb24aa0d4d80b157797",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "292da4282d6678fafa7ef0d10ff69ae7ee371b53c4de2844ead381fcf5e7f00f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ccab940b3c55fd986c6e0aed7d9883da1638cd6037381d4626498a22b77604f7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "224fd002de9d465e27cf747cc18346ef2454fce06dbc8f72c9a7d0e321982a78",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "939bd1d15f8d70fc8c9d71e047894d84ea6a5c907e5bd3fb8d37cad3c1ac329c",
+        "bytes": 24457016,
+        "shared": false
+      }
+    ]
+  }
+}

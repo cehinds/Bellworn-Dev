@@ -1,17 +1,17 @@
 {
   "channel": "dev",
-  "source": "5000d8ac6327e1ce3d001a6deb786866875f634a",
-  "branch": "chore/trial-1401",
-  "version": "0.1.11.131",
-  "lifetimeBuild": 1401,
-  "id": "a8cd2a18eaeb560c0ef8",
-  "staged": "2026-12-29T02:53:54.509Z",
+  "source": "1eade6feadf3acaea1f0d54fb3e6f24f83a81a73",
+  "branch": "chore/trial-1402",
+  "version": "0.1.11.132",
+  "lifetimeBuild": 1402,
+  "id": "97a5c1d3b7760c52dde0",
+  "staged": "2026-12-29T03:54:55.840Z",
   "downloads": [],
-  "whereToLook": "Check persistent gold & menus in inventory/shops, companion ! cues & class-colored speech outlines, leader pennant, and guild vouch.",
+  "whereToLook": "Loot the Camp supply cart in Open Country, watch speaking companion portraits lift with bold class outlines, and check (!) dialog choices.",
   "whatsNew": [
-    "Fixed, you asked · Removed redundant View icon; top-right menus and live bottom-right gold now stay visible in inventory, shops & armory.",
-    "Optional companion talks now show an overhead ! cue instead of forcing dialog, while mandatory quest beats engage directly as expected.",
-    "Speaking companions lift with RolePalette class outlines on portraits, bubbles & subtitles, and leader uses one gold pennant icon.",
-    "Full Guild Member status now unlocks only after your party leader submits the opening quest and vouches for you with the guild steward."
+    "Fixed, you asked · Camp supply cart is now reliably targetable, outlined, and lootable from a 3m perimeter without cart self-occlusion.",
+    "Fixed speaking companion portraits not lifting or glowing: portraits now pop with bold 4px RolePalette outlines on all speech paths.",
+    "Pending companion (!) talks now pin at the top of AskParley with a matching gold (!) badge on the right side of the choice row.",
+    "Targeting a hospital Bed now outlines only the bed itself, excluding structural partition posts and beams behind it."
   ]
 }
