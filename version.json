@@ -1,16 +1,18 @@
 {
   "channel": "dev",
-  "source": "e6c277a1efa0e0d0dd1167a08e435c9b970433ea",
-  "branch": "chore/trial-1403",
-  "version": "0.1.11.133",
-  "lifetimeBuild": 1403,
-  "id": "16cc2aaf18c15e6ea183",
-  "staged": "2026-12-29T06:06:58.130Z",
+  "source": "5583b23af68c1deb108a17fc01c5046cc9fe8321",
+  "branch": "chore/trial-1404",
+  "version": "0.1.11.134",
+  "lifetimeBuild": 1404,
+  "id": "421800b425ce57c8ada1",
+  "staged": "2026-12-29T06:34:47.044Z",
   "downloads": [],
-  "whereToLook": "Check the swapped 4-card menu (Journal top, Hero right), companion (!) top outlined dialog choices, and keeping your opening party leader.",
+  "whereToLook": "Test universal object triggers & outlines, rented inn room markers, training pace/until-tired, HUD auto-fade, LT+RT, and Bestiary.",
   "whatsNew": [
-    "Fixed, you asked · Opening party leader now stays in your party when asked to be your main companion (with automatic .132 save heal).",
-    "Strict single-source companion (!) cues: any overhead (!) now pins its outlined (!) option at the top of dialog and clears once heard.",
-    "Swapped the 4-card diamond menu so Journal sits on Top (Up) and Hero sits on the Right (Left = Items, Down = Map) with WASD support."
+    "Fixed, you asked · All 3D interactable props (beds, desks, doors, chests, packs) now use bound trigger volumes & exact outlines.",
+    "Paid inn rooms now mark your doorway, bed, minimap & Local Map in gold with a Sleep until morning prompt from any side of the bed.",
+    "All training modes add Fast Forward (1x/2x/4x) & Normal speed controls plus sleep-style Train until tired fade-to-black simulation.",
+    "Hero top-left vitals & minimap now auto-fade cleanly (with idle/indoors Settings, 3-state minimap size cycle & configurable LT+RT chords).",
+    "Bestiary & People tabs now show only foes fought/studied and people met (no unmet families or placeholders) with unclipped headers."
   ]
 }
