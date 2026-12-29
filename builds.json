@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a21e53bd37b3f91fba41e32c5336aed9f98acfa1",
+      "branch": "chore/trial-1415",
+      "version": "0.1.11.145",
+      "lifetimeBuild": 1415,
+      "id": "d864f84970f65744b618",
+      "staged": "2026-12-29T18:14:53.507Z",
+      "downloads": [],
+      "whereToLook": "Click the innkeeper from beside the fire. Your hero walks around the divider before the keeper takes your order.",
+      "whatsNew": [
+        "At The Last Crossing, clicking the keeper by the hearth leads to the bar. Click the fire itself to hear a tale.",
+        "At The Brindle Hart, City map lists the guild, market and smithy together. Back returns to the same choice at the counter."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "0fc52d382b1fcf5c6edd3219835288e10630070a",
       "branch": "chore/trial-1414",
       "version": "0.1.11.144",
@@ -108,22 +123,6 @@
         "Find a city map at The Last Crossing's counter. Use Q and E or the bumpers to choose how to rest.",
         "A change to experienced allies leaves fights already in progress on the rules they started with.",
         "The Warden names the two crowns in a dispute. Long arrival names leave space for the current quest."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ad660a39dca8d91df294bfaf529eea1b146449cc",
-      "branch": "chore/trial-1407",
-      "version": "0.1.11.137",
-      "lifetimeBuild": 1407,
-      "id": "493bd68f3d0352b7aa67",
-      "staged": "2026-12-29T09:47:26.429Z",
-      "downloads": [],
-      "whereToLook": "Report the wolves at the bread cart. Your party leader asks for a room and sets a time to meet at the guild map.",
-      "whatsNew": [
-        "Follow the leader to find Mother Vesper. If she's away, try her door, ask around or return after dawn.",
-        "First-job directions stay in Quest Talks. Buying food shows the next objective once the innkeeper finishes.",
-        "On the map, RT toggles Places and People, LT toggles the Journal, bumpers switch sections and the right stick zooms."
       ]
     },
     {

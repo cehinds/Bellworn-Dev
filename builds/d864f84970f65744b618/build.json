@@ -1,0 +1,162 @@
+{
+  "loader": "tri1415.loader.js",
+  "framework": "tri1415.framework.js.unityweb",
+  "wasm": "tri1415.wasm.unityweb",
+  "version": "0.1.11.145",
+  "lifetimeBuild": 1415,
+  "data": "tri1415.data.unityweb",
+  "dataBytes": 402021080,
+  "parts": [
+    "tri1415.data.unityweb.000.bin",
+    "tri1415.data.unityweb.001.bin",
+    "tri1415.data.unityweb.002.bin",
+    "tri1415.data.unityweb.003.bin",
+    "tri1415.data.unityweb.004.bin",
+    "tri1415.data.unityweb.005.bin",
+    "tri1415.data.unityweb.006.bin",
+    "tri1415.data.unityweb.007.bin",
+    "tri1415.data.unityweb.008.bin",
+    "tri1415.data.unityweb.009.bin",
+    "tri1415.data.unityweb.010.bin",
+    "tri1415.data.unityweb.011.bin",
+    "tri1415.data.unityweb.012.bin",
+    "tri1415.data.unityweb.013.bin",
+    "tri1415.data.unityweb.014.bin",
+    "tri1415.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24533720
+  ],
+  "partSha256": [
+    "877c3c37410e9d448d71d59aaf16a8da1b64b49ecace5eb0e399fad048648df1",
+    "51f7c172f596c38fa8f55584c42d9f50edc4bdd51f31c4e08a31499547483bf0",
+    "2a58cce9ff4c8ba0625bd515c2e224d0fb375dabb684a397a69ba47827d07dfb",
+    "8813c9cbef25187422a92fbde459601ddd52f03d695e82cb3a03a2b3498e9f31",
+    "0b7ebbad29d4a8f9bf0b3245b5182c32dd0bef8ab1737353061a9a16ac2abd54",
+    "4b2da92e4860ecce0c61025880170733d90cb90d5326bbfc57cbc20a2273e9df",
+    "71a2d1734ed536a03c617146211bbaeba6136838d993040a31d9a9ef7f619876",
+    "da72b0bcb43597047263395133abf517652a394f024b4a922532e6ecef380bfc",
+    "b2dd1d75570e6b5ce5908a3d31eeff1458fd2e425c72b0e5112079af661138bd",
+    "9e99bc60f90b75efc5f7dd99438a33a364f68aa963e5bcb92d00eb2e5bd00bf6",
+    "18ae47b8e682d7caac55525fb94b8431f5c511e78193987c56317b0d783faeda",
+    "d4db0f8b338d0c8fe19e9db3ddd147f0081b7fdeb2611f2197dc6b53f671cb09",
+    "bd777f1714f39c9a1ea339d6a0181e779f230ed1a056bdea473fae7c9f51d271",
+    "0d15c9a5a73e43091a634302f9723fed2df0b4bd33d8f06bea81e978923f7cfc",
+    "65578ac325f7df459c92f7b588a4bd1e31ec0595cc28a8e040e061ca976c44bb",
+    "756dc34191560f1f3b47b56ab2524f94056ef6f04e7045da83fa5f1f275b1ea5"
+  ],
+  "id": "d864f84970f65744b618",
+  "channel": "dev",
+  "source": "a21e53bd37b3f91fba41e32c5336aed9f98acfa1",
+  "branch": "chore/trial-1415",
+  "staged": "2026-12-29T18:14:53.507Z",
+  "downloads": [],
+  "whereToLook": "Click the innkeeper from beside the fire. Your hero walks around the divider before the keeper takes your order.",
+  "whatsNew": [
+    "At The Last Crossing, clicking the keeper by the hearth leads to the bar. Click the fire itself to hear a tale.",
+    "At The Brindle Hart, City map lists the guild, market and smithy together. Back returns to the same choice at the counter."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d864f84970f65744b618",
+    "rawSha256": "8de3e69a25a13d70f705e1eb03c30b13059f5158af1fb6149f4ebde2880adfde",
+    "dataBytes": 402021080,
+    "parts": [
+      {
+        "sha256": "877c3c37410e9d448d71d59aaf16a8da1b64b49ecace5eb0e399fad048648df1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "51f7c172f596c38fa8f55584c42d9f50edc4bdd51f31c4e08a31499547483bf0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a58cce9ff4c8ba0625bd515c2e224d0fb375dabb684a397a69ba47827d07dfb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8813c9cbef25187422a92fbde459601ddd52f03d695e82cb3a03a2b3498e9f31",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0b7ebbad29d4a8f9bf0b3245b5182c32dd0bef8ab1737353061a9a16ac2abd54",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4b2da92e4860ecce0c61025880170733d90cb90d5326bbfc57cbc20a2273e9df",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "71a2d1734ed536a03c617146211bbaeba6136838d993040a31d9a9ef7f619876",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "da72b0bcb43597047263395133abf517652a394f024b4a922532e6ecef380bfc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b2dd1d75570e6b5ce5908a3d31eeff1458fd2e425c72b0e5112079af661138bd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9e99bc60f90b75efc5f7dd99438a33a364f68aa963e5bcb92d00eb2e5bd00bf6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "18ae47b8e682d7caac55525fb94b8431f5c511e78193987c56317b0d783faeda",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d4db0f8b338d0c8fe19e9db3ddd147f0081b7fdeb2611f2197dc6b53f671cb09",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bd777f1714f39c9a1ea339d6a0181e779f230ed1a056bdea473fae7c9f51d271",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0d15c9a5a73e43091a634302f9723fed2df0b4bd33d8f06bea81e978923f7cfc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "65578ac325f7df459c92f7b588a4bd1e31ec0595cc28a8e040e061ca976c44bb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "756dc34191560f1f3b47b56ab2524f94056ef6f04e7045da83fa5f1f275b1ea5",
+        "bytes": 24533720,
+        "shared": false
+      }
+    ]
+  }
+}

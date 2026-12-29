@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "0fc52d382b1fcf5c6edd3219835288e10630070a",
-  "branch": "chore/trial-1414",
-  "version": "0.1.11.144",
-  "lifetimeBuild": 1414,
-  "id": "81e121652dd1840d9262",
-  "staged": "2026-12-29T16:25:24.669Z",
+  "source": "a21e53bd37b3f91fba41e32c5336aed9f98acfa1",
+  "branch": "chore/trial-1415",
+  "version": "0.1.11.145",
+  "lifetimeBuild": 1415,
+  "id": "d864f84970f65744b618",
+  "staged": "2026-12-29T18:14:53.507Z",
   "downloads": [],
-  "whereToLook": "Approach a closed city gate from outside and verify the gate watch answers your approach cleanly from a comfortable hailing distance.",
+  "whereToLook": "Click the innkeeper from beside the fire. Your hero walks around the divider before the keeper takes your order.",
   "whatsNew": [
-    "Fixed, you asked · City gate watch now answers an approach beyond close furniture reach so hailing a closed gate works smoothly.",
-    "Approaching a closed gate from the outer road now triggers the watch prompt reliably without needing to step inside furniture reach."
+    "At The Last Crossing, clicking the keeper by the hearth leads to the bar. Click the fire itself to hear a tale.",
+    "At The Brindle Hart, City map lists the guild, market and smithy together. Back returns to the same choice at the counter."
   ]
 }
