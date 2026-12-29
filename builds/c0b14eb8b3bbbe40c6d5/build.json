@@ -1,0 +1,164 @@
+{
+  "loader": "tri1423.loader.js",
+  "framework": "tri1423.framework.js.unityweb",
+  "wasm": "tri1423.wasm.unityweb",
+  "version": "0.1.11.153",
+  "lifetimeBuild": 1423,
+  "data": "tri1423.data.unityweb",
+  "dataBytes": 402077222,
+  "parts": [
+    "tri1423.data.unityweb.000.bin",
+    "tri1423.data.unityweb.001.bin",
+    "tri1423.data.unityweb.002.bin",
+    "tri1423.data.unityweb.003.bin",
+    "tri1423.data.unityweb.004.bin",
+    "tri1423.data.unityweb.005.bin",
+    "tri1423.data.unityweb.006.bin",
+    "tri1423.data.unityweb.007.bin",
+    "tri1423.data.unityweb.008.bin",
+    "tri1423.data.unityweb.009.bin",
+    "tri1423.data.unityweb.010.bin",
+    "tri1423.data.unityweb.011.bin",
+    "tri1423.data.unityweb.012.bin",
+    "tri1423.data.unityweb.013.bin",
+    "tri1423.data.unityweb.014.bin",
+    "tri1423.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24589862
+  ],
+  "partSha256": [
+    "5470b567399d185887fcdee50c2e51b233438f3894185d81b4ddc94e3c2f83a1",
+    "20a1de80abb9d6e793b02ea80d59fa1c10cc5e7664f5d4022a7f981e9c92e7fa",
+    "a946cb268e3a2da94ad02bad9faa56605fbf0d1bcae095c4f4fbd9d4719007d1",
+    "60f9c7e94c662cf76d1ba67d751c6a71678474f14ca8b293d0ac56fe65ad92e5",
+    "15e2efea45c00faf460e33fcd6c4dd604d941f8cc3ff0404880f435f181978ab",
+    "956b937ddf41e7e853dda0759ca760d577359a8f1d44fe676d67ede4764404cf",
+    "9b10f40561507efa78fd0004596a660592dd80b2bc9a95ca81058f9e90ac5783",
+    "c7ac96938e6b548406ea2d8ecde05a0ef661d2f246585c950b71e7adbc162acb",
+    "7bc8b1fa1faab214eac5306d95d9bbca5ca97e0a2397e8423653e5ba8429d005",
+    "dfd56e8274cd73e7e34af120e4a76e51e61d36c646dbd6e0cc932f52ea5ca91a",
+    "37764ea0ed27d336d42b1dd992b7291b97e0f90fa38b2b7eed35db6bd7565c93",
+    "535786b241f713c1613c5831c4b3955f801e7f86521ee7a54466cbd26a69aa4b",
+    "76a4c63c9126338a78df03889fdf25705ac557531afce2ac4ae4a30d033bde35",
+    "f908073a1c3efe5110a29dbb2c6129836af0d91581fca3b1d5c1e15e4b36d55e",
+    "c7c3c3946e14e61f6dfe18cb6559962d36e43c39fc52a92b6bc830ee79fc8180",
+    "e71c8a88dbe16addcab8727c142d41b37a4aa3ece6bc02658a5650bb00155dca"
+  ],
+  "id": "c0b14eb8b3bbbe40c6d5",
+  "channel": "dev",
+  "source": "a98845488742e8533365c06676801274d591a0e9",
+  "branch": "chore/trial-1423",
+  "staged": "2026-12-29T22:38:53.426Z",
+  "downloads": [],
+  "whereToLook": "Climb jobs to Manager or Owner (heir/buyout/charter), check Town Hall Commerce Ledger, ask managers about staff, and check REALM offices.",
+  "whatsNew": [
+    "Fixed, you asked · Extended jobs to Manager & Owner (Heir, Buyout, or Start Your Own Business with open lot, charter & 3-4 signatures).",
+    "Added dynamic business health, revenue, traffic, taxes, trade disruptions & closures tracked in the Town Hall District Commerce Ledger.",
+    "Added NpcWorkforce (~90% adult town employment, staggered multi-worker shifts, monthly turnover, rapport-gated manager reveals & rumors).",
+    "Added 3 Civic & Faction Office tracks (Guild Master, Governor, King/Emperor/President) with duties, Code of Conduct & perks in REALM."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "c0b14eb8b3bbbe40c6d5",
+    "rawSha256": "12de6a6e996e0be06392619ebc0e0c2efc38435db27ff73f3fac09860ea8e07f",
+    "dataBytes": 402077222,
+    "parts": [
+      {
+        "sha256": "5470b567399d185887fcdee50c2e51b233438f3894185d81b4ddc94e3c2f83a1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "20a1de80abb9d6e793b02ea80d59fa1c10cc5e7664f5d4022a7f981e9c92e7fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a946cb268e3a2da94ad02bad9faa56605fbf0d1bcae095c4f4fbd9d4719007d1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "60f9c7e94c662cf76d1ba67d751c6a71678474f14ca8b293d0ac56fe65ad92e5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "15e2efea45c00faf460e33fcd6c4dd604d941f8cc3ff0404880f435f181978ab",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "956b937ddf41e7e853dda0759ca760d577359a8f1d44fe676d67ede4764404cf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9b10f40561507efa78fd0004596a660592dd80b2bc9a95ca81058f9e90ac5783",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c7ac96938e6b548406ea2d8ecde05a0ef661d2f246585c950b71e7adbc162acb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7bc8b1fa1faab214eac5306d95d9bbca5ca97e0a2397e8423653e5ba8429d005",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dfd56e8274cd73e7e34af120e4a76e51e61d36c646dbd6e0cc932f52ea5ca91a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "37764ea0ed27d336d42b1dd992b7291b97e0f90fa38b2b7eed35db6bd7565c93",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "535786b241f713c1613c5831c4b3955f801e7f86521ee7a54466cbd26a69aa4b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "76a4c63c9126338a78df03889fdf25705ac557531afce2ac4ae4a30d033bde35",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f908073a1c3efe5110a29dbb2c6129836af0d91581fca3b1d5c1e15e4b36d55e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c7c3c3946e14e61f6dfe18cb6559962d36e43c39fc52a92b6bc830ee79fc8180",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e71c8a88dbe16addcab8727c142d41b37a4aa3ece6bc02658a5650bb00155dca",
+        "bytes": 24589862,
+        "shared": false
+      }
+    ]
+  }
+}

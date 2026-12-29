@@ -1,19 +1,17 @@
 {
   "channel": "dev",
-  "source": "31241d802c1b3bb0447e4b86275d542a24b862e9",
-  "branch": "chore/trial-1422",
-  "version": "0.1.11.152",
-  "lifetimeBuild": 1422,
-  "id": "f47344646297803e9595",
-  "staged": "2026-12-29T22:19:04.153Z",
+  "source": "a98845488742e8533365c06676801274d591a0e9",
+  "branch": "chore/trial-1423",
+  "version": "0.1.11.153",
+  "lifetimeBuild": 1423,
+  "id": "c0b14eb8b3bbbe40c6d5",
+  "staged": "2026-12-29T22:38:53.426Z",
   "downloads": [],
-  "whereToLook": "Look for a stone with a chalk drawing beside the roads near town, and ask a shopkeeper, smith or healer for work.",
+  "whereToLook": "Climb jobs to Manager or Owner (heir/buyout/charter), check Town Hall Commerce Ledger, ask managers about staff, and check REALM offices.",
   "whatsNew": [
-    "Others chalk marks on stones: most help, some lie. Fallen bells lie in the ash; lift one, win, and the ash draws back.",
-    "Five new great quests: the covered cart, the debt, the heir's toy, the town nobody names and the hill that walks.",
-    "Work shifts for shopkeepers, smiths, healers and others, for pay and better prices. Pedlars sell hints about places nearby.",
-    "Sign the old marker outside a boss's door and the next fall to that boss wakes you there.",
-    "Live true to your hero's past and earn a second try in some talks. Smash now breaks a guarded foe's stance.",
-    "The last talk and five endings are built in but can't be reached yet: the late story is still off in a normal journey."
+    "Fixed, you asked · Extended jobs to Manager & Owner (Heir, Buyout, or Start Your Own Business with open lot, charter & 3-4 signatures).",
+    "Added dynamic business health, revenue, traffic, taxes, trade disruptions & closures tracked in the Town Hall District Commerce Ledger.",
+    "Added NpcWorkforce (~90% adult town employment, staggered multi-worker shifts, monthly turnover, rapport-gated manager reveals & rumors).",
+    "Added 3 Civic & Faction Office tracks (Guild Master, Governor, King/Emperor/President) with duties, Code of Conduct & perks in REALM."
   ]
 }
