@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "235955d21000c32a9a5160cf7b6c036967ddcdfd",
-  "branch": "chore/trial-1416",
-  "version": "0.1.11.146",
-  "lifetimeBuild": 1416,
-  "id": "be0af3fb9b10ec7e3cdd",
-  "staged": "2026-12-29T18:35:05.402Z",
+  "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
+  "branch": "chore/trial-1417",
+  "version": "0.1.11.147",
+  "lifetimeBuild": 1417,
+  "id": "5e968c2b0c99d9ba41b2",
+  "staged": "2026-12-29T19:03:01.396Z",
   "downloads": [],
-  "whereToLook": "Visit any smithy for split Improve/Repair options, buy a Repair kit to mend gear at desks/camps, and check durability bars everywhere.",
+  "whereToLook": "Open Skills or Classes from Character Sheet (map-style controller nav, zero screen switching), and check Realm & Logs LT/RT in Journal.",
   "whatsNew": [
-    "Fixed, you asked · Split smithies into dedicated Improve equipment and Repair equipment options with a new REPAIR EQUIPMENT modal.",
-    "Added Repair kit items (stocked at smithies, traders & outfitters) usable from Inventory, Writing Desks, Field Camps & Rest Spots.",
-    "Added color-coded durability bars (X / 100) and wear tiers across Inventory, Shop, Forge, Character/Armory, and (Y)/[V] Inspect."
+    "Fixed, you asked · Mastery & Class Trees now open as BaseModal overlays over Character Sheet with map-style stick/D-pad/zoom nav.",
+    "Character Sheet now shows your current Class with direct Skills and Classes modal buttons, sculpted caps & hierarchical (B) Back.",
+    "Moved REALM into top-level Journal tabs and unified Talks, Rumors, Notes & Combat Log into one Logs tab with LT/RT sub-tab cycling."
   ]
 }

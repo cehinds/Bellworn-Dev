@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
+      "branch": "chore/trial-1417",
+      "version": "0.1.11.147",
+      "lifetimeBuild": 1417,
+      "id": "5e968c2b0c99d9ba41b2",
+      "staged": "2026-12-29T19:03:01.396Z",
+      "downloads": [],
+      "whereToLook": "Open Skills or Classes from Character Sheet (map-style controller nav, zero screen switching), and check Realm & Logs LT/RT in Journal.",
+      "whatsNew": [
+        "Fixed, you asked · Mastery & Class Trees now open as BaseModal overlays over Character Sheet with map-style stick/D-pad/zoom nav.",
+        "Character Sheet now shows your current Class with direct Skills and Classes modal buttons, sculpted caps & hierarchical (B) Back.",
+        "Moved REALM into top-level Journal tabs and unified Talks, Rumors, Notes & Combat Log into one Logs tab with LT/RT sub-tab cycling."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "235955d21000c32a9a5160cf7b6c036967ddcdfd",
       "branch": "chore/trial-1416",
       "version": "0.1.11.146",
@@ -107,22 +123,6 @@
         "Fixed, you asked · Eliminated WebGL2 AsyncGPUReadback TempJob 4-frame leaks and READ-usage buffer warnings across portraits & combat.",
         "Added a defensive re-entrancy guard in CompanionStance.SuggestedStance alongside the Sunken Abbey stair recursion fix.",
         "Travel encounter Fight and Run prompts now use sculpted ActionButtonCap buttons, and web pages ship a real /favicon.ico (zero 404s)."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "8f86e2ad71c7ed28bc4d2f2ddbfb90406bf8a7ca",
-      "branch": "chore/trial-1409",
-      "version": "0.1.11.139",
-      "lifetimeBuild": 1409,
-      "id": "5e358e8093cf7adbdc01",
-      "staged": "2026-12-29T13:20:10.504Z",
-      "downloads": [],
-      "whereToLook": "Enter the tower from the rope market. Help at the pump to drain the cistern, or buy a lift ticket you can use again.",
-      "whatsNew": [
-        "For a new journey, choose the Crusade and the Talking Flame separately in Rules of play. Both start off.",
-        "Read Mother Vesper’s letter in Quest Talks. See the town’s public buildings from an inn counter.",
-        "Rest by the abbey fire and follow the steps to the belfry. Map controls stay distinct after a D-pad change."
       ]
     },
     {

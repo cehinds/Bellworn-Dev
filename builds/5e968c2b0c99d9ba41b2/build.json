@@ -1,0 +1,163 @@
+{
+  "loader": "tri1417.loader.js",
+  "framework": "tri1417.framework.js.unityweb",
+  "wasm": "tri1417.wasm.unityweb",
+  "version": "0.1.11.147",
+  "lifetimeBuild": 1417,
+  "data": "tri1417.data.unityweb",
+  "dataBytes": 402015212,
+  "parts": [
+    "tri1417.data.unityweb.000.bin",
+    "tri1417.data.unityweb.001.bin",
+    "tri1417.data.unityweb.002.bin",
+    "tri1417.data.unityweb.003.bin",
+    "tri1417.data.unityweb.004.bin",
+    "tri1417.data.unityweb.005.bin",
+    "tri1417.data.unityweb.006.bin",
+    "tri1417.data.unityweb.007.bin",
+    "tri1417.data.unityweb.008.bin",
+    "tri1417.data.unityweb.009.bin",
+    "tri1417.data.unityweb.010.bin",
+    "tri1417.data.unityweb.011.bin",
+    "tri1417.data.unityweb.012.bin",
+    "tri1417.data.unityweb.013.bin",
+    "tri1417.data.unityweb.014.bin",
+    "tri1417.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24527852
+  ],
+  "partSha256": [
+    "f25150258171feef5cffd47b7dd1972979b3cad8f797c749488dfccbe1941fef",
+    "a4c61cf9e0eb3a75983c40c94240850dbacabf08304ce96ddd4ea54fe946a546",
+    "e9fe2202e8bcbe172dcb722ec2c22c218efa8975239b9fcafd75377a57673ca7",
+    "17617b6e171b06ba6debe512d622667e87ecd636b9aae557dfce20fe743ea15f",
+    "a7199d11e247ba84a58ca2cfb988e6064d10c4833c0a9bd19f345170b03fb76f",
+    "762fc05ed0592cd309188f52b6dcee77faa8c6bab838fe6a20e3f6e88ab85885",
+    "5a4f3e85e558237a8c09478ab7841eb0f5e05495f1a07c360190e800d47e3e90",
+    "e7f6a1837a50ae4ef149e627590d797acfcaefdcbaeab57f2dad36de44f802bd",
+    "40604b89f48c461ea5191ce30ebcafb42ad1950c66f88db5539a5c5517991616",
+    "ea9ac0b552b956940d34fa5d8abd196c1470085b17347001fd88f5a4d0b761a9",
+    "fd227fda36a0a76691c6ab4b81d75f08fd061b60e7908398bde7577d029f0945",
+    "1a562a2cdb4601592a624fb4e4a0cfbb08a7dfe6d7cb25d2a041572a6cff0f6c",
+    "300bbbcf9cfcbe742682b543143fba54f655210e89d137661682bd8db4789809",
+    "a8bf53d69fa62324cddf9da74ed7c51a022d1be851b1a1c4683779c02f865a95",
+    "1f893005d6a390282234b1fa4d4abcb1ad0224c40e401b41de6bb61cc639a69e",
+    "73cad9a6bee4800b5bb62172cac1526c219d9630ea797f889d600acd3f34cb7c"
+  ],
+  "id": "5e968c2b0c99d9ba41b2",
+  "channel": "dev",
+  "source": "e4be122a3db8c5209e93c1a323060ba906410c32",
+  "branch": "chore/trial-1417",
+  "staged": "2026-12-29T19:03:01.396Z",
+  "downloads": [],
+  "whereToLook": "Open Skills or Classes from Character Sheet (map-style controller nav, zero screen switching), and check Realm & Logs LT/RT in Journal.",
+  "whatsNew": [
+    "Fixed, you asked · Mastery & Class Trees now open as BaseModal overlays over Character Sheet with map-style stick/D-pad/zoom nav.",
+    "Character Sheet now shows your current Class with direct Skills and Classes modal buttons, sculpted caps & hierarchical (B) Back.",
+    "Moved REALM into top-level Journal tabs and unified Talks, Rumors, Notes & Combat Log into one Logs tab with LT/RT sub-tab cycling."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5e968c2b0c99d9ba41b2",
+    "rawSha256": "70e541dd160778c39d0a527a48176037bd3838099677ec1c5b886510d5a4259b",
+    "dataBytes": 402015212,
+    "parts": [
+      {
+        "sha256": "f25150258171feef5cffd47b7dd1972979b3cad8f797c749488dfccbe1941fef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a4c61cf9e0eb3a75983c40c94240850dbacabf08304ce96ddd4ea54fe946a546",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e9fe2202e8bcbe172dcb722ec2c22c218efa8975239b9fcafd75377a57673ca7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "17617b6e171b06ba6debe512d622667e87ecd636b9aae557dfce20fe743ea15f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a7199d11e247ba84a58ca2cfb988e6064d10c4833c0a9bd19f345170b03fb76f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "762fc05ed0592cd309188f52b6dcee77faa8c6bab838fe6a20e3f6e88ab85885",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5a4f3e85e558237a8c09478ab7841eb0f5e05495f1a07c360190e800d47e3e90",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e7f6a1837a50ae4ef149e627590d797acfcaefdcbaeab57f2dad36de44f802bd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40604b89f48c461ea5191ce30ebcafb42ad1950c66f88db5539a5c5517991616",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ea9ac0b552b956940d34fa5d8abd196c1470085b17347001fd88f5a4d0b761a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fd227fda36a0a76691c6ab4b81d75f08fd061b60e7908398bde7577d029f0945",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1a562a2cdb4601592a624fb4e4a0cfbb08a7dfe6d7cb25d2a041572a6cff0f6c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "300bbbcf9cfcbe742682b543143fba54f655210e89d137661682bd8db4789809",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a8bf53d69fa62324cddf9da74ed7c51a022d1be851b1a1c4683779c02f865a95",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1f893005d6a390282234b1fa4d4abcb1ad0224c40e401b41de6bb61cc639a69e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "73cad9a6bee4800b5bb62172cac1526c219d9630ea797f889d600acd3f34cb7c",
+        "bytes": 24527852,
+        "shared": false
+      }
+    ]
+  }
+}
