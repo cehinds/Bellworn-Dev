@@ -1,17 +1,16 @@
 {
   "channel": "dev",
-  "source": "1eade6feadf3acaea1f0d54fb3e6f24f83a81a73",
-  "branch": "chore/trial-1402",
-  "version": "0.1.11.132",
-  "lifetimeBuild": 1402,
-  "id": "97a5c1d3b7760c52dde0",
-  "staged": "2026-12-29T03:54:55.840Z",
+  "source": "e6c277a1efa0e0d0dd1167a08e435c9b970433ea",
+  "branch": "chore/trial-1403",
+  "version": "0.1.11.133",
+  "lifetimeBuild": 1403,
+  "id": "16cc2aaf18c15e6ea183",
+  "staged": "2026-12-29T06:06:58.130Z",
   "downloads": [],
-  "whereToLook": "Loot the Camp supply cart in Open Country, watch speaking companion portraits lift with bold class outlines, and check (!) dialog choices.",
+  "whereToLook": "Check the swapped 4-card menu (Journal top, Hero right), companion (!) top outlined dialog choices, and keeping your opening party leader.",
   "whatsNew": [
-    "Fixed, you asked · Camp supply cart is now reliably targetable, outlined, and lootable from a 3m perimeter without cart self-occlusion.",
-    "Fixed speaking companion portraits not lifting or glowing: portraits now pop with bold 4px RolePalette outlines on all speech paths.",
-    "Pending companion (!) talks now pin at the top of AskParley with a matching gold (!) badge on the right side of the choice row.",
-    "Targeting a hospital Bed now outlines only the bed itself, excluding structural partition posts and beams behind it."
+    "Fixed, you asked · Opening party leader now stays in your party when asked to be your main companion (with automatic .132 save heal).",
+    "Strict single-source companion (!) cues: any overhead (!) now pins its outlined (!) option at the top of dialog and clears once heard.",
+    "Swapped the 4-card diamond menu so Journal sits on Top (Up) and Hero sits on the Right (Left = Items, Down = Map) with WASD support."
   ]
 }

@@ -1,0 +1,163 @@
+{
+  "loader": "tri1403.loader.js",
+  "framework": "tri1403.framework.js.unityweb",
+  "wasm": "tri1403.wasm.unityweb",
+  "version": "0.1.11.133",
+  "lifetimeBuild": 1403,
+  "data": "tri1403.data.unityweb",
+  "dataBytes": 401950829,
+  "parts": [
+    "tri1403.data.unityweb.000.bin",
+    "tri1403.data.unityweb.001.bin",
+    "tri1403.data.unityweb.002.bin",
+    "tri1403.data.unityweb.003.bin",
+    "tri1403.data.unityweb.004.bin",
+    "tri1403.data.unityweb.005.bin",
+    "tri1403.data.unityweb.006.bin",
+    "tri1403.data.unityweb.007.bin",
+    "tri1403.data.unityweb.008.bin",
+    "tri1403.data.unityweb.009.bin",
+    "tri1403.data.unityweb.010.bin",
+    "tri1403.data.unityweb.011.bin",
+    "tri1403.data.unityweb.012.bin",
+    "tri1403.data.unityweb.013.bin",
+    "tri1403.data.unityweb.014.bin",
+    "tri1403.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24463469
+  ],
+  "partSha256": [
+    "9ceb828d39281dc65783f16fc425a939bd1973ee30987aac0ab6c0ac2e86097e",
+    "122e3840b4a2c3f6ed8dceda445525d891d17f1c6750ab68465fc2491194801f",
+    "2de29181dbec4aa32906c855274369fecc482af223774f845265b93e66b51e29",
+    "49b506a3e77dbd3677453a1244f607865d77d1169dc0a6f8c744098656bc73ff",
+    "152099fa78c6f442417659afe567531f230c2f1a7b1ba5a96ac81a2e1360ce96",
+    "4aecf5e4468eb9b28d9a8b8407895b16d04b6a2667c92e495211271f17c7a7ab",
+    "9964d26cb4b818e1cde53eae2e19516da84f4fd0c3f17440f96d097befcc1840",
+    "27bf6f677bc5358ebc80c98f513a82430e020e1e747cb3e1aba802b9377c373c",
+    "9caf320eef2ef9d2052130f27bed23a8cb718a6057a16f12fc873448d1b51f33",
+    "f1e3c92b2c949f566bf6109c259f4f4047533dbfaeae320b9fb2e79f5c00b6df",
+    "2d2a9d56d00528568bec772c5fb224b3b3ff3a30f56802f5a0890ffb665e049a",
+    "3652f459c03991f222e9ed325b94f7cf039cef6295ae7021fc2892b86d46904a",
+    "69197a5a5335f86776262b1f5d44e0ad997370cb86abcf567e7f3c55383c7615",
+    "ed1d1bb73e10809a4abfc51a1fd74bdff5c510c3a4bc6c933a03254678349632",
+    "f840abee6dd49bfd16f23919adab9ce570c903b42de7c57dde26f5e16abbde75",
+    "2ddd5235991360f56fdb9fddf2d43f5047fa234b2b7129259f2f9d7d12253af4"
+  ],
+  "id": "16cc2aaf18c15e6ea183",
+  "channel": "dev",
+  "source": "e6c277a1efa0e0d0dd1167a08e435c9b970433ea",
+  "branch": "chore/trial-1403",
+  "staged": "2026-12-29T06:06:58.130Z",
+  "downloads": [],
+  "whereToLook": "Check the swapped 4-card menu (Journal top, Hero right), companion (!) top outlined dialog choices, and keeping your opening party leader.",
+  "whatsNew": [
+    "Fixed, you asked · Opening party leader now stays in your party when asked to be your main companion (with automatic .132 save heal).",
+    "Strict single-source companion (!) cues: any overhead (!) now pins its outlined (!) option at the top of dialog and clears once heard.",
+    "Swapped the 4-card diamond menu so Journal sits on Top (Up) and Hero sits on the Right (Left = Items, Down = Map) with WASD support."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "16cc2aaf18c15e6ea183",
+    "rawSha256": "1925408fcf1ecbfc55a503f866b8a1119f2e8ad64515bf44217089f4172bdb7b",
+    "dataBytes": 401950829,
+    "parts": [
+      {
+        "sha256": "9ceb828d39281dc65783f16fc425a939bd1973ee30987aac0ab6c0ac2e86097e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "122e3840b4a2c3f6ed8dceda445525d891d17f1c6750ab68465fc2491194801f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2de29181dbec4aa32906c855274369fecc482af223774f845265b93e66b51e29",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "49b506a3e77dbd3677453a1244f607865d77d1169dc0a6f8c744098656bc73ff",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "152099fa78c6f442417659afe567531f230c2f1a7b1ba5a96ac81a2e1360ce96",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4aecf5e4468eb9b28d9a8b8407895b16d04b6a2667c92e495211271f17c7a7ab",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9964d26cb4b818e1cde53eae2e19516da84f4fd0c3f17440f96d097befcc1840",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27bf6f677bc5358ebc80c98f513a82430e020e1e747cb3e1aba802b9377c373c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9caf320eef2ef9d2052130f27bed23a8cb718a6057a16f12fc873448d1b51f33",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f1e3c92b2c949f566bf6109c259f4f4047533dbfaeae320b9fb2e79f5c00b6df",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2d2a9d56d00528568bec772c5fb224b3b3ff3a30f56802f5a0890ffb665e049a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3652f459c03991f222e9ed325b94f7cf039cef6295ae7021fc2892b86d46904a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "69197a5a5335f86776262b1f5d44e0ad997370cb86abcf567e7f3c55383c7615",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ed1d1bb73e10809a4abfc51a1fd74bdff5c510c3a4bc6c933a03254678349632",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f840abee6dd49bfd16f23919adab9ce570c903b42de7c57dde26f5e16abbde75",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2ddd5235991360f56fdb9fddf2d43f5047fa234b2b7129259f2f9d7d12253af4",
+        "bytes": 24463469,
+        "shared": false
+      }
+    ]
+  }
+}
