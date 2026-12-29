@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "235955d21000c32a9a5160cf7b6c036967ddcdfd",
+      "branch": "chore/trial-1416",
+      "version": "0.1.11.146",
+      "lifetimeBuild": 1416,
+      "id": "be0af3fb9b10ec7e3cdd",
+      "staged": "2026-12-29T18:35:05.402Z",
+      "downloads": [],
+      "whereToLook": "Visit any smithy for split Improve/Repair options, buy a Repair kit to mend gear at desks/camps, and check durability bars everywhere.",
+      "whatsNew": [
+        "Fixed, you asked · Split smithies into dedicated Improve equipment and Repair equipment options with a new REPAIR EQUIPMENT modal.",
+        "Added Repair kit items (stocked at smithies, traders & outfitters) usable from Inventory, Writing Desks, Field Camps & Rest Spots.",
+        "Added color-coded durability bars (X / 100) and wear tiers across Inventory, Shop, Forge, Character/Armory, and (Y)/[V] Inspect."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "a21e53bd37b3f91fba41e32c5336aed9f98acfa1",
       "branch": "chore/trial-1415",
       "version": "0.1.11.145",
@@ -107,22 +123,6 @@
         "For a new journey, choose the Crusade and the Talking Flame separately in Rules of play. Both start off.",
         "Read Mother Vesper’s letter in Quest Talks. See the town’s public buildings from an inn counter.",
         "Rest by the abbey fire and follow the steps to the belfry. Map controls stay distinct after a D-pad change."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "bb77f1696866339fbfc35619669d9e0d22f17bb2",
-      "branch": "chore/trial-1408",
-      "version": "0.1.11.138",
-      "lifetimeBuild": 1408,
-      "id": "a33ea52fcbca7c2a5f43",
-      "staged": "2026-12-29T11:09:56.698Z",
-      "downloads": [],
-      "whereToLook": "Follow your key to The Wagon. The map points upstairs, marks your own bed and shows the way back to your company.",
-      "whatsNew": [
-        "Find a city map at The Last Crossing's counter. Use Q and E or the bumpers to choose how to rest.",
-        "A change to experienced allies leaves fights already in progress on the rules they started with.",
-        "The Warden names the two crowns in a dispute. Long arrival names leave space for the current quest."
       ]
     },
     {
