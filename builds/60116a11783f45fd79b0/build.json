@@ -1,0 +1,165 @@
+{
+  "loader": "tri1405.loader.js",
+  "framework": "tri1405.framework.js.unityweb",
+  "wasm": "tri1405.wasm.unityweb",
+  "version": "0.1.11.135",
+  "lifetimeBuild": 1405,
+  "data": "tri1405.data.unityweb",
+  "dataBytes": 401978720,
+  "parts": [
+    "tri1405.data.unityweb.000.bin",
+    "tri1405.data.unityweb.001.bin",
+    "tri1405.data.unityweb.002.bin",
+    "tri1405.data.unityweb.003.bin",
+    "tri1405.data.unityweb.004.bin",
+    "tri1405.data.unityweb.005.bin",
+    "tri1405.data.unityweb.006.bin",
+    "tri1405.data.unityweb.007.bin",
+    "tri1405.data.unityweb.008.bin",
+    "tri1405.data.unityweb.009.bin",
+    "tri1405.data.unityweb.010.bin",
+    "tri1405.data.unityweb.011.bin",
+    "tri1405.data.unityweb.012.bin",
+    "tri1405.data.unityweb.013.bin",
+    "tri1405.data.unityweb.014.bin",
+    "tri1405.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24491360
+  ],
+  "partSha256": [
+    "53324eea7c0e9aa2dbd85e5afc4d3c0a33bbe67c8d6660d74dc890e689e92f84",
+    "74e985a66ba171115fedd07174a73ab4c8a8e9a85565295c0e2e14546750502c",
+    "4aa4913f3343adb1600c3d2b9b12f4aa203a614cddbf19bac62012d6c7689641",
+    "6805d6832cad1eb44b249019ce7725779ed89ab1ca8a45ed34e40c0ea6637e47",
+    "3a16b6e6517190b34f1020423f703f7c241ecd609e7140972efc20fc6003bfca",
+    "701e239fb7ace685ff7b0261d28097bb11f04fd764992297313670ba6436f6e2",
+    "78ca1ec48ee69ff71c3f6bc0cc8243092ee43a2c62079ebe6682ccd0263507bc",
+    "3fb7b3a164c0f9fd46630ff9f5663e7c5d91f119a7ef9e52ca92bfa801686ad5",
+    "1ba6eb39e0485af9329a63a697bd75ac9837b2cc96841e73cdc23796792ddd10",
+    "6ced1994ff6b46734bc7a42f6d755e4b329d55373c123aba074904a6eedeebfd",
+    "b65eeee596504d21f6593c45286a9405346408fd975e5cca6ba5d22b55b659ed",
+    "89d0dd845a53d0ac8f7f38fb4d4004024f8a8a1bed92315392f69b3c7199a479",
+    "01262a3a9cf6fcbbeb871315d7a211ddabc7d9745293c36fcf07681a46467a46",
+    "b86aebe50e8bf187128577a25fa497e9496e274b7c26ae2e0a65d5a4e6cb9532",
+    "f0186dfa327b3d2e2d2f2e9309bdd85ddd924b531450ba54a4f291edc807936e",
+    "fff4dac41e9b3dc6738841023fe4de27ac91d5a6ef8498ea1a5da5ac0ac7a415"
+  ],
+  "id": "60116a11783f45fd79b0",
+  "channel": "dev",
+  "source": "618a5ad93d7de53556eff984f4d730677e0904ae",
+  "branch": "chore/trial-1405",
+  "staged": "2026-12-29T07:26:33.540Z",
+  "downloads": [],
+  "whereToLook": "Test sculpted caps & (Y) Inspect, dynamic city gates, guard sorties, living NPC routines, hall ledger, quest choice badges & Map toggle.",
+  "whatsNew": [
+    "Fixed, you asked · Universal NPC triggers & outlines let every weaver & villager talk/trade; Steward ledger tracks everyone in the hall.",
+    "World Map PLACES | PEOPLE pane starts hidden (toggle RB/P, B closes pane first); quest dialog choices show matching numbered badges.",
+    "Living cities: NPCs run staggered work/bench/spar/chat routines, gates open via Gate Guard, and 2-3 guards sortie against nearby foes.",
+    "Standing Guild Quest Track adds rotating radiant & special-event contracts plus Promotion Exam requests from the Guild Steward.",
+    "Universal sculpted ActionButtonCap glyphs, (Y) Inspect across menus, Writing Desk Rest, solid wall-backed notice boards & off-road chests."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "60116a11783f45fd79b0",
+    "rawSha256": "4f4e4ba9f636a9cc325b663f3badcf870a0139ef4a98efeb2429c86167c39750",
+    "dataBytes": 401978720,
+    "parts": [
+      {
+        "sha256": "53324eea7c0e9aa2dbd85e5afc4d3c0a33bbe67c8d6660d74dc890e689e92f84",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "74e985a66ba171115fedd07174a73ab4c8a8e9a85565295c0e2e14546750502c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4aa4913f3343adb1600c3d2b9b12f4aa203a614cddbf19bac62012d6c7689641",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6805d6832cad1eb44b249019ce7725779ed89ab1ca8a45ed34e40c0ea6637e47",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3a16b6e6517190b34f1020423f703f7c241ecd609e7140972efc20fc6003bfca",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "701e239fb7ace685ff7b0261d28097bb11f04fd764992297313670ba6436f6e2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "78ca1ec48ee69ff71c3f6bc0cc8243092ee43a2c62079ebe6682ccd0263507bc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3fb7b3a164c0f9fd46630ff9f5663e7c5d91f119a7ef9e52ca92bfa801686ad5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1ba6eb39e0485af9329a63a697bd75ac9837b2cc96841e73cdc23796792ddd10",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6ced1994ff6b46734bc7a42f6d755e4b329d55373c123aba074904a6eedeebfd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b65eeee596504d21f6593c45286a9405346408fd975e5cca6ba5d22b55b659ed",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "89d0dd845a53d0ac8f7f38fb4d4004024f8a8a1bed92315392f69b3c7199a479",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "01262a3a9cf6fcbbeb871315d7a211ddabc7d9745293c36fcf07681a46467a46",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b86aebe50e8bf187128577a25fa497e9496e274b7c26ae2e0a65d5a4e6cb9532",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f0186dfa327b3d2e2d2f2e9309bdd85ddd924b531450ba54a4f291edc807936e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fff4dac41e9b3dc6738841023fe4de27ac91d5a6ef8498ea1a5da5ac0ac7a415",
+        "bytes": 24491360,
+        "shared": false
+      }
+    ]
+  }
+}

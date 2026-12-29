@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "5583b23af68c1deb108a17fc01c5046cc9fe8321",
-  "branch": "chore/trial-1404",
-  "version": "0.1.11.134",
-  "lifetimeBuild": 1404,
-  "id": "421800b425ce57c8ada1",
-  "staged": "2026-12-29T06:34:47.044Z",
+  "source": "618a5ad93d7de53556eff984f4d730677e0904ae",
+  "branch": "chore/trial-1405",
+  "version": "0.1.11.135",
+  "lifetimeBuild": 1405,
+  "id": "60116a11783f45fd79b0",
+  "staged": "2026-12-29T07:26:33.540Z",
   "downloads": [],
-  "whereToLook": "Test universal object triggers & outlines, rented inn room markers, training pace/until-tired, HUD auto-fade, LT+RT, and Bestiary.",
+  "whereToLook": "Test sculpted caps & (Y) Inspect, dynamic city gates, guard sorties, living NPC routines, hall ledger, quest choice badges & Map toggle.",
   "whatsNew": [
-    "Fixed, you asked · All 3D interactable props (beds, desks, doors, chests, packs) now use bound trigger volumes & exact outlines.",
-    "Paid inn rooms now mark your doorway, bed, minimap & Local Map in gold with a Sleep until morning prompt from any side of the bed.",
-    "All training modes add Fast Forward (1x/2x/4x) & Normal speed controls plus sleep-style Train until tired fade-to-black simulation.",
-    "Hero top-left vitals & minimap now auto-fade cleanly (with idle/indoors Settings, 3-state minimap size cycle & configurable LT+RT chords).",
-    "Bestiary & People tabs now show only foes fought/studied and people met (no unmet families or placeholders) with unclipped headers."
+    "Fixed, you asked · Universal NPC triggers & outlines let every weaver & villager talk/trade; Steward ledger tracks everyone in the hall.",
+    "World Map PLACES | PEOPLE pane starts hidden (toggle RB/P, B closes pane first); quest dialog choices show matching numbered badges.",
+    "Living cities: NPCs run staggered work/bench/spar/chat routines, gates open via Gate Guard, and 2-3 guards sortie against nearby foes.",
+    "Standing Guild Quest Track adds rotating radiant & special-event contracts plus Promotion Exam requests from the Guild Steward.",
+    "Universal sculpted ActionButtonCap glyphs, (Y) Inspect across menus, Writing Desk Rest, solid wall-backed notice boards & off-road chests."
   ]
 }
