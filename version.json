@@ -1,16 +1,18 @@
 {
   "channel": "dev",
-  "source": "dce9d368b1336fec32515120b5276461e7236d46",
-  "branch": "chore/trial-1432",
-  "version": "0.1.11.162",
-  "lifetimeBuild": 1432,
-  "id": "f4d20feabe16d4184ac9",
-  "staged": "2026-12-30T03:48:57.477Z",
+  "source": "915e7230d57ca89031fd725fb0c1295411b84137",
+  "branch": "chore/trial-1433",
+  "version": "0.1.11.163",
+  "lifetimeBuild": 1433,
+  "id": "1e6ea72cc3f836c2983f",
+  "staged": "2026-12-30T04:24:05.659Z",
   "downloads": [],
-  "whereToLook": "Walk the blighted city and climb its tower, take on companion personal quests, and weigh the cost of longer life.",
+  "whereToLook": "Check plain-words cover and formation tooltips in combat, guard your old books, and watch how nations pace their wars.",
   "whatsNew": [
-    "Walk through the blighted city, explore its side rooms and finds, spend an evening inside, and climb its tower.",
-    "Each companion now has a personal quest of their own to pursue alongside you.",
-    "Heroes can now lengthen their lives, at a price."
+    "Cover and formation bonuses now read in plain words without raw percentages, and interrupted leader gifts do not fire.",
+    "Old books can now wear out, burn, or be stolen on the road.",
+    "Tied the three weaknesses to three leaders, and a star piece can now pay for an army.",
+    "Wars between nations now wait for room among major world events.",
+    "Fixed hero lifespan staying steady after fights."
   ]
 }

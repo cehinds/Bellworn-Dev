@@ -1,0 +1,165 @@
+{
+  "loader": "tri1433.loader.js",
+  "framework": "tri1433.framework.js.unityweb",
+  "wasm": "tri1433.wasm.unityweb",
+  "version": "0.1.11.163",
+  "lifetimeBuild": 1433,
+  "data": "tri1433.data.unityweb",
+  "dataBytes": 402410965,
+  "parts": [
+    "tri1433.data.unityweb.000.bin",
+    "tri1433.data.unityweb.001.bin",
+    "tri1433.data.unityweb.002.bin",
+    "tri1433.data.unityweb.003.bin",
+    "tri1433.data.unityweb.004.bin",
+    "tri1433.data.unityweb.005.bin",
+    "tri1433.data.unityweb.006.bin",
+    "tri1433.data.unityweb.007.bin",
+    "tri1433.data.unityweb.008.bin",
+    "tri1433.data.unityweb.009.bin",
+    "tri1433.data.unityweb.010.bin",
+    "tri1433.data.unityweb.011.bin",
+    "tri1433.data.unityweb.012.bin",
+    "tri1433.data.unityweb.013.bin",
+    "tri1433.data.unityweb.014.bin",
+    "tri1433.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24923605
+  ],
+  "partSha256": [
+    "f9e28252843d76835346f077726f1d52d05384341686dd92c85284bdcd04540a",
+    "e8dc805a700d933fbeb16751055a2a156904f54b3fa8cbe144fda22ba16cccfc",
+    "8dae5ef5650b7b32c9c27127f8768ca7ece0d2ff523df6b6d3614639abbcaa54",
+    "c88d33ee6eae40f6e9c5a3ac3939f781cf5040f8c6664d757f422ae9b3c04c2a",
+    "0b17a34dd55cfce4a35270e7539250fde53e0a0d3690314c7109ce0fad7f6cdb",
+    "9d0476f5b20616fdc1d9d1c4c1db43680d7ab7a5434fbee783fa711ed67bf3b2",
+    "85348cc4b027f91704b652604c89db39190c70a7a6602e1763c71d5cc184c817",
+    "f79addcc701ed4acbe7ada0f39481cdbd0af1a7c1267cc2d840db3a536fb7caf",
+    "8c4b57332bf8eacc92e5036e74c0934006311b2c30269b05443d3367ffbf438e",
+    "88019df20a123f855f5df89e993004213ba85f1648d2118055152e747e144fb5",
+    "e2281ba9730a8ca99c99633e9a866903a8ef517e9ed86bd57de613601e752f40",
+    "ba143ed4d33e14a6b27439e98f25e9024c7d64cd45bcfac4d27069ed6f3316e5",
+    "e6ed70592cb5db8669d9fc43865e9c71f74c554de01d747446a044ed56373757",
+    "aea34a9c1336e4024e35f4929fef409dd17937209e9a9e2d19308c5daf270eb6",
+    "4fef03f675ddd3704f2d3d071b3774b9cf6b8f010f84b9f8f4232d7c483a975c",
+    "56454fda6a80b2adcbf0e0487e4f73b63a85068c05238e82e5d3b6df5d5fc73a"
+  ],
+  "id": "1e6ea72cc3f836c2983f",
+  "channel": "dev",
+  "source": "915e7230d57ca89031fd725fb0c1295411b84137",
+  "branch": "chore/trial-1433",
+  "staged": "2026-12-30T04:24:05.659Z",
+  "downloads": [],
+  "whereToLook": "Check plain-words cover and formation tooltips in combat, guard your old books, and watch how nations pace their wars.",
+  "whatsNew": [
+    "Cover and formation bonuses now read in plain words without raw percentages, and interrupted leader gifts do not fire.",
+    "Old books can now wear out, burn, or be stolen on the road.",
+    "Tied the three weaknesses to three leaders, and a star piece can now pay for an army.",
+    "Wars between nations now wait for room among major world events.",
+    "Fixed hero lifespan staying steady after fights."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "1e6ea72cc3f836c2983f",
+    "rawSha256": "989a1c31a2501ca3a4be24376b8860bcd2b7e08318e87857118b17b713135015",
+    "dataBytes": 402410965,
+    "parts": [
+      {
+        "sha256": "f9e28252843d76835346f077726f1d52d05384341686dd92c85284bdcd04540a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e8dc805a700d933fbeb16751055a2a156904f54b3fa8cbe144fda22ba16cccfc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8dae5ef5650b7b32c9c27127f8768ca7ece0d2ff523df6b6d3614639abbcaa54",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c88d33ee6eae40f6e9c5a3ac3939f781cf5040f8c6664d757f422ae9b3c04c2a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0b17a34dd55cfce4a35270e7539250fde53e0a0d3690314c7109ce0fad7f6cdb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9d0476f5b20616fdc1d9d1c4c1db43680d7ab7a5434fbee783fa711ed67bf3b2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "85348cc4b027f91704b652604c89db39190c70a7a6602e1763c71d5cc184c817",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f79addcc701ed4acbe7ada0f39481cdbd0af1a7c1267cc2d840db3a536fb7caf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8c4b57332bf8eacc92e5036e74c0934006311b2c30269b05443d3367ffbf438e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "88019df20a123f855f5df89e993004213ba85f1648d2118055152e747e144fb5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e2281ba9730a8ca99c99633e9a866903a8ef517e9ed86bd57de613601e752f40",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba143ed4d33e14a6b27439e98f25e9024c7d64cd45bcfac4d27069ed6f3316e5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e6ed70592cb5db8669d9fc43865e9c71f74c554de01d747446a044ed56373757",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aea34a9c1336e4024e35f4929fef409dd17937209e9a9e2d19308c5daf270eb6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4fef03f675ddd3704f2d3d071b3774b9cf6b8f010f84b9f8f4232d7c483a975c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "56454fda6a80b2adcbf0e0487e4f73b63a85068c05238e82e5d3b6df5d5fc73a",
+        "bytes": 24923605,
+        "shared": false
+      }
+    ]
+  }
+}

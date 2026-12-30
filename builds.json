@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "915e7230d57ca89031fd725fb0c1295411b84137",
+      "branch": "chore/trial-1433",
+      "version": "0.1.11.163",
+      "lifetimeBuild": 1433,
+      "id": "1e6ea72cc3f836c2983f",
+      "staged": "2026-12-30T04:24:05.659Z",
+      "downloads": [],
+      "whereToLook": "Check plain-words cover and formation tooltips in combat, guard your old books, and watch how nations pace their wars.",
+      "whatsNew": [
+        "Cover and formation bonuses now read in plain words without raw percentages, and interrupted leader gifts do not fire.",
+        "Old books can now wear out, burn, or be stolen on the road.",
+        "Tied the three weaknesses to three leaders, and a star piece can now pay for an army.",
+        "Wars between nations now wait for room among major world events.",
+        "Fixed hero lifespan staying steady after fights."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "dce9d368b1336fec32515120b5276461e7236d46",
       "branch": "chore/trial-1432",
       "version": "0.1.11.162",
@@ -120,24 +138,6 @@
         "Quarrelling pieces of the star can now make peace through dedicated quests, and companions answer guards and locals in their own voice.",
         "Hearing now locates off-screen sounds smoothly by angle, and first-sight music rises once at great landmarks.",
         "Fixed Journal objective pins on local maps, indoor compass directions on save load, uncertain danger forecasts, and Discard prompts."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "d05ed1e35de5799f4609fa7bc47854a5a088caad",
-      "branch": "chore/trial-1425",
-      "version": "0.1.11.155",
-      "lifetimeBuild": 1425,
-      "id": "f77e2d6795a968c6e1da",
-      "staged": "2026-12-29T23:25:35.181Z",
-      "downloads": [],
-      "whereToLook": "Start a new journey: the late story is on, so the tower, the last talk and all five endings can now be reached.",
-      "whatsNew": [
-        "New journeys now hold the whole late story: talking flame, crusade or the way alone, blighted city, tower and last answers.",
-        "The last person standing in a fight may beg for their life: let them go or finish it. Those you spare may turn up at the inn.",
-        "Nations whose last town is abandoned now fall, so the crowns can call a crusade. The last three nations always stand.",
-        "Survivors at home and the lost person can join you for good. Ask what they hope for; sent away, they wait at the inn.",
-        "Tell people from elsewhere about your homeland. Read a book to its end and some people will want to hear of it."
       ]
     },
     {
