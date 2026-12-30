@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "07287f6f03d9308805509de781ad7b845d41069e",
+      "branch": "chore/trial-1427",
+      "version": "0.1.11.157",
+      "lifetimeBuild": 1427,
+      "id": "8166464ea1d6707f6fdb",
+      "staged": "2026-12-30T01:08:05.972Z",
+      "downloads": [],
+      "whereToLook": "Hold (A) or press (Y) to inspect any card, watch your new Concentration Bar in combat, and check the cleaner right-side AUTO toggle.",
+      "whatsNew": [
+        "Added a Concentration Bar scaled by Mind, hidden Intellect/Wisdom, and passive Concentration, with stacking drain, refill, and rare tags.",
+        "Hold (A) or press (Y)/[V] to inspect cards anywhere, with dedicated Concentration, Burn, and Chill icons across cards and combat.",
+        "Moved AUTO battle under the combat log above RT actions, moved Sound into the menu, and made Skip contextual next to the diamond.",
+        "Added Remove mark to the MY MARK map popup and (X)/[Del] quick-remove, clearing active waypoints cleanly.",
+        "Campfires now show the fire and visitor beside the camp menu, foes press advantages, and nations change with blight and endings."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "fb3b527697b88e92dd20fe44ee14049448fc9e84",
       "branch": "chore/trial-1426",
       "version": "0.1.11.156",
@@ -118,21 +136,6 @@
       "whatsNew": [
         "Fixed, you asked · Added universal basic combat actions Attack (1 SP, 2+ dmg), Defend (1 SP, +2+ Block) & Smash (2 SP, 5+ blunt dmg).",
         "Every character always has Attack, Defend & Smash in Combat Actions (LT + Up) with live stat/status previews and full combat log support."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "d04f257bf966d05c2b7a36dcf87075fe0a2d870b",
-      "branch": "chore/trial-1419",
-      "version": "0.1.11.149",
-      "lifetimeBuild": 1419,
-      "id": "d1ce6db34c915a9fb9b9",
-      "staged": "2026-12-29T20:48:02.733Z",
-      "downloads": [],
-      "whereToLook": "Ask someone to search the town records, rest past midnight and sleep again. The promised morning stays on the calendar.",
-      "whatsNew": [
-        "In a crowded inn, the reader you need gets a place. If the archivist is recovering, ask another resident to help.",
-        "Splitting a night between two rests no longer skips an appointment. Continue remembers the night you already counted."
       ]
     },
     {
