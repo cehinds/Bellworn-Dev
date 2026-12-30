@@ -1,15 +1,18 @@
 {
   "channel": "dev",
-  "source": "76be165e84c6eedc5a39c9bc83c4d3051b3809dc",
-  "branch": "chore/trial-1450",
-  "version": "0.1.11.180",
-  "lifetimeBuild": 1450,
-  "id": "e762ef07f11a35e0c8cb",
-  "staged": "2026-12-30T14:25:16.378Z",
+  "source": "fefb2924e5aef3bf299386ccaec3e35ca7a7d700",
+  "branch": "chore/trial-1451",
+  "version": "0.1.11.181",
+  "lifetimeBuild": 1451,
+  "id": "af8860bf526776b5ee2f",
+  "staged": "2026-12-30T15:01:41.164Z",
   "downloads": [],
-  "whereToLook": "On a steep road, turn the camera uphill as your companions come over the rise.",
+  "whereToLook": "Check the hour on your way to the guild. In a fight, watch what happens when a companion takes cover.",
   "whatsNew": [
-    "As a hillside dips out of view, your companions’ boots and shadows follow the slope. Their weapons and packs move with them.",
-    "A companion directly between you and the hero steps out of view while the hillside is cut away."
+    "Your guild room note names the room first, then tells you how to find it. The reminder for the map table keeps the day and hour in view.",
+    "When the camera passes behind a low washing line, the cloth clears your face.",
+    "Hit messages leave room for the icon and name of each effect, even when you turn up the text size.",
+    "Cover, concentration and gear effects have their own signs. When you rejoin your companions, you see the cover each one ends up with.",
+    "Controller shortcuts, repair choices and bulk trades use softer shadows so you can see the scene behind them."
   ]
 }

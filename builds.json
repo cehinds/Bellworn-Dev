@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "fefb2924e5aef3bf299386ccaec3e35ca7a7d700",
+      "branch": "chore/trial-1451",
+      "version": "0.1.11.181",
+      "lifetimeBuild": 1451,
+      "id": "af8860bf526776b5ee2f",
+      "staged": "2026-12-30T15:01:41.164Z",
+      "downloads": [],
+      "whereToLook": "Check the hour on your way to the guild. In a fight, watch what happens when a companion takes cover.",
+      "whatsNew": [
+        "Your guild room note names the room first, then tells you how to find it. The reminder for the map table keeps the day and hour in view.",
+        "When the camera passes behind a low washing line, the cloth clears your face.",
+        "Hit messages leave room for the icon and name of each effect, even when you turn up the text size.",
+        "Cover, concentration and gear effects have their own signs. When you rejoin your companions, you see the cover each one ends up with.",
+        "Controller shortcuts, repair choices and bulk trades use softer shadows so you can see the scene behind them."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "76be165e84c6eedc5a39c9bc83c4d3051b3809dc",
       "branch": "chore/trial-1450",
       "version": "0.1.11.180",
@@ -117,25 +135,6 @@
         "Open Character with I, then the Class Tree with C. Use Tab or the controller bumpers to see each ability card.",
         "Move aside warns that more blows can land. The bread cart discovery now fits in its panel.",
         "Guild job notices keep their details when you switch between the folded list and its offers."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "5cc8efdb640a4ef725769ada142f91145a8fae1d",
-      "branch": "chore/trial-1443",
-      "version": "0.1.11.173",
-      "lifetimeBuild": 1443,
-      "id": "4336234d1fc590f80a79",
-      "staged": "2026-12-30T10:34:40.438Z",
-      "downloads": [],
-      "whereToLook": "Cross the Blighted City bridge and look for the ruined watchtower between the two lamps.",
-      "whatsNew": [
-        "The bridge now leads to a stone archway under a broken tower crown.",
-        "If you resume after taking the bread quietly, Dain remembers that you have already passed the wolves.",
-        "Select a class with the keyboard or controller to see its ability card without hiding the selected name.",
-        "The soft backdrop behind indoor rooms continues down past the cutaway walls.",
-        "The High Bridge stairs now have stone walls that follow each step.",
-        "Town signs and the calendar agree on weekdays. A loan never falls due while the bank is closed."
       ]
     },
     {

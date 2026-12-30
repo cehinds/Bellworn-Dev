@@ -1,0 +1,173 @@
+{
+  "loader": "tri1451.loader.js",
+  "framework": "tri1451.framework.js.unityweb",
+  "wasm": "tri1451.wasm.unityweb",
+  "version": "0.1.11.181",
+  "lifetimeBuild": 1451,
+  "data": "tri1451.data.unityweb",
+  "dataBytes": 403490432,
+  "parts": [
+    "tri1451.data.unityweb.000.bin",
+    "tri1451.data.unityweb.001.bin",
+    "tri1451.data.unityweb.002.bin",
+    "tri1451.data.unityweb.003.bin",
+    "tri1451.data.unityweb.004.bin",
+    "tri1451.data.unityweb.005.bin",
+    "tri1451.data.unityweb.006.bin",
+    "tri1451.data.unityweb.007.bin",
+    "tri1451.data.unityweb.008.bin",
+    "tri1451.data.unityweb.009.bin",
+    "tri1451.data.unityweb.010.bin",
+    "tri1451.data.unityweb.011.bin",
+    "tri1451.data.unityweb.012.bin",
+    "tri1451.data.unityweb.013.bin",
+    "tri1451.data.unityweb.014.bin",
+    "tri1451.data.unityweb.015.bin",
+    "tri1451.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    837248
+  ],
+  "partSha256": [
+    "c9bb0b4048fba0b06cccdf7e746da03e00a685c2020e8ba5a872c16e88e5e0bd",
+    "baaf1e3d8e0a9760b9388662504002e091224c0b619059447fd78fea2bfc3995",
+    "1c2d435e1b007cabe6496330b87effb04603c1b0f80934fb977f94e38842cde6",
+    "d63874c5284dcffeecf6c574526bd3cf91331925930f79403c7cd75991036359",
+    "8ff8079c006d390dba9cd46220f0e64abf5e8ac384099c8138a5a98c4d1dc43b",
+    "3d67953c410e49cc6716fe59013cd3b45f5b3ee903ff3a50bca398ca55cc603c",
+    "b9e39c03ca7db076b02c45efe49bcc8ff68a6249a66c83abdc0b2a6a3482581b",
+    "9cc78c933acb4396fd9b52c244fb92209ddfb685d20011cfae30bf2882c21737",
+    "58cb99fc5333ef4fcd62ce0f9c74306937d03b3e4759062a924301ee8382ecb3",
+    "46a3b579162d14f6c23fd6bf427cfe343511c492bcb59328c42423743a785010",
+    "1be6c822f480d380f8ea012824f8440bbb81b7cc2f185b8e09fd56a9429da9ea",
+    "3c0b5607ce15d572e9a86232d0bd80ec5de7ef3da99a849b1dd7d4c3d780296b",
+    "fe6b8a517ede2eff76f0f4bbd2eb4458987c99c16e7f445bba4d4c0576658910",
+    "1ddff641f6e54d4a370f69fe704745938e1adfb56525a097161a4c84a0ec0e96",
+    "e348a0d353a6a9f7a008787b9b1b400cfa7b778c37699e8b49c61bd17f58fd13",
+    "8318799d71258aef7f3b246b44b173b7024f2df9b4341aa7cbb3f687b934ce12",
+    "012dacd08ffc21fe05d3731d123ff5b3c4e0e637258ad6693ee95b67a49dfea5"
+  ],
+  "id": "af8860bf526776b5ee2f",
+  "channel": "dev",
+  "source": "fefb2924e5aef3bf299386ccaec3e35ca7a7d700",
+  "branch": "chore/trial-1451",
+  "staged": "2026-12-30T15:01:41.164Z",
+  "downloads": [],
+  "whereToLook": "Check the hour on your way to the guild. In a fight, watch what happens when a companion takes cover.",
+  "whatsNew": [
+    "Your guild room note names the room first, then tells you how to find it. The reminder for the map table keeps the day and hour in view.",
+    "When the camera passes behind a low washing line, the cloth clears your face.",
+    "Hit messages leave room for the icon and name of each effect, even when you turn up the text size.",
+    "Cover, concentration and gear effects have their own signs. When you rejoin your companions, you see the cover each one ends up with.",
+    "Controller shortcuts, repair choices and bulk trades use softer shadows so you can see the scene behind them."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "af8860bf526776b5ee2f",
+    "rawSha256": "edf38b65a2f0187c35fd808fc976f3a56d2fab6ce6a9191ad6ed5e9a7115ec62",
+    "dataBytes": 403490432,
+    "parts": [
+      {
+        "sha256": "c9bb0b4048fba0b06cccdf7e746da03e00a685c2020e8ba5a872c16e88e5e0bd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "baaf1e3d8e0a9760b9388662504002e091224c0b619059447fd78fea2bfc3995",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1c2d435e1b007cabe6496330b87effb04603c1b0f80934fb977f94e38842cde6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d63874c5284dcffeecf6c574526bd3cf91331925930f79403c7cd75991036359",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8ff8079c006d390dba9cd46220f0e64abf5e8ac384099c8138a5a98c4d1dc43b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3d67953c410e49cc6716fe59013cd3b45f5b3ee903ff3a50bca398ca55cc603c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b9e39c03ca7db076b02c45efe49bcc8ff68a6249a66c83abdc0b2a6a3482581b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9cc78c933acb4396fd9b52c244fb92209ddfb685d20011cfae30bf2882c21737",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "58cb99fc5333ef4fcd62ce0f9c74306937d03b3e4759062a924301ee8382ecb3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "46a3b579162d14f6c23fd6bf427cfe343511c492bcb59328c42423743a785010",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1be6c822f480d380f8ea012824f8440bbb81b7cc2f185b8e09fd56a9429da9ea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3c0b5607ce15d572e9a86232d0bd80ec5de7ef3da99a849b1dd7d4c3d780296b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fe6b8a517ede2eff76f0f4bbd2eb4458987c99c16e7f445bba4d4c0576658910",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1ddff641f6e54d4a370f69fe704745938e1adfb56525a097161a4c84a0ec0e96",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e348a0d353a6a9f7a008787b9b1b400cfa7b778c37699e8b49c61bd17f58fd13",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8318799d71258aef7f3b246b44b173b7024f2df9b4341aa7cbb3f687b934ce12",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "012dacd08ffc21fe05d3731d123ff5b3c4e0e637258ad6693ee95b67a49dfea5",
+        "bytes": 837248,
+        "shared": false
+      }
+    ]
+  }
+}
