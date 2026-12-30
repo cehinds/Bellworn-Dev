@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "49f9d87de6a392aa1bfd7b8a29851d45793771f6",
+      "branch": "chore/trial-1452",
+      "version": "0.1.11.182",
+      "lifetimeBuild": 1452,
+      "id": "ad31c6caf05ae2a4a71f",
+      "staged": "2026-12-30T15:34:13.114Z",
+      "downloads": [],
+      "whereToLook": "In a fight, point to your hero to see what's coming. Click for a closer look. The gold 1 beside a portrait tells you who acts next.",
+      "whatsNew": [
+        "A helping spell starts on your side. Healing can still hurt the undead.",
+        "Hold rings wait until you mean to hold. Once a ring starts filling, letting go early cancels the action.",
+        "Point to a bar to see what it measures. When several effects land on one foe, their names stack up beside it.",
+        "The healer notices your stitches pulling. A stubborn leader gives you credit for bringing supper home even if you slip past the wolves.",
+        "The bread marker lifts clear of the supply sign on the hillside. You can still point to the sign.",
+        "In town, washing strung between houses hangs above your head."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "fefb2924e5aef3bf299386ccaec3e35ca7a7d700",
       "branch": "chore/trial-1451",
       "version": "0.1.11.181",
@@ -116,25 +135,6 @@
         "Card upgrades now add the promised bonus when you choose them. Compare your Strike before and after choosing more damage.",
         "Stay several nights at an inn and the clock counts each day. Old reminders clear when you finish a quest.",
         "Your pack is easier to spot beside the hospital bed. Kitchen doors stay with their walls as the camera moves."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e342f2632e4d354bf800cbb62c3cf18e7264e3fa",
-      "branch": "chore/trial-1444",
-      "version": "0.1.11.174",
-      "lifetimeBuild": 1444,
-      "id": "378673ed7c2550240cb2",
-      "staged": "2026-12-30T10:59:07.376Z",
-      "downloads": [],
-      "whereToLook": "Take the bread past the wolves, save while sneaking, and return to the road with Continue.",
-      "whatsNew": [
-        "Portraits keep finer hair and beard detail as a speaker turns.",
-        "Dain and the other leaders each have their own warning at the cart. Pick a way in and see the risks before you commit.",
-        "Your party stays low after Continue if you saved while slipping away with the bread. Wolves can still catch you.",
-        "Open Character with I, then the Class Tree with C. Use Tab or the controller bumpers to see each ability card.",
-        "Move aside warns that more blows can land. The bread cart discovery now fits in its panel.",
-        "Guild job notices keep their details when you switch between the folded list and its offers."
       ]
     },
     {

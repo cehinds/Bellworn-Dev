@@ -1,0 +1,174 @@
+{
+  "loader": "tri1452.loader.js",
+  "framework": "tri1452.framework.js.unityweb",
+  "wasm": "tri1452.wasm.unityweb",
+  "version": "0.1.11.182",
+  "lifetimeBuild": 1452,
+  "data": "tri1452.data.unityweb",
+  "dataBytes": 403495454,
+  "parts": [
+    "tri1452.data.unityweb.000.bin",
+    "tri1452.data.unityweb.001.bin",
+    "tri1452.data.unityweb.002.bin",
+    "tri1452.data.unityweb.003.bin",
+    "tri1452.data.unityweb.004.bin",
+    "tri1452.data.unityweb.005.bin",
+    "tri1452.data.unityweb.006.bin",
+    "tri1452.data.unityweb.007.bin",
+    "tri1452.data.unityweb.008.bin",
+    "tri1452.data.unityweb.009.bin",
+    "tri1452.data.unityweb.010.bin",
+    "tri1452.data.unityweb.011.bin",
+    "tri1452.data.unityweb.012.bin",
+    "tri1452.data.unityweb.013.bin",
+    "tri1452.data.unityweb.014.bin",
+    "tri1452.data.unityweb.015.bin",
+    "tri1452.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    842270
+  ],
+  "partSha256": [
+    "07ff5d5642f0d2f5915879bbfc3681580283e8616e8aceae21ad18fe4dba92d4",
+    "a72bd45ce6ea0e76a3ac55cd761da0d2619529f37f003ba245f099e98a33696c",
+    "df3df81c01896cd5bcfb1258d6ddec96daca49734d00d5450d10bf573208d4fa",
+    "b015fed7ba995b0192ce9d8e6011bb9e43e01bb3280f4e5994bd7398808c74f6",
+    "935198cd1a1f70ef962e266c18262a2cfead645489c042d1b8f5ba637bf7a09e",
+    "2cba46197cc799f7d15a866ef518bce73340a37350120ad1adf6986c470f0599",
+    "9278cc87dddef50b4f8cf85259ad3ff27b2fb8fc9c01392f8ffe067420dc16e6",
+    "b63d9032c5553164be4c31249f73d7bb87a0e7a7e70a009ca134f11ca812fdf3",
+    "17624b2c1acb514965aedb6e2031fba000415457e4013391865cb5a4156cf61e",
+    "fb79ac19f6e7534240ae2cbcca60788be697be6da2b1bb431db598f2a68e319a",
+    "2a7d5075ba186ae5aaa293ccbb7750395c4d35f04accb2e8b04ac83c01184ec9",
+    "ad6ef72458c6560cfc1430c56c53b593665525185d7b56da018aa80e1cb5e7c9",
+    "b1031193deae9cd6419227c486efabc68fbe8193a5f24d19c365c7ac84ceb6d3",
+    "e19643ecd99119ae03918d8e7cd72693262f5a1bd4e52e910c7ac46f3b695b4b",
+    "bc93d03c367154177f0adcf7b3779377b3744582ce1124c22df1ca8af1709768",
+    "5a0e8097a0e3a825d0aba599837855d6eba9646871e3fa5a007f9b29793545f1",
+    "fd1ad98e000a50c8303e3b2499fdb6451d211bc4268d3861201a51674df61de8"
+  ],
+  "id": "ad31c6caf05ae2a4a71f",
+  "channel": "dev",
+  "source": "49f9d87de6a392aa1bfd7b8a29851d45793771f6",
+  "branch": "chore/trial-1452",
+  "staged": "2026-12-30T15:34:13.114Z",
+  "downloads": [],
+  "whereToLook": "In a fight, point to your hero to see what's coming. Click for a closer look. The gold 1 beside a portrait tells you who acts next.",
+  "whatsNew": [
+    "A helping spell starts on your side. Healing can still hurt the undead.",
+    "Hold rings wait until you mean to hold. Once a ring starts filling, letting go early cancels the action.",
+    "Point to a bar to see what it measures. When several effects land on one foe, their names stack up beside it.",
+    "The healer notices your stitches pulling. A stubborn leader gives you credit for bringing supper home even if you slip past the wolves.",
+    "The bread marker lifts clear of the supply sign on the hillside. You can still point to the sign.",
+    "In town, washing strung between houses hangs above your head."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "ad31c6caf05ae2a4a71f",
+    "rawSha256": "e6bd772055708b314bd5734a4cdae2bba0b2c045040e065c524374cb9f06b2a6",
+    "dataBytes": 403495454,
+    "parts": [
+      {
+        "sha256": "07ff5d5642f0d2f5915879bbfc3681580283e8616e8aceae21ad18fe4dba92d4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a72bd45ce6ea0e76a3ac55cd761da0d2619529f37f003ba245f099e98a33696c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "df3df81c01896cd5bcfb1258d6ddec96daca49734d00d5450d10bf573208d4fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b015fed7ba995b0192ce9d8e6011bb9e43e01bb3280f4e5994bd7398808c74f6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "935198cd1a1f70ef962e266c18262a2cfead645489c042d1b8f5ba637bf7a09e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2cba46197cc799f7d15a866ef518bce73340a37350120ad1adf6986c470f0599",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9278cc87dddef50b4f8cf85259ad3ff27b2fb8fc9c01392f8ffe067420dc16e6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b63d9032c5553164be4c31249f73d7bb87a0e7a7e70a009ca134f11ca812fdf3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "17624b2c1acb514965aedb6e2031fba000415457e4013391865cb5a4156cf61e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fb79ac19f6e7534240ae2cbcca60788be697be6da2b1bb431db598f2a68e319a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a7d5075ba186ae5aaa293ccbb7750395c4d35f04accb2e8b04ac83c01184ec9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ad6ef72458c6560cfc1430c56c53b593665525185d7b56da018aa80e1cb5e7c9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b1031193deae9cd6419227c486efabc68fbe8193a5f24d19c365c7ac84ceb6d3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e19643ecd99119ae03918d8e7cd72693262f5a1bd4e52e910c7ac46f3b695b4b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc93d03c367154177f0adcf7b3779377b3744582ce1124c22df1ca8af1709768",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5a0e8097a0e3a825d0aba599837855d6eba9646871e3fa5a007f9b29793545f1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fd1ad98e000a50c8303e3b2499fdb6451d211bc4268d3861201a51674df61de8",
+        "bytes": 842270,
+        "shared": false
+      }
+    ]
+  }
+}

@@ -1,18 +1,19 @@
 {
   "channel": "dev",
-  "source": "fefb2924e5aef3bf299386ccaec3e35ca7a7d700",
-  "branch": "chore/trial-1451",
-  "version": "0.1.11.181",
-  "lifetimeBuild": 1451,
-  "id": "af8860bf526776b5ee2f",
-  "staged": "2026-12-30T15:01:41.164Z",
+  "source": "49f9d87de6a392aa1bfd7b8a29851d45793771f6",
+  "branch": "chore/trial-1452",
+  "version": "0.1.11.182",
+  "lifetimeBuild": 1452,
+  "id": "ad31c6caf05ae2a4a71f",
+  "staged": "2026-12-30T15:34:13.114Z",
   "downloads": [],
-  "whereToLook": "Check the hour on your way to the guild. In a fight, watch what happens when a companion takes cover.",
+  "whereToLook": "In a fight, point to your hero to see what's coming. Click for a closer look. The gold 1 beside a portrait tells you who acts next.",
   "whatsNew": [
-    "Your guild room note names the room first, then tells you how to find it. The reminder for the map table keeps the day and hour in view.",
-    "When the camera passes behind a low washing line, the cloth clears your face.",
-    "Hit messages leave room for the icon and name of each effect, even when you turn up the text size.",
-    "Cover, concentration and gear effects have their own signs. When you rejoin your companions, you see the cover each one ends up with.",
-    "Controller shortcuts, repair choices and bulk trades use softer shadows so you can see the scene behind them."
+    "A helping spell starts on your side. Healing can still hurt the undead.",
+    "Hold rings wait until you mean to hold. Once a ring starts filling, letting go early cancels the action.",
+    "Point to a bar to see what it measures. When several effects land on one foe, their names stack up beside it.",
+    "The healer notices your stitches pulling. A stubborn leader gives you credit for bringing supper home even if you slip past the wolves.",
+    "The bread marker lifts clear of the supply sign on the hillside. You can still point to the sign.",
+    "In town, washing strung between houses hangs above your head."
   ]
 }
