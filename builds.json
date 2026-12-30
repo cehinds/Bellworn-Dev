@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
+      "branch": "chore/trial-1429",
+      "version": "0.1.11.159",
+      "lifetimeBuild": 1429,
+      "id": "bf5cd9c5c66b1eb951c2",
+      "staged": "2026-12-30T01:56:08.679Z",
+      "downloads": [],
+      "whereToLook": "Upgrade cards to see weighted rarity tiers, inspect a mutated card's tree to downcast or fork it, and furnish your own home.",
+      "whatsNew": [
+        "Card upgrades now match each card's real role with Common, Uncommon, Rare, and Masterwork rarity tiers and badges.",
+        "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
+        "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
+        "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "3ff8b089e309978936361bea00b49323cad8268e",
       "branch": "chore/trial-1428",
       "version": "0.1.11.158",
@@ -121,23 +138,6 @@
         "Sign the old marker outside a boss's door and the next fall to that boss wakes you there.",
         "Live true to your hero's past and earn a second try in some talks. Smash now breaks a guarded foe's stance.",
         "The last talk and five endings are built in but can't be reached yet: the late story is still off in a normal journey."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "2d25eeedde48135d1a7a6499e25f40510839dd7a",
-      "branch": "chore/trial-1421",
-      "version": "0.1.11.151",
-      "lifetimeBuild": 1421,
-      "id": "277129f22a5104ab67da",
-      "staged": "2026-12-29T21:51:04.393Z",
-      "downloads": [],
-      "whereToLook": "Test class-tinted actions (Channel Mana/Second Wind/Feint Step), Class Modal LT/RT progression, background skill XP flow & companion stay.",
-      "whatsNew": [
-        "Fixed, you asked · Added class-tinted scaling signature actions (Channel Mana, Second Wind, Feint Step & subclasses) in Actions.",
-        "Added separate Class Level/XP, Class Tree prepared ability slots, 5 ability categories, Known Trainer learning & every-5-level milestones.",
-        "Added organic background skill XP (weapons, gear, endurance, crafting, tools, speech) with percentage-split class & subclass XP flow.",
-        "Added dynamic companion stay duration (~12h/sunset vs overnight), hidden stay meter (hunger/HP/rest/callouts) & paid/ration stay extension."
       ]
     },
     {

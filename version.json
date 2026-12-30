@@ -1,17 +1,17 @@
 {
   "channel": "dev",
-  "source": "3ff8b089e309978936361bea00b49323cad8268e",
-  "branch": "chore/trial-1428",
-  "version": "0.1.11.158",
-  "lifetimeBuild": 1428,
-  "id": "ae78f1fdecd1d1fae708",
-  "staged": "2026-12-30T01:33:32.659Z",
+  "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
+  "branch": "chore/trial-1429",
+  "version": "0.1.11.159",
+  "lifetimeBuild": 1429,
+  "id": "bf5cd9c5c66b1eb951c2",
+  "staged": "2026-12-30T01:56:08.679Z",
   "downloads": [],
-  "whereToLook": "Open YOUR DECK to see the new 3-column 5-tab view, sit on any inn stool or bench, and check Partial and Full Cover shields in combat.",
+  "whereToLook": "Upgrade cards to see weighted rarity tiers, inspect a mutated card's tree to downcast or fork it, and furnish your own home.",
   "whatsNew": [
-    "Fixed character creation so starting skills and spells match only your chosen picks, removing unchosen Snowlight and Ember Ward leaks.",
-    "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
-    "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
-    "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
+    "Card upgrades now match each card's real role with Common, Uncommon, Rare, and Masterwork rarity tiers and badges.",
+    "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
+    "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
+    "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
   ]
 }

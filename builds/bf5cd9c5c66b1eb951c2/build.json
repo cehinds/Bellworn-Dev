@@ -1,0 +1,164 @@
+{
+  "loader": "tri1429.loader.js",
+  "framework": "tri1429.framework.js.unityweb",
+  "wasm": "tri1429.wasm.unityweb",
+  "version": "0.1.11.159",
+  "lifetimeBuild": 1429,
+  "data": "tri1429.data.unityweb",
+  "dataBytes": 402252336,
+  "parts": [
+    "tri1429.data.unityweb.000.bin",
+    "tri1429.data.unityweb.001.bin",
+    "tri1429.data.unityweb.002.bin",
+    "tri1429.data.unityweb.003.bin",
+    "tri1429.data.unityweb.004.bin",
+    "tri1429.data.unityweb.005.bin",
+    "tri1429.data.unityweb.006.bin",
+    "tri1429.data.unityweb.007.bin",
+    "tri1429.data.unityweb.008.bin",
+    "tri1429.data.unityweb.009.bin",
+    "tri1429.data.unityweb.010.bin",
+    "tri1429.data.unityweb.011.bin",
+    "tri1429.data.unityweb.012.bin",
+    "tri1429.data.unityweb.013.bin",
+    "tri1429.data.unityweb.014.bin",
+    "tri1429.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24764976
+  ],
+  "partSha256": [
+    "760b878ad83006ec6aadfae6e096d892a4c48a415d69297027004cf5ebc586d8",
+    "5d0d2434d6246568354a482db8081ce8a209fda85046e6d07e701b39bcbb25d1",
+    "1ea6f97a27744bb15666878f98ab95b060f69e8b59620bc39f95d4092f1cc841",
+    "2a0291eaba8daeb8553d604d5cdedd4fe48e155496bc9bbcc658409a7018b3f1",
+    "3b10ff11b02ed768e304d3d70fa619344ce43841c4631919437d5847fcb2e3e4",
+    "4c480ecdb982f7a8b828b6070b55f8c08cc5d1d61cf351b313f77efd8c736b90",
+    "241a289ca1e6c8f934286cd99ceadea213110acd5d63310f2b922fa52ee008a9",
+    "171e19efa20168abb7e4c5058b9dc7191d31982e48f4d897d8f4fce0048f95a1",
+    "0901000e3f099844ebf175b3b98ece2f0c05c893dae2e9a735b99d954f3e1bcf",
+    "f7d53de6eb527a7d12788a343a315f845401361ccae52803b3af5c75735a6d27",
+    "289632c23f52c382391e06477ff7f7e753b72e3b408428cd762dcb28c93e9ec2",
+    "6f112bc75cd0e94be627df5ebec7c94e833fd467999b884376a35f2b47070cc7",
+    "de0fd51c9ced10fe4df9fc16c66a32e8dfaeafa041efa60314f19bd9094c2584",
+    "21e56804572cd90699fba18cc2965539dd1aac307780521214e82ba6e5a1b7ef",
+    "71fd9ee93a650dc839842687e49b9c7e12baac2d5ebee64b54ae59dbe957755f",
+    "b859767cf857932e1d60043373969bd667c9c8dbe9d1c7897b466da8e0d0bafb"
+  ],
+  "id": "bf5cd9c5c66b1eb951c2",
+  "channel": "dev",
+  "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
+  "branch": "chore/trial-1429",
+  "staged": "2026-12-30T01:56:08.679Z",
+  "downloads": [],
+  "whereToLook": "Upgrade cards to see weighted rarity tiers, inspect a mutated card's tree to downcast or fork it, and furnish your own home.",
+  "whatsNew": [
+    "Card upgrades now match each card's real role with Common, Uncommon, Rare, and Masterwork rarity tiers and badges.",
+    "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
+    "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
+    "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "bf5cd9c5c66b1eb951c2",
+    "rawSha256": "03bee63622293758177fcb6086fc330408cbe423fa9fdf0eca08e5eadd588cf5",
+    "dataBytes": 402252336,
+    "parts": [
+      {
+        "sha256": "760b878ad83006ec6aadfae6e096d892a4c48a415d69297027004cf5ebc586d8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5d0d2434d6246568354a482db8081ce8a209fda85046e6d07e701b39bcbb25d1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1ea6f97a27744bb15666878f98ab95b060f69e8b59620bc39f95d4092f1cc841",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a0291eaba8daeb8553d604d5cdedd4fe48e155496bc9bbcc658409a7018b3f1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3b10ff11b02ed768e304d3d70fa619344ce43841c4631919437d5847fcb2e3e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4c480ecdb982f7a8b828b6070b55f8c08cc5d1d61cf351b313f77efd8c736b90",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "241a289ca1e6c8f934286cd99ceadea213110acd5d63310f2b922fa52ee008a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "171e19efa20168abb7e4c5058b9dc7191d31982e48f4d897d8f4fce0048f95a1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0901000e3f099844ebf175b3b98ece2f0c05c893dae2e9a735b99d954f3e1bcf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f7d53de6eb527a7d12788a343a315f845401361ccae52803b3af5c75735a6d27",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "289632c23f52c382391e06477ff7f7e753b72e3b408428cd762dcb28c93e9ec2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6f112bc75cd0e94be627df5ebec7c94e833fd467999b884376a35f2b47070cc7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "de0fd51c9ced10fe4df9fc16c66a32e8dfaeafa041efa60314f19bd9094c2584",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "21e56804572cd90699fba18cc2965539dd1aac307780521214e82ba6e5a1b7ef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "71fd9ee93a650dc839842687e49b9c7e12baac2d5ebee64b54ae59dbe957755f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b859767cf857932e1d60043373969bd667c9c8dbe9d1c7897b466da8e0d0bafb",
+        "bytes": 24764976,
+        "shared": false
+      }
+    ]
+  }
+}
