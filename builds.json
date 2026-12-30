@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "000fe0444ab59a4266171375cd4356c71a89a8d3",
+      "branch": "chore/trial-1447",
+      "version": "0.1.11.177",
+      "lifetimeBuild": 1447,
+      "id": "219903e373405abdfaa3",
+      "staged": "2026-12-30T12:35:35.571Z",
+      "downloads": [],
+      "whereToLook": "Creep up to the bread cart with Rallis. Watch the hillside as he speaks, then decide whether to give the signal.",
+      "whatsNew": [
+        "The camera keeps the ground in view when you talk beside a steep ridge.",
+        "The sneak prompt tells you that standing calls off an ambush. Your signal to attack stays on its own line.",
+        "The first running tip waits until you finish sneaking. Standing to call the party back now gives you one message.",
+        "What Rallis says over supper depends on who got the bread and how much the cook paid.",
+        "The ferryman points out the ferry girl and tells you what she calls him now.",
+        "When a skill idea comes to you in your sleep, your rest pauses while you decide what to do. Close the page to keep resting."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "7178d888b587916f2f72599c98b11db5c2a51d0b",
       "branch": "chore/trial-1446",
       "version": "0.1.11.176",
@@ -125,22 +144,6 @@
         "The hero and close portraits keep their finer detail on crowded streets. Beds have shaped pillows and stitched covers.",
         "Card upgrades explain what changes, including extra traps and longer banners and transformations.",
         "Autosaves spread their work across frames to keep journeys moving."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
-      "branch": "chore/trial-1439",
-      "version": "0.1.11.169",
-      "lifetimeBuild": 1439,
-      "id": "6b562cffa9946d7cfaf1",
-      "staged": "2026-12-30T07:13:18.268Z",
-      "downloads": [],
-      "whereToLook": "Walk through town across a full game hour with no hitch, and listen for greetings and remarks spoken in each character's own voice.",
-      "whatsNew": [
-        "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
-        "Greetings, remarks, and opinions now speak in each character's own voice.",
-        "Expanded the chatter verification check to step across a full season."
       ]
     },
     {

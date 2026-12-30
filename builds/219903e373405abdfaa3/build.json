@@ -1,0 +1,174 @@
+{
+  "loader": "tri1447.loader.js",
+  "framework": "tri1447.framework.js.unityweb",
+  "wasm": "tri1447.wasm.unityweb",
+  "version": "0.1.11.177",
+  "lifetimeBuild": 1447,
+  "data": "tri1447.data.unityweb",
+  "dataBytes": 403484863,
+  "parts": [
+    "tri1447.data.unityweb.000.bin",
+    "tri1447.data.unityweb.001.bin",
+    "tri1447.data.unityweb.002.bin",
+    "tri1447.data.unityweb.003.bin",
+    "tri1447.data.unityweb.004.bin",
+    "tri1447.data.unityweb.005.bin",
+    "tri1447.data.unityweb.006.bin",
+    "tri1447.data.unityweb.007.bin",
+    "tri1447.data.unityweb.008.bin",
+    "tri1447.data.unityweb.009.bin",
+    "tri1447.data.unityweb.010.bin",
+    "tri1447.data.unityweb.011.bin",
+    "tri1447.data.unityweb.012.bin",
+    "tri1447.data.unityweb.013.bin",
+    "tri1447.data.unityweb.014.bin",
+    "tri1447.data.unityweb.015.bin",
+    "tri1447.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    831679
+  ],
+  "partSha256": [
+    "175fd3c08a64f1d96e37ac6875a06ec5a8dbca9929727185bd175fc4ea9de8ef",
+    "0736a11049663a87358482e9bc7c3a47268bb92a3180d86641092754a9b2ddde",
+    "95067348715e1ed5ac336a8c98da8a5ae463a8794293b714814f1ee0487fe2cb",
+    "6be412fdc4bb8ffba116b498989e83329c65467259dfdfc26be5df1661d52937",
+    "a520001fb537544f778147fc2e3752ecd9a155c4a225c2c05ce5b9cdeb05ce98",
+    "27e2db712607eaa679adf013c5bbee1125615b9cb86f1ca9076242b887d73140",
+    "8b4edc481e0f70edc6d4e526ed8873ec8e3a515dbd5a09af15aac86a013c30a7",
+    "71ffdbfe54566baa895985e1bc72f520a35a36cb2efd86c0c4476e17673ff538",
+    "2381ea687565787fc9f5b8402ad63f6b6bc905022d0e7c80d490c04b7eb14021",
+    "31843ca6cda23eaf07755185114d069945bfed56361b36263e0a822689e6dac7",
+    "e87823c9ab6f8a2cd868bce4fea57ba5dd672499ffadb69b0222913250469f05",
+    "d981e54546fd092e0841a7002c9654ca31b44c77786761269b920c7ade3a5d15",
+    "1c9a9b0ba9dd1e156bc7f1ae693a03f9508c680d29f4326d71f05d8cf87d9a2f",
+    "f55c70d1ed3ccd4d2cef8e1ac7b831963ec5ee7cdadea974bea78017f8712372",
+    "ea77759ae5e7d5d634dfb1bfee3e87890b89b07867fd648ef72730e5eaaf095d",
+    "6994a0bafc5d1f0941848bb34e3f7e71c0ae2b697a74a3f6bb8517b6ae33de9c",
+    "91d3a38e1554258716dec98e3c165dd4abe0f476a6750e5d5a9ab174858a9e86"
+  ],
+  "id": "219903e373405abdfaa3",
+  "channel": "dev",
+  "source": "000fe0444ab59a4266171375cd4356c71a89a8d3",
+  "branch": "chore/trial-1447",
+  "staged": "2026-12-30T12:35:35.571Z",
+  "downloads": [],
+  "whereToLook": "Creep up to the bread cart with Rallis. Watch the hillside as he speaks, then decide whether to give the signal.",
+  "whatsNew": [
+    "The camera keeps the ground in view when you talk beside a steep ridge.",
+    "The sneak prompt tells you that standing calls off an ambush. Your signal to attack stays on its own line.",
+    "The first running tip waits until you finish sneaking. Standing to call the party back now gives you one message.",
+    "What Rallis says over supper depends on who got the bread and how much the cook paid.",
+    "The ferryman points out the ferry girl and tells you what she calls him now.",
+    "When a skill idea comes to you in your sleep, your rest pauses while you decide what to do. Close the page to keep resting."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "219903e373405abdfaa3",
+    "rawSha256": "88d0f4d397eafb1c94dd640846e907ae407f38f62c3d7cbebae53b15fc54afac",
+    "dataBytes": 403484863,
+    "parts": [
+      {
+        "sha256": "175fd3c08a64f1d96e37ac6875a06ec5a8dbca9929727185bd175fc4ea9de8ef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0736a11049663a87358482e9bc7c3a47268bb92a3180d86641092754a9b2ddde",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "95067348715e1ed5ac336a8c98da8a5ae463a8794293b714814f1ee0487fe2cb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6be412fdc4bb8ffba116b498989e83329c65467259dfdfc26be5df1661d52937",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a520001fb537544f778147fc2e3752ecd9a155c4a225c2c05ce5b9cdeb05ce98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27e2db712607eaa679adf013c5bbee1125615b9cb86f1ca9076242b887d73140",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8b4edc481e0f70edc6d4e526ed8873ec8e3a515dbd5a09af15aac86a013c30a7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "71ffdbfe54566baa895985e1bc72f520a35a36cb2efd86c0c4476e17673ff538",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2381ea687565787fc9f5b8402ad63f6b6bc905022d0e7c80d490c04b7eb14021",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "31843ca6cda23eaf07755185114d069945bfed56361b36263e0a822689e6dac7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e87823c9ab6f8a2cd868bce4fea57ba5dd672499ffadb69b0222913250469f05",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d981e54546fd092e0841a7002c9654ca31b44c77786761269b920c7ade3a5d15",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1c9a9b0ba9dd1e156bc7f1ae693a03f9508c680d29f4326d71f05d8cf87d9a2f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f55c70d1ed3ccd4d2cef8e1ac7b831963ec5ee7cdadea974bea78017f8712372",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ea77759ae5e7d5d634dfb1bfee3e87890b89b07867fd648ef72730e5eaaf095d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6994a0bafc5d1f0941848bb34e3f7e71c0ae2b697a74a3f6bb8517b6ae33de9c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "91d3a38e1554258716dec98e3c165dd4abe0f476a6750e5d5a9ab174858a9e86",
+        "bytes": 831679,
+        "shared": false
+      }
+    ]
+  }
+}

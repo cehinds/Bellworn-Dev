@@ -1,16 +1,19 @@
 {
   "channel": "dev",
-  "source": "7178d888b587916f2f72599c98b11db5c2a51d0b",
-  "branch": "chore/trial-1446",
-  "version": "0.1.11.176",
-  "lifetimeBuild": 1446,
-  "id": "78c72cd2c0e88f7f8551",
-  "staged": "2026-12-30T12:10:49.053Z",
+  "source": "000fe0444ab59a4266171375cd4356c71a89a8d3",
+  "branch": "chore/trial-1447",
+  "version": "0.1.11.177",
+  "lifetimeBuild": 1447,
+  "id": "219903e373405abdfaa3",
+  "staged": "2026-12-30T12:35:35.571Z",
   "downloads": [],
-  "whereToLook": "Visit the Wayfarers’ Hall. Ask the steward about the bread cart and decide whether to register with the company or go alone.",
+  "whereToLook": "Creep up to the bread cart with Rallis. Watch the hillside as he speaks, then decide whether to give the signal.",
   "whatsNew": [
-    "The steward tells you who needs the bread. You can see the company name and the solo choice at a glance.",
-    "The healer and the guild leader now start preparing their portraits as you enter, so you can see who’s speaking sooner.",
-    "The bronze crest over the inn door fades with its support when the camera cuts through the porch."
+    "The camera keeps the ground in view when you talk beside a steep ridge.",
+    "The sneak prompt tells you that standing calls off an ambush. Your signal to attack stays on its own line.",
+    "The first running tip waits until you finish sneaking. Standing to call the party back now gives you one message.",
+    "What Rallis says over supper depends on who got the bread and how much the cook paid.",
+    "The ferryman points out the ferry girl and tells you what she calls him now.",
+    "When a skill idea comes to you in your sleep, your rest pauses while you decide what to do. Close the page to keep resting."
   ]
 }
