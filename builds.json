@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "60ce6c0fadda117bd1593fe562ac6e83cdd7f361",
+      "branch": "chore/trial-1440",
+      "version": "0.1.11.170",
+      "lifetimeBuild": 1440,
+      "id": "d93333cf4500fe2dfbc2",
+      "staged": "2026-12-30T09:11:00.925Z",
+      "downloads": [],
+      "whereToLook": "Wake in the ward, find out who paid for your care and follow the directions to the Hall.",
+      "whatsNew": [
+        "The hero and close portraits keep their finer detail on crowded streets. Beds have shaped pillows and stitched covers.",
+        "Card upgrades explain what changes, including extra traps and longer banners and transformations.",
+        "Autosaves spread their work across frames to keep journeys moving."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
       "branch": "chore/trial-1439",
       "version": "0.1.11.169",
@@ -119,22 +135,6 @@
         "Tied the three weaknesses to three leaders, and a star piece can now pay for an army.",
         "Wars between nations now wait for room among major world events.",
         "Fixed hero lifespan staying steady after fights."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "dce9d368b1336fec32515120b5276461e7236d46",
-      "branch": "chore/trial-1432",
-      "version": "0.1.11.162",
-      "lifetimeBuild": 1432,
-      "id": "f4d20feabe16d4184ac9",
-      "staged": "2026-12-30T03:48:57.477Z",
-      "downloads": [],
-      "whereToLook": "Walk the blighted city and climb its tower, take on companion personal quests, and weigh the cost of longer life.",
-      "whatsNew": [
-        "Walk through the blighted city, explore its side rooms and finds, spend an evening inside, and climb its tower.",
-        "Each companion now has a personal quest of their own to pursue alongside you.",
-        "Heroes can now lengthen their lives, at a price."
       ]
     },
     {

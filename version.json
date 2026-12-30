@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
-  "branch": "chore/trial-1439",
-  "version": "0.1.11.169",
-  "lifetimeBuild": 1439,
-  "id": "6b562cffa9946d7cfaf1",
-  "staged": "2026-12-30T07:13:18.268Z",
+  "source": "60ce6c0fadda117bd1593fe562ac6e83cdd7f361",
+  "branch": "chore/trial-1440",
+  "version": "0.1.11.170",
+  "lifetimeBuild": 1440,
+  "id": "d93333cf4500fe2dfbc2",
+  "staged": "2026-12-30T09:11:00.925Z",
   "downloads": [],
-  "whereToLook": "Walk through town across a full game hour with no hitch, and listen for greetings and remarks spoken in each character's own voice.",
+  "whereToLook": "Wake in the ward, find out who paid for your care and follow the directions to the Hall.",
   "whatsNew": [
-    "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
-    "Greetings, remarks, and opinions now speak in each character's own voice.",
-    "Expanded the chatter verification check to step across a full season."
+    "The hero and close portraits keep their finer detail on crowded streets. Beds have shaped pillows and stitched covers.",
+    "Card upgrades explain what changes, including extra traps and longer banners and transformations.",
+    "Autosaves spread their work across frames to keep journeys moving."
   ]
 }
