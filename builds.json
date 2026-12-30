@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "99bf45b6c57ab0020b1fedb234f29d725433118a",
+      "branch": "chore/trial-1442",
+      "version": "0.1.11.172",
+      "lifetimeBuild": 1442,
+      "id": "c4dd4bf36bb5022fa529",
+      "staged": "2026-12-30T10:00:19.838Z",
+      "downloads": [],
+      "whereToLook": "Try slipping past the wolves at the bread cart, or return to the Blighted City and climb the high bridge.",
+      "whatsNew": [
+        "The Blighted City has its own ashen sky. The map opens again and the way to the flame is clear.",
+        "Your journal follows the choice to sneak away with the bread or fight the wolves.",
+        "Read the opening hours on public buildings. Choose how long to train and see which conversations take time.",
+        "Indoor cutaways have a softer backdrop in daylight and by the hearth on Medium and High.",
+        "Key and button icons appear in instructions. Character creation moves to Continue after a choice.",
+        "Heavy traps deal their full damage. Books stay on the same shelf after a fight."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "bbc6be9f8a2b67f63469896d8f458588cb4ecab9",
       "branch": "chore/trial-1441",
       "version": "0.1.11.171",
@@ -118,24 +137,6 @@
         "Made the remaining odd menus work consistently like the rest, and opened remaining world objects cleanly beside the pack.",
         "Promised combat routs now hold reliably even when a blow lands harder than previewed.",
         "Counted caves, lost books, and legends separately in village state checks."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "bdcea096978209b945241b7645166ea92f0d204e",
-      "branch": "chore/trial-1434",
-      "version": "0.1.11.164",
-      "lifetimeBuild": 1434,
-      "id": "ec137d80b355cfc528dd",
-      "staged": "2026-12-30T04:47:41.282Z",
-      "downloads": [],
-      "whereToLook": "Follow the Abbey search with your guide, then report back. Check reaction cards to see who takes the hit.",
-      "whatsNew": [
-        "Find your current story from the Journal and open Town Hall services before small talk.",
-        "Explore a large dungeon and watch for collapsing caves.",
-        "See warnings at rebuilt villages and return to check on a repaired wall.",
-        "Follow missing star stones between towns and recover confiscated quest stones.",
-        "Reaction cards distinguish damage to you from damage spared to allies. Older patrol saves keep their next Strike."
       ]
     },
     {

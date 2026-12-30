@@ -1,0 +1,174 @@
+{
+  "loader": "tri1442.loader.js",
+  "framework": "tri1442.framework.js.unityweb",
+  "wasm": "tri1442.wasm.unityweb",
+  "version": "0.1.11.172",
+  "lifetimeBuild": 1442,
+  "data": "tri1442.data.unityweb",
+  "dataBytes": 402997127,
+  "parts": [
+    "tri1442.data.unityweb.000.bin",
+    "tri1442.data.unityweb.001.bin",
+    "tri1442.data.unityweb.002.bin",
+    "tri1442.data.unityweb.003.bin",
+    "tri1442.data.unityweb.004.bin",
+    "tri1442.data.unityweb.005.bin",
+    "tri1442.data.unityweb.006.bin",
+    "tri1442.data.unityweb.007.bin",
+    "tri1442.data.unityweb.008.bin",
+    "tri1442.data.unityweb.009.bin",
+    "tri1442.data.unityweb.010.bin",
+    "tri1442.data.unityweb.011.bin",
+    "tri1442.data.unityweb.012.bin",
+    "tri1442.data.unityweb.013.bin",
+    "tri1442.data.unityweb.014.bin",
+    "tri1442.data.unityweb.015.bin",
+    "tri1442.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    343943
+  ],
+  "partSha256": [
+    "66f1505b771cf1cf282ca0814a06e0ccda3bb5066f936ad0577724d6cf4ac588",
+    "45a7074064e5201f275af37f4b86f5c931c86d2e75eb8faa91bfcb8b5fbc1f69",
+    "5f7c3cc8b14ba29d23d0576bd9ad6b6ce5884770964ec7a014e3586c56afb39c",
+    "890a6ce0f8f63bc4e60fb877ddc9281e61e23295aec5ec3056def640b4664ed6",
+    "70f182346869c89a6a5ef5a48eb1418b12aa38a0b60fe05524d8150564c0f019",
+    "afcb9ccfd82e6464df17e8a802fa346c5909ce25f214c0ef32056deb9eb079bf",
+    "25f1d00dd6414a39885c2e41b9cb75e0d6f1d41b6fb2d3b27f7f8e203c4b50eb",
+    "df56d2df487ee7488d06dea6ab9f146aba16b890048fd6a32304ad819a642453",
+    "f357667a022bdf57079fff7d8c2f95b9309c24d87cb79eb4da1b1c07e5635208",
+    "9c48b9d103f4e379e052681532c886c27973ddf635d110ab542da7f30c6c5998",
+    "71bfcc46a9ba017ac9f80ac7ae432f4468d8dbbbab961933251d642074c5025e",
+    "a2e358ef6a8d3eb77f0dca695bdc33bf55b6f6d3d84869952b9bb61902d1a26a",
+    "00a5c58ac1f6e3b77c7081532a0c05812e937aaab6b2478dd1ac7a08430fb7eb",
+    "ba0d75f936d3883d4f66dde7455f79836e38c52899bdee1fdbe3caf24d447916",
+    "56a1211843d6934a366db0031f8da10d4758e65545f551a21d179561efea547e",
+    "d29e6b7c806f043b7a9cc04681c61f40345f9eb6b7d9d64f17d4d48787026bca",
+    "c3287a64389d3f11aca56fc21a11af3bce970fef1084576e70ccbd1e6e50b04a"
+  ],
+  "id": "c4dd4bf36bb5022fa529",
+  "channel": "dev",
+  "source": "99bf45b6c57ab0020b1fedb234f29d725433118a",
+  "branch": "chore/trial-1442",
+  "staged": "2026-12-30T10:00:19.838Z",
+  "downloads": [],
+  "whereToLook": "Try slipping past the wolves at the bread cart, or return to the Blighted City and climb the high bridge.",
+  "whatsNew": [
+    "The Blighted City has its own ashen sky. The map opens again and the way to the flame is clear.",
+    "Your journal follows the choice to sneak away with the bread or fight the wolves.",
+    "Read the opening hours on public buildings. Choose how long to train and see which conversations take time.",
+    "Indoor cutaways have a softer backdrop in daylight and by the hearth on Medium and High.",
+    "Key and button icons appear in instructions. Character creation moves to Continue after a choice.",
+    "Heavy traps deal their full damage. Books stay on the same shelf after a fight."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "c4dd4bf36bb5022fa529",
+    "rawSha256": "5c60177154d47de1a8c6946b60def0291004b235bcca9e21fb3d544ca7afe9a0",
+    "dataBytes": 402997127,
+    "parts": [
+      {
+        "sha256": "66f1505b771cf1cf282ca0814a06e0ccda3bb5066f936ad0577724d6cf4ac588",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "45a7074064e5201f275af37f4b86f5c931c86d2e75eb8faa91bfcb8b5fbc1f69",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5f7c3cc8b14ba29d23d0576bd9ad6b6ce5884770964ec7a014e3586c56afb39c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "890a6ce0f8f63bc4e60fb877ddc9281e61e23295aec5ec3056def640b4664ed6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "70f182346869c89a6a5ef5a48eb1418b12aa38a0b60fe05524d8150564c0f019",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "afcb9ccfd82e6464df17e8a802fa346c5909ce25f214c0ef32056deb9eb079bf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "25f1d00dd6414a39885c2e41b9cb75e0d6f1d41b6fb2d3b27f7f8e203c4b50eb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "df56d2df487ee7488d06dea6ab9f146aba16b890048fd6a32304ad819a642453",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f357667a022bdf57079fff7d8c2f95b9309c24d87cb79eb4da1b1c07e5635208",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9c48b9d103f4e379e052681532c886c27973ddf635d110ab542da7f30c6c5998",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "71bfcc46a9ba017ac9f80ac7ae432f4468d8dbbbab961933251d642074c5025e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a2e358ef6a8d3eb77f0dca695bdc33bf55b6f6d3d84869952b9bb61902d1a26a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "00a5c58ac1f6e3b77c7081532a0c05812e937aaab6b2478dd1ac7a08430fb7eb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba0d75f936d3883d4f66dde7455f79836e38c52899bdee1fdbe3caf24d447916",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "56a1211843d6934a366db0031f8da10d4758e65545f551a21d179561efea547e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d29e6b7c806f043b7a9cc04681c61f40345f9eb6b7d9d64f17d4d48787026bca",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c3287a64389d3f11aca56fc21a11af3bce970fef1084576e70ccbd1e6e50b04a",
+        "bytes": 343943,
+        "shared": false
+      }
+    ]
+  }
+}

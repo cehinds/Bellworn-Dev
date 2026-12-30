@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "bbc6be9f8a2b67f63469896d8f458588cb4ecab9",
-  "branch": "chore/trial-1441",
-  "version": "0.1.11.171",
-  "lifetimeBuild": 1441,
-  "id": "01329ef7062c898ea01b",
-  "staged": "2026-12-30T09:32:51.950Z",
+  "source": "99bf45b6c57ab0020b1fedb234f29d725433118a",
+  "branch": "chore/trial-1442",
+  "version": "0.1.11.172",
+  "lifetimeBuild": 1442,
+  "id": "c4dd4bf36bb5022fa529",
+  "staged": "2026-12-30T10:00:19.838Z",
   "downloads": [],
-  "whereToLook": "Y acts on what is before you, the wolves stay at the cart, and the notice board, calendar and shelves are new.",
+  "whereToLook": "Try slipping past the wolves at the bread cart, or return to the Blighted City and climb the high bridge.",
   "whatsNew": [
-    "Y is the action button and gives the ambush signal; a ring on the ground shows from where. It never opens the map. LS only sprints.",
-    "Taking the food first no longer makes the wolves vanish, and the company sneaks along.",
-    "The notice board folds into quests, jobs, errands, rankings, exams and town news. The journal has a calendar.",
-    "Bookshelves: read, borrow, steal or leave a book. Key words in quest talk are blue.",
-    "Item messages stack above talks. Every finished goal shows the quest window. The quest mark is much smaller.",
-    "Floors upstairs stay whole. What you can't do is covered and says why. The closest thing in sight is offered first."
+    "The Blighted City has its own ashen sky. The map opens again and the way to the flame is clear.",
+    "Your journal follows the choice to sneak away with the bread or fight the wolves.",
+    "Read the opening hours on public buildings. Choose how long to train and see which conversations take time.",
+    "Indoor cutaways have a softer backdrop in daylight and by the hearth on Medium and High.",
+    "Key and button icons appear in instructions. Character creation moves to Continue after a choice.",
+    "Heavy traps deal their full damage. Books stay on the same shelf after a fight."
   ]
 }
