@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "7178d888b587916f2f72599c98b11db5c2a51d0b",
+      "branch": "chore/trial-1446",
+      "version": "0.1.11.176",
+      "lifetimeBuild": 1446,
+      "id": "78c72cd2c0e88f7f8551",
+      "staged": "2026-12-30T12:10:49.053Z",
+      "downloads": [],
+      "whereToLook": "Visit the Wayfarers’ Hall. Ask the steward about the bread cart and decide whether to register with the company or go alone.",
+      "whatsNew": [
+        "The steward tells you who needs the bread. You can see the company name and the solo choice at a glance.",
+        "The healer and the guild leader now start preparing their portraits as you enter, so you can see who’s speaking sooner.",
+        "The bronze crest over the inn door fades with its support when the camera cuts through the porch."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "a7d3b0409e18a6591f16dde1976f730da9c7b4b3",
       "branch": "chore/trial-1445",
       "version": "0.1.11.175",
@@ -125,22 +141,6 @@
         "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
         "Greetings, remarks, and opinions now speak in each character's own voice.",
         "Expanded the chatter verification check to step across a full season."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e1b07961351a882d9ce507a766018e1ba85ba1ba",
-      "branch": "chore/trial-1438",
-      "version": "0.1.11.168",
-      "lifetimeBuild": 1438,
-      "id": "4c6fe51bf547157b516c",
-      "staged": "2026-12-30T06:49:15.140Z",
-      "downloads": [],
-      "whereToLook": "Level up a skill. Pick a small guaranteed improvement or take a different path through its related tags.",
-      "whatsNew": [
-        "The default upgrade screen offers two to four choices shaped by the skill and its previous upgrades.",
-        "Switch weapons and matching basic cards keep compatible stat boosts. Paired effects travel together.",
-        "Martial strikes rarely gain their first magical effect. A skill already using magic can keep developing it."
       ]
     },
     {

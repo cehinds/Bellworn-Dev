@@ -1,0 +1,171 @@
+{
+  "loader": "tri1446.loader.js",
+  "framework": "tri1446.framework.js.unityweb",
+  "wasm": "tri1446.wasm.unityweb",
+  "version": "0.1.11.176",
+  "lifetimeBuild": 1446,
+  "data": "tri1446.data.unityweb",
+  "dataBytes": 403482511,
+  "parts": [
+    "tri1446.data.unityweb.000.bin",
+    "tri1446.data.unityweb.001.bin",
+    "tri1446.data.unityweb.002.bin",
+    "tri1446.data.unityweb.003.bin",
+    "tri1446.data.unityweb.004.bin",
+    "tri1446.data.unityweb.005.bin",
+    "tri1446.data.unityweb.006.bin",
+    "tri1446.data.unityweb.007.bin",
+    "tri1446.data.unityweb.008.bin",
+    "tri1446.data.unityweb.009.bin",
+    "tri1446.data.unityweb.010.bin",
+    "tri1446.data.unityweb.011.bin",
+    "tri1446.data.unityweb.012.bin",
+    "tri1446.data.unityweb.013.bin",
+    "tri1446.data.unityweb.014.bin",
+    "tri1446.data.unityweb.015.bin",
+    "tri1446.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    829327
+  ],
+  "partSha256": [
+    "7a2266a1cc620e962eab8bf95645dac196a872c2fc2cff17afbf97a21b0c9717",
+    "a88754810bb776be226d4f5d03c1f0c6a883ee268d38b239cb5426339608e7a0",
+    "680bbb0f0672af287348399e65b3c443a4c588737fe256adc2aee6d97715ef22",
+    "5bc073a0fe4da4bb0af74acc64bc9fe8c4fae72e3c5de99544a78c0f8dd1f506",
+    "9c7325b8a9dbdb187f005b6e553d0e30be83214f3589423650aad18106398e22",
+    "becc9e3376e21a5a241d159f41ed0923f6585ec17f4e6c4d2d293d7c2e2669f4",
+    "78824dbb1a4a4e8f7d1129334ae7d5bccaf27bb9ac617b055d38097564cc4217",
+    "c235a15a72ff37dd7b356c7122be111decda5d563f23d42e7b3e4b989653a3e4",
+    "fa1ccf118bf0f392130722a4d154aaf53a9e7bf1484ad287285bd8349e8992cf",
+    "f0e613ae112da8003d7a972daeb8411d229a76d84ef655d984fbedb9efd3f6c7",
+    "d280590e4db49a0fe948ab73b784af298ecf495ccb930e67aac441f0a26d13c4",
+    "5c335eff0cc9f5fc6d666fef112f4395a223c3157fbd69386f0144b9b566c297",
+    "51343c348a3e6e4759e75e321f7885744712b2937ffebefaa3d56b71b46a12d7",
+    "5f4fa44018b85cd144502b47974ef2ad74bf7cbc0c149a409fef47196aa266a9",
+    "bb07383fc085f645a059dce972d79b565a5e03d8c2a90e6523d11e69de4f069f",
+    "17e664d331da5509893d3183d7a0a36bf735cf90c2825e4a838ae937789cc8c1",
+    "64d077d622b67fea8c673e27736fa533d230a5f1c625dc233e9e33a40d2788aa"
+  ],
+  "id": "78c72cd2c0e88f7f8551",
+  "channel": "dev",
+  "source": "7178d888b587916f2f72599c98b11db5c2a51d0b",
+  "branch": "chore/trial-1446",
+  "staged": "2026-12-30T12:10:49.053Z",
+  "downloads": [],
+  "whereToLook": "Visit the Wayfarers’ Hall. Ask the steward about the bread cart and decide whether to register with the company or go alone.",
+  "whatsNew": [
+    "The steward tells you who needs the bread. You can see the company name and the solo choice at a glance.",
+    "The healer and the guild leader now start preparing their portraits as you enter, so you can see who’s speaking sooner.",
+    "The bronze crest over the inn door fades with its support when the camera cuts through the porch."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "78c72cd2c0e88f7f8551",
+    "rawSha256": "fefdb757e3f4b1264ff6f57a33b0ace276cf6edd82e96db94dc221c352628fc5",
+    "dataBytes": 403482511,
+    "parts": [
+      {
+        "sha256": "7a2266a1cc620e962eab8bf95645dac196a872c2fc2cff17afbf97a21b0c9717",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a88754810bb776be226d4f5d03c1f0c6a883ee268d38b239cb5426339608e7a0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "680bbb0f0672af287348399e65b3c443a4c588737fe256adc2aee6d97715ef22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5bc073a0fe4da4bb0af74acc64bc9fe8c4fae72e3c5de99544a78c0f8dd1f506",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9c7325b8a9dbdb187f005b6e553d0e30be83214f3589423650aad18106398e22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "becc9e3376e21a5a241d159f41ed0923f6585ec17f4e6c4d2d293d7c2e2669f4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "78824dbb1a4a4e8f7d1129334ae7d5bccaf27bb9ac617b055d38097564cc4217",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c235a15a72ff37dd7b356c7122be111decda5d563f23d42e7b3e4b989653a3e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fa1ccf118bf0f392130722a4d154aaf53a9e7bf1484ad287285bd8349e8992cf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f0e613ae112da8003d7a972daeb8411d229a76d84ef655d984fbedb9efd3f6c7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d280590e4db49a0fe948ab73b784af298ecf495ccb930e67aac441f0a26d13c4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5c335eff0cc9f5fc6d666fef112f4395a223c3157fbd69386f0144b9b566c297",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "51343c348a3e6e4759e75e321f7885744712b2937ffebefaa3d56b71b46a12d7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5f4fa44018b85cd144502b47974ef2ad74bf7cbc0c149a409fef47196aa266a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bb07383fc085f645a059dce972d79b565a5e03d8c2a90e6523d11e69de4f069f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "17e664d331da5509893d3183d7a0a36bf735cf90c2825e4a838ae937789cc8c1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "64d077d622b67fea8c673e27736fa533d230a5f1c625dc233e9e33a40d2788aa",
+        "bytes": 829327,
+        "shared": false
+      }
+    ]
+  }
+}

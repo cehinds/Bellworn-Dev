@@ -1,19 +1,16 @@
 {
   "channel": "dev",
-  "source": "a7d3b0409e18a6591f16dde1976f730da9c7b4b3",
-  "branch": "chore/trial-1445",
-  "version": "0.1.11.175",
-  "lifetimeBuild": 1445,
-  "id": "d3dacabcfd14460b691d",
-  "staged": "2026-12-30T11:35:30.342Z",
+  "source": "7178d888b587916f2f72599c98b11db5c2a51d0b",
+  "branch": "chore/trial-1446",
+  "version": "0.1.11.176",
+  "lifetimeBuild": 1446,
+  "id": "78c72cd2c0e88f7f8551",
+  "staged": "2026-12-30T12:10:49.053Z",
   "downloads": [],
-  "whereToLook": "Sneak up to the bread cart. Watch the ambush boundary as you cross the slope, then check your Journal after you escape.",
+  "whereToLook": "Visit the Wayfarers’ Hall. Ask the steward about the bread cart and decide whether to register with the company or go alone.",
   "whatsNew": [
-    "A finer line marks the ambush area on slopes. Your companions now leave you room to move when you set an ambush.",
-    "The Journal remembers how you got past the wolves. You can bring the bread to any common table at the inn.",
-    "In the Class Tree, a gold bar follows the card you’re reading. The card tells you when you need different gear.",
-    "Card upgrades now add the promised bonus when you choose them. Compare your Strike before and after choosing more damage.",
-    "Stay several nights at an inn and the clock counts each day. Old reminders clear when you finish a quest.",
-    "Your pack is easier to spot beside the hospital bed. Kitchen doors stay with their walls as the camera moves."
+    "The steward tells you who needs the bread. You can see the company name and the solo choice at a glance.",
+    "The healer and the guild leader now start preparing their portraits as you enter, so you can see who’s speaking sooner.",
+    "The bronze crest over the inn door fades with its support when the camera cuts through the porch."
   ]
 }
