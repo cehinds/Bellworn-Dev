@@ -1,0 +1,171 @@
+{
+  "loader": "tri1448.loader.js",
+  "framework": "tri1448.framework.js.unityweb",
+  "wasm": "tri1448.wasm.unityweb",
+  "version": "0.1.11.178",
+  "lifetimeBuild": 1448,
+  "data": "tri1448.data.unityweb",
+  "dataBytes": 403487589,
+  "parts": [
+    "tri1448.data.unityweb.000.bin",
+    "tri1448.data.unityweb.001.bin",
+    "tri1448.data.unityweb.002.bin",
+    "tri1448.data.unityweb.003.bin",
+    "tri1448.data.unityweb.004.bin",
+    "tri1448.data.unityweb.005.bin",
+    "tri1448.data.unityweb.006.bin",
+    "tri1448.data.unityweb.007.bin",
+    "tri1448.data.unityweb.008.bin",
+    "tri1448.data.unityweb.009.bin",
+    "tri1448.data.unityweb.010.bin",
+    "tri1448.data.unityweb.011.bin",
+    "tri1448.data.unityweb.012.bin",
+    "tri1448.data.unityweb.013.bin",
+    "tri1448.data.unityweb.014.bin",
+    "tri1448.data.unityweb.015.bin",
+    "tri1448.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    834405
+  ],
+  "partSha256": [
+    "1b87cc006c1207658729fc7e6005134646f3ddfdb481818adfe49886e84066fa",
+    "33db0d8734f091689639d93c7b68d2891bc222c29b3a0a081b672d139861ec71",
+    "50a593b98d18d19f00a84f7906dd7ceee65d1620a79416bf47c0b34fa74459e5",
+    "b3cd07b6bb29dbbae8664483d2582d7b9307c009259dc3d7407a296eb9c68fd6",
+    "ef4f0a66ee3ac42a5a53e596b2ff4cbb9e014efaba81df137287700c0ae36793",
+    "4cf4d94f0b90f8697da9570c959cfe912abea2e7d36812249c4fc6e32f27aad0",
+    "f1404a037eca3c8c3180cd8c329d4cc95840f91daa9401ee341fa150cc0e4aa5",
+    "b3968ab954ce79edd6bde864179bd6085bb2c3c971c9cbce6e23e85b2fdcafd9",
+    "3ecb09558d2cad8717afed01f435627e35d98a6ff58099a5995e928d529b5715",
+    "e5b7cebd8ad87543534e267d5c74cee9fd6f17174363ecab727c55f915faffab",
+    "d5cc51b8946a587a5b739042efb9a7f94d26e8185f792c94b8c4b924ef6b416c",
+    "1e0900fa4e93650e158b926db366702dfb0d0607cfbe54f0b320df1ca8739a8b",
+    "ac16e50e1261293f664f90c701c082a05c0b2e0abe5678e26627f70408790d4e",
+    "8cf6c626e16d10c993d9dfb3226ac6deb1baa7346e3fbfe398d2735fc7826b30",
+    "e6799f03b8de5c5a5cb4c0c03fba14e666a2f1f87128da006c81e1f5ae1b541e",
+    "54d4a42f72fa84fc2b63490707520914b1e0815f0510a83a1602012ce47e999b",
+    "9e596e8e75db2cc6ddb295bdf6357bf27f4735766a5bddc1fefffb51c7aa2db5"
+  ],
+  "id": "d06f344358bfd0966ff4",
+  "channel": "dev",
+  "source": "5765b707f73f43933d4c6fb98706b5a8280e976a",
+  "branch": "chore/trial-1448",
+  "staged": "2026-12-30T13:10:46.695Z",
+  "downloads": [],
+  "whereToLook": "Walk up to an inn on a walled street. After joining the company, check the journal for your meeting with Rallis.",
+  "whatsNew": [
+    "The inn porch fades as one piece when you step up to the door. Beam ends and roof edges no longer hang above it.",
+    "Tall sections of the town wall move out of sight together when they block your view of the party.",
+    "Your journal keeps one record of the agreement with Rallis. The current objective tells you when to meet him."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d06f344358bfd0966ff4",
+    "rawSha256": "6d780601508f23e2da533610ee150b8ef36fd7cf5156a2412a693271fc3deda3",
+    "dataBytes": 403487589,
+    "parts": [
+      {
+        "sha256": "1b87cc006c1207658729fc7e6005134646f3ddfdb481818adfe49886e84066fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "33db0d8734f091689639d93c7b68d2891bc222c29b3a0a081b672d139861ec71",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "50a593b98d18d19f00a84f7906dd7ceee65d1620a79416bf47c0b34fa74459e5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b3cd07b6bb29dbbae8664483d2582d7b9307c009259dc3d7407a296eb9c68fd6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ef4f0a66ee3ac42a5a53e596b2ff4cbb9e014efaba81df137287700c0ae36793",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4cf4d94f0b90f8697da9570c959cfe912abea2e7d36812249c4fc6e32f27aad0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f1404a037eca3c8c3180cd8c329d4cc95840f91daa9401ee341fa150cc0e4aa5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b3968ab954ce79edd6bde864179bd6085bb2c3c971c9cbce6e23e85b2fdcafd9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3ecb09558d2cad8717afed01f435627e35d98a6ff58099a5995e928d529b5715",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e5b7cebd8ad87543534e267d5c74cee9fd6f17174363ecab727c55f915faffab",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d5cc51b8946a587a5b739042efb9a7f94d26e8185f792c94b8c4b924ef6b416c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1e0900fa4e93650e158b926db366702dfb0d0607cfbe54f0b320df1ca8739a8b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ac16e50e1261293f664f90c701c082a05c0b2e0abe5678e26627f70408790d4e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8cf6c626e16d10c993d9dfb3226ac6deb1baa7346e3fbfe398d2735fc7826b30",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e6799f03b8de5c5a5cb4c0c03fba14e666a2f1f87128da006c81e1f5ae1b541e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "54d4a42f72fa84fc2b63490707520914b1e0815f0510a83a1602012ce47e999b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9e596e8e75db2cc6ddb295bdf6357bf27f4735766a5bddc1fefffb51c7aa2db5",
+        "bytes": 834405,
+        "shared": false
+      }
+    ]
+  }
+}

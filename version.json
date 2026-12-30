@@ -1,19 +1,16 @@
 {
   "channel": "dev",
-  "source": "000fe0444ab59a4266171375cd4356c71a89a8d3",
-  "branch": "chore/trial-1447",
-  "version": "0.1.11.177",
-  "lifetimeBuild": 1447,
-  "id": "219903e373405abdfaa3",
-  "staged": "2026-12-30T12:35:35.571Z",
+  "source": "5765b707f73f43933d4c6fb98706b5a8280e976a",
+  "branch": "chore/trial-1448",
+  "version": "0.1.11.178",
+  "lifetimeBuild": 1448,
+  "id": "d06f344358bfd0966ff4",
+  "staged": "2026-12-30T13:10:46.695Z",
   "downloads": [],
-  "whereToLook": "Creep up to the bread cart with Rallis. Watch the hillside as he speaks, then decide whether to give the signal.",
+  "whereToLook": "Walk up to an inn on a walled street. After joining the company, check the journal for your meeting with Rallis.",
   "whatsNew": [
-    "The camera keeps the ground in view when you talk beside a steep ridge.",
-    "The sneak prompt tells you that standing calls off an ambush. Your signal to attack stays on its own line.",
-    "The first running tip waits until you finish sneaking. Standing to call the party back now gives you one message.",
-    "What Rallis says over supper depends on who got the bread and how much the cook paid.",
-    "The ferryman points out the ferry girl and tells you what she calls him now.",
-    "When a skill idea comes to you in your sleep, your rest pauses while you decide what to do. Close the page to keep resting."
+    "The inn porch fades as one piece when you step up to the door. Beam ends and roof edges no longer hang above it.",
+    "Tall sections of the town wall move out of sight together when they block your view of the party.",
+    "Your journal keeps one record of the agreement with Rallis. The current objective tells you when to meet him."
   ]
 }

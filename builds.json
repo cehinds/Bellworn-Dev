@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5765b707f73f43933d4c6fb98706b5a8280e976a",
+      "branch": "chore/trial-1448",
+      "version": "0.1.11.178",
+      "lifetimeBuild": 1448,
+      "id": "d06f344358bfd0966ff4",
+      "staged": "2026-12-30T13:10:46.695Z",
+      "downloads": [],
+      "whereToLook": "Walk up to an inn on a walled street. After joining the company, check the journal for your meeting with Rallis.",
+      "whatsNew": [
+        "The inn porch fades as one piece when you step up to the door. Beam ends and roof edges no longer hang above it.",
+        "Tall sections of the town wall move out of sight together when they block your view of the party.",
+        "Your journal keeps one record of the agreement with Rallis. The current objective tells you when to meet him."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "000fe0444ab59a4266171375cd4356c71a89a8d3",
       "branch": "chore/trial-1447",
       "version": "0.1.11.177",
@@ -128,22 +144,6 @@
         "Bookshelves: read, borrow, steal or leave a book. Key words in quest talk are blue.",
         "Item messages stack above talks. Every finished goal shows the quest window. The quest mark is much smaller.",
         "Floors upstairs stay whole. What you can't do is covered and says why. The closest thing in sight is offered first."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "60ce6c0fadda117bd1593fe562ac6e83cdd7f361",
-      "branch": "chore/trial-1440",
-      "version": "0.1.11.170",
-      "lifetimeBuild": 1440,
-      "id": "d93333cf4500fe2dfbc2",
-      "staged": "2026-12-30T09:11:00.925Z",
-      "downloads": [],
-      "whereToLook": "Wake in the ward, find out who paid for your care and follow the directions to the Hall.",
-      "whatsNew": [
-        "The hero and close portraits keep their finer detail on crowded streets. Beds have shaped pillows and stitched covers.",
-        "Card upgrades explain what changes, including extra traps and longer banners and transformations.",
-        "Autosaves spread their work across frames to keep journeys moving."
       ]
     },
     {
