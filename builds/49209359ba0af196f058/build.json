@@ -1,0 +1,165 @@
+{
+  "loader": "tri1436.loader.js",
+  "framework": "tri1436.framework.js.unityweb",
+  "wasm": "tri1436.wasm.unityweb",
+  "version": "0.1.11.166",
+  "lifetimeBuild": 1436,
+  "data": "tri1436.data.unityweb",
+  "dataBytes": 402443370,
+  "parts": [
+    "tri1436.data.unityweb.000.bin",
+    "tri1436.data.unityweb.001.bin",
+    "tri1436.data.unityweb.002.bin",
+    "tri1436.data.unityweb.003.bin",
+    "tri1436.data.unityweb.004.bin",
+    "tri1436.data.unityweb.005.bin",
+    "tri1436.data.unityweb.006.bin",
+    "tri1436.data.unityweb.007.bin",
+    "tri1436.data.unityweb.008.bin",
+    "tri1436.data.unityweb.009.bin",
+    "tri1436.data.unityweb.010.bin",
+    "tri1436.data.unityweb.011.bin",
+    "tri1436.data.unityweb.012.bin",
+    "tri1436.data.unityweb.013.bin",
+    "tri1436.data.unityweb.014.bin",
+    "tri1436.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24956010
+  ],
+  "partSha256": [
+    "04723f8227a8d2d2b2cdac517382ed97048d1fd87d4004af0ba75a30cbcc759c",
+    "6bfba9e34c5a0012cd06395d2cccd9f2dc02062054d4423d207a580858cfa489",
+    "e2dface718e5837f3ff78713f05b33988501e7e7289c5c2a304166d43ba0d524",
+    "d8f29b0564b53100b380477bfd8304488bab54efb4c6196ec6b8418ab1b6bf74",
+    "2101ceb3f2e31f7ee93991aa459e10bd4149d50a9f283ecccd4319bcd3db6b13",
+    "c542e66cb01ed1652c4b9af4b970cd8bf0227814b32fad54af716a1e70376899",
+    "d7ba10c570a0e48303f6ff42a21182f883f072c9b9334946fb67f583a13e2a3b",
+    "e14ec9905198835c090a3ae4317be7e7f4c73d2ab59e9a5c98bb64a322b48391",
+    "54ac4470b1a785274c7afd70e0db48b9b3763f1221f0b1868f6e9bdbca8446ef",
+    "9fbbd87f03c2214c815289fcf16dea8c63d5cd49a91a5eabd607254f311bbbe7",
+    "46ade288f7bc9d003140b1e73854b8239f0ef15ae6bc5cbbf6d4ae3e5a767fe1",
+    "3a7909b04294b78358d2c1a862fb0fc4ef6cc91fb0a36c1fa41c6b91714ab990",
+    "ba3f3065c8d4088f4527a9c65e0a1b90a49fe35039860ca537955d67ed068864",
+    "5b2c914ddeca609ac52d2250b3c3ffa552f3c0d7901ec464f4452e9ce85482df",
+    "de047f890de1819bc097cfc9c4bab3fc907cf56f461356d9ea6dbdde932cbc74",
+    "ca231f7a79d928ca33abc08ed2b1e79a2318d0a75fe1646003bd57f1b004f917"
+  ],
+  "id": "49209359ba0af196f058",
+  "channel": "dev",
+  "source": "c83d8eeb6a3d1b2a5bbbc9c804ab216b4f7a1181",
+  "branch": "chore/trial-1436",
+  "staged": "2026-12-30T05:51:24.509Z",
+  "downloads": [],
+  "whereToLook": "In a fight, hold a spell and look above the hero: Concentration and exertion stand there, with only health and fatigue at the top left.",
+  "whatsNew": [
+    "Concentration, with its sign, and exertion now stand above the hero in a fight.",
+    "Only health and fatigue are left at the top left of a fight.",
+    "Several spells can be held at once, at a steeply rising cost.",
+    "Cast a spell stronger or weaker right on its card, without a second window.",
+    "Reputation and stewardship are told in plain words, and legends last longer in a full world."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "49209359ba0af196f058",
+    "rawSha256": "cba1d3a5ed088603704bb2e98b78293b43796db77436666362ba5273d73c1a40",
+    "dataBytes": 402443370,
+    "parts": [
+      {
+        "sha256": "04723f8227a8d2d2b2cdac517382ed97048d1fd87d4004af0ba75a30cbcc759c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6bfba9e34c5a0012cd06395d2cccd9f2dc02062054d4423d207a580858cfa489",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e2dface718e5837f3ff78713f05b33988501e7e7289c5c2a304166d43ba0d524",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d8f29b0564b53100b380477bfd8304488bab54efb4c6196ec6b8418ab1b6bf74",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2101ceb3f2e31f7ee93991aa459e10bd4149d50a9f283ecccd4319bcd3db6b13",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c542e66cb01ed1652c4b9af4b970cd8bf0227814b32fad54af716a1e70376899",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d7ba10c570a0e48303f6ff42a21182f883f072c9b9334946fb67f583a13e2a3b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e14ec9905198835c090a3ae4317be7e7f4c73d2ab59e9a5c98bb64a322b48391",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "54ac4470b1a785274c7afd70e0db48b9b3763f1221f0b1868f6e9bdbca8446ef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9fbbd87f03c2214c815289fcf16dea8c63d5cd49a91a5eabd607254f311bbbe7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "46ade288f7bc9d003140b1e73854b8239f0ef15ae6bc5cbbf6d4ae3e5a767fe1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3a7909b04294b78358d2c1a862fb0fc4ef6cc91fb0a36c1fa41c6b91714ab990",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba3f3065c8d4088f4527a9c65e0a1b90a49fe35039860ca537955d67ed068864",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5b2c914ddeca609ac52d2250b3c3ffa552f3c0d7901ec464f4452e9ce85482df",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "de047f890de1819bc097cfc9c4bab3fc907cf56f461356d9ea6dbdde932cbc74",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ca231f7a79d928ca33abc08ed2b1e79a2318d0a75fe1646003bd57f1b004f917",
+        "bytes": 24956010,
+        "shared": false
+      }
+    ]
+  }
+}

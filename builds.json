@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c83d8eeb6a3d1b2a5bbbc9c804ab216b4f7a1181",
+      "branch": "chore/trial-1436",
+      "version": "0.1.11.166",
+      "lifetimeBuild": 1436,
+      "id": "49209359ba0af196f058",
+      "staged": "2026-12-30T05:51:24.509Z",
+      "downloads": [],
+      "whereToLook": "In a fight, hold a spell and look above the hero: Concentration and exertion stand there, with only health and fatigue at the top left.",
+      "whatsNew": [
+        "Concentration, with its sign, and exertion now stand above the hero in a fight.",
+        "Only health and fatigue are left at the top left of a fight.",
+        "Several spells can be held at once, at a steeply rising cost.",
+        "Cast a spell stronger or weaker right on its card, without a second window.",
+        "Reputation and stewardship are told in plain words, and legends last longer in a full world."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "b20593e3b55ef79c707cdfc876a2f124d08a4707",
       "branch": "chore/trial-1435",
       "version": "0.1.11.165",
@@ -120,23 +138,6 @@
         "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
         "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
         "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "3ff8b089e309978936361bea00b49323cad8268e",
-      "branch": "chore/trial-1428",
-      "version": "0.1.11.158",
-      "lifetimeBuild": 1428,
-      "id": "ae78f1fdecd1d1fae708",
-      "staged": "2026-12-30T01:33:32.659Z",
-      "downloads": [],
-      "whereToLook": "Open YOUR DECK to see the new 3-column 5-tab view, sit on any inn stool or bench, and check Partial and Full Cover shields in combat.",
-      "whatsNew": [
-        "Fixed character creation so starting skills and spells match only your chosen picks, removing unchosen Snowlight and Ember Ward leaks.",
-        "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
-        "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
-        "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
       ]
     },
     {
