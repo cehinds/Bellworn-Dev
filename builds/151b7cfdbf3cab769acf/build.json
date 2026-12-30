@@ -1,0 +1,170 @@
+{
+  "loader": "tri1449.loader.js",
+  "framework": "tri1449.framework.js.unityweb",
+  "wasm": "tri1449.wasm.unityweb",
+  "version": "0.1.11.179",
+  "lifetimeBuild": 1449,
+  "data": "tri1449.data.unityweb",
+  "dataBytes": 403491595,
+  "parts": [
+    "tri1449.data.unityweb.000.bin",
+    "tri1449.data.unityweb.001.bin",
+    "tri1449.data.unityweb.002.bin",
+    "tri1449.data.unityweb.003.bin",
+    "tri1449.data.unityweb.004.bin",
+    "tri1449.data.unityweb.005.bin",
+    "tri1449.data.unityweb.006.bin",
+    "tri1449.data.unityweb.007.bin",
+    "tri1449.data.unityweb.008.bin",
+    "tri1449.data.unityweb.009.bin",
+    "tri1449.data.unityweb.010.bin",
+    "tri1449.data.unityweb.011.bin",
+    "tri1449.data.unityweb.012.bin",
+    "tri1449.data.unityweb.013.bin",
+    "tri1449.data.unityweb.014.bin",
+    "tri1449.data.unityweb.015.bin",
+    "tri1449.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    838411
+  ],
+  "partSha256": [
+    "ac1e2be8c7def1deceb6439cd8d207bf2de2e40c6926f113f658900d0e8fc8fc",
+    "67e5075ee37f1b507ac0870c9a043133bf7b470fee261a31aa761f38d2e7ece1",
+    "b2af201549dda34eec0dacbff92a2ee122b08b46f053130f7005758a8c7793f6",
+    "f9ca55c67f70f9297a8e2019d84f7a438b28d83602295f2bb1a9efc6e581318e",
+    "bce7e8ada3271128364876a5b4413fea59222dfe1fa6d8b00f2f283ef1185f1e",
+    "40e24d1caabc72685c9cd3666ef4048ace7aa35d571b250382fe0efa5ede8c99",
+    "394b9a043d2c6b21d68d9ba77b1be26936cd1dd3fb4e11035daf8a104c2c5945",
+    "7afcb069bfd111775b5973d8fa4e2071039f9281f2dab07f8c60311da3859830",
+    "64e809926a9fe9077197560c84aa39d0f642c584fe87f700442edfd296defa6e",
+    "c2f32be29904504b3602c333698f6299c9193e1bf542ba60c25ba35ce5d20d97",
+    "d2be16347a12df4777f2caebde856c4997f7530987ce4eb390f43a55f17f9c8a",
+    "4104034207cf7548870558644a106d4c4afc6398f939c4029c76e769bae49243",
+    "88316cc2a3182f696a847a379276e9d9d19a0faa25dcfb117032a2bfed58f3fa",
+    "395352027ad8eae5e17345e7b6c61b8b94c5e770149bf83b7169232b5c541763",
+    "625c7679b1d1563bd2fde29057d9d639b5bb9f9c6a3b21163e2cafce897a359c",
+    "100c5080d531eb45b1e0a5fd041cc51d7b7d7c4e2451c1fa254c71636bda488a",
+    "b8b49992ad9ea785ebbafa9154bf4a52693712634e4e2400898589f42c7bbb1e"
+  ],
+  "id": "151b7cfdbf3cab769acf",
+  "channel": "dev",
+  "source": "37342137679d5360ebae09aa23f0d6d0dc470a99",
+  "branch": "chore/trial-1449",
+  "staged": "2026-12-30T13:42:24.382Z",
+  "downloads": [],
+  "whereToLook": "Step out of the Brindle Hart onto West Gate Road. After the meeting with Rallis, open the finished entry for Mother Vesper.",
+  "whatsNew": [
+    "Town walls follow the edge of the city again. The way past the inn and across the square is clear.",
+    "The journal remembers your guild appointment once. When the meeting ends, the entry records who you were to meet and when."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "151b7cfdbf3cab769acf",
+    "rawSha256": "20321c8d247f6c44b80da09d18c77efd844398816e69e8e4a77ce4189aefd5ce",
+    "dataBytes": 403491595,
+    "parts": [
+      {
+        "sha256": "ac1e2be8c7def1deceb6439cd8d207bf2de2e40c6926f113f658900d0e8fc8fc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "67e5075ee37f1b507ac0870c9a043133bf7b470fee261a31aa761f38d2e7ece1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b2af201549dda34eec0dacbff92a2ee122b08b46f053130f7005758a8c7793f6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f9ca55c67f70f9297a8e2019d84f7a438b28d83602295f2bb1a9efc6e581318e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bce7e8ada3271128364876a5b4413fea59222dfe1fa6d8b00f2f283ef1185f1e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40e24d1caabc72685c9cd3666ef4048ace7aa35d571b250382fe0efa5ede8c99",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "394b9a043d2c6b21d68d9ba77b1be26936cd1dd3fb4e11035daf8a104c2c5945",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7afcb069bfd111775b5973d8fa4e2071039f9281f2dab07f8c60311da3859830",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "64e809926a9fe9077197560c84aa39d0f642c584fe87f700442edfd296defa6e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c2f32be29904504b3602c333698f6299c9193e1bf542ba60c25ba35ce5d20d97",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d2be16347a12df4777f2caebde856c4997f7530987ce4eb390f43a55f17f9c8a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4104034207cf7548870558644a106d4c4afc6398f939c4029c76e769bae49243",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "88316cc2a3182f696a847a379276e9d9d19a0faa25dcfb117032a2bfed58f3fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "395352027ad8eae5e17345e7b6c61b8b94c5e770149bf83b7169232b5c541763",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "625c7679b1d1563bd2fde29057d9d639b5bb9f9c6a3b21163e2cafce897a359c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "100c5080d531eb45b1e0a5fd041cc51d7b7d7c4e2451c1fa254c71636bda488a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b8b49992ad9ea785ebbafa9154bf4a52693712634e4e2400898589f42c7bbb1e",
+        "bytes": 838411,
+        "shared": false
+      }
+    ]
+  }
+}

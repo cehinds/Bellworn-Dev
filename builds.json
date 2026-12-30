@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "37342137679d5360ebae09aa23f0d6d0dc470a99",
+      "branch": "chore/trial-1449",
+      "version": "0.1.11.179",
+      "lifetimeBuild": 1449,
+      "id": "151b7cfdbf3cab769acf",
+      "staged": "2026-12-30T13:42:24.382Z",
+      "downloads": [],
+      "whereToLook": "Step out of the Brindle Hart onto West Gate Road. After the meeting with Rallis, open the finished entry for Mother Vesper.",
+      "whatsNew": [
+        "Town walls follow the edge of the city again. The way past the inn and across the square is clear.",
+        "The journal remembers your guild appointment once. When the meeting ends, the entry records who you were to meet and when."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5765b707f73f43933d4c6fb98706b5a8280e976a",
       "branch": "chore/trial-1448",
       "version": "0.1.11.178",
@@ -125,25 +140,6 @@
         "Indoor cutaways have a softer backdrop in daylight and by the hearth on Medium and High.",
         "Key and button icons appear in instructions. Character creation moves to Continue after a choice.",
         "Heavy traps deal their full damage. Books stay on the same shelf after a fight."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "bbc6be9f8a2b67f63469896d8f458588cb4ecab9",
-      "branch": "chore/trial-1441",
-      "version": "0.1.11.171",
-      "lifetimeBuild": 1441,
-      "id": "01329ef7062c898ea01b",
-      "staged": "2026-12-30T09:32:51.950Z",
-      "downloads": [],
-      "whereToLook": "Y acts on what is before you, the wolves stay at the cart, and the notice board, calendar and shelves are new.",
-      "whatsNew": [
-        "Y is the action button and gives the ambush signal; a ring on the ground shows from where. It never opens the map. LS only sprints.",
-        "Taking the food first no longer makes the wolves vanish, and the company sneaks along.",
-        "The notice board folds into quests, jobs, errands, rankings, exams and town news. The journal has a calendar.",
-        "Bookshelves: read, borrow, steal or leave a book. Key words in quest talk are blue.",
-        "Item messages stack above talks. Every finished goal shows the quest window. The quest mark is much smaller.",
-        "Floors upstairs stay whole. What you can't do is covered and says why. The closest thing in sight is offered first."
       ]
     },
     {

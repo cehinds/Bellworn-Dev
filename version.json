@@ -1,16 +1,15 @@
 {
   "channel": "dev",
-  "source": "5765b707f73f43933d4c6fb98706b5a8280e976a",
-  "branch": "chore/trial-1448",
-  "version": "0.1.11.178",
-  "lifetimeBuild": 1448,
-  "id": "d06f344358bfd0966ff4",
-  "staged": "2026-12-30T13:10:46.695Z",
+  "source": "37342137679d5360ebae09aa23f0d6d0dc470a99",
+  "branch": "chore/trial-1449",
+  "version": "0.1.11.179",
+  "lifetimeBuild": 1449,
+  "id": "151b7cfdbf3cab769acf",
+  "staged": "2026-12-30T13:42:24.382Z",
   "downloads": [],
-  "whereToLook": "Walk up to an inn on a walled street. After joining the company, check the journal for your meeting with Rallis.",
+  "whereToLook": "Step out of the Brindle Hart onto West Gate Road. After the meeting with Rallis, open the finished entry for Mother Vesper.",
   "whatsNew": [
-    "The inn porch fades as one piece when you step up to the door. Beam ends and roof edges no longer hang above it.",
-    "Tall sections of the town wall move out of sight together when they block your view of the party.",
-    "Your journal keeps one record of the agreement with Rallis. The current objective tells you when to meet him."
+    "Town walls follow the edge of the city again. The way past the inn and across the square is clear.",
+    "The journal remembers your guild appointment once. When the meeting ends, the entry records who you were to meet and when."
   ]
 }
