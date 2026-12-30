@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "e342f2632e4d354bf800cbb62c3cf18e7264e3fa",
-  "branch": "chore/trial-1444",
-  "version": "0.1.11.174",
-  "lifetimeBuild": 1444,
-  "id": "378673ed7c2550240cb2",
-  "staged": "2026-12-30T10:59:07.376Z",
+  "source": "a7d3b0409e18a6591f16dde1976f730da9c7b4b3",
+  "branch": "chore/trial-1445",
+  "version": "0.1.11.175",
+  "lifetimeBuild": 1445,
+  "id": "d3dacabcfd14460b691d",
+  "staged": "2026-12-30T11:35:30.342Z",
   "downloads": [],
-  "whereToLook": "Take the bread past the wolves, save while sneaking, and return to the road with Continue.",
+  "whereToLook": "Sneak up to the bread cart. Watch the ambush boundary as you cross the slope, then check your Journal after you escape.",
   "whatsNew": [
-    "Portraits keep finer hair and beard detail as a speaker turns.",
-    "Dain and the other leaders each have their own warning at the cart. Pick a way in and see the risks before you commit.",
-    "Your party stays low after Continue if you saved while slipping away with the bread. Wolves can still catch you.",
-    "Open Character with I, then the Class Tree with C. Use Tab or the controller bumpers to see each ability card.",
-    "Move aside warns that more blows can land. The bread cart discovery now fits in its panel.",
-    "Guild job notices keep their details when you switch between the folded list and its offers."
+    "A finer line marks the ambush area on slopes. Your companions now leave you room to move when you set an ambush.",
+    "The Journal remembers how you got past the wolves. You can bring the bread to any common table at the inn.",
+    "In the Class Tree, a gold bar follows the card you’re reading. The card tells you when you need different gear.",
+    "Card upgrades now add the promised bonus when you choose them. Compare your Strike before and after choosing more damage.",
+    "Stay several nights at an inn and the clock counts each day. Old reminders clear when you finish a quest.",
+    "Your pack is easier to spot beside the hospital bed. Kitchen doors stay with their walls as the camera moves."
   ]
 }

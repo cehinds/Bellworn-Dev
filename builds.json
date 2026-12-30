@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a7d3b0409e18a6591f16dde1976f730da9c7b4b3",
+      "branch": "chore/trial-1445",
+      "version": "0.1.11.175",
+      "lifetimeBuild": 1445,
+      "id": "d3dacabcfd14460b691d",
+      "staged": "2026-12-30T11:35:30.342Z",
+      "downloads": [],
+      "whereToLook": "Sneak up to the bread cart. Watch the ambush boundary as you cross the slope, then check your Journal after you escape.",
+      "whatsNew": [
+        "A finer line marks the ambush area on slopes. Your companions now leave you room to move when you set an ambush.",
+        "The Journal remembers how you got past the wolves. You can bring the bread to any common table at the inn.",
+        "In the Class Tree, a gold bar follows the card you’re reading. The card tells you when you need different gear.",
+        "Card upgrades now add the promised bonus when you choose them. Compare your Strike before and after choosing more damage.",
+        "Stay several nights at an inn and the clock counts each day. Old reminders clear when you finish a quest.",
+        "Your pack is easier to spot beside the hospital bed. Kitchen doors stay with their walls as the camera moves."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e342f2632e4d354bf800cbb62c3cf18e7264e3fa",
       "branch": "chore/trial-1444",
       "version": "0.1.11.174",
@@ -122,24 +141,6 @@
         "The default upgrade screen offers two to four choices shaped by the skill and its previous upgrades.",
         "Switch weapons and matching basic cards keep compatible stat boosts. Paired effects travel together.",
         "Martial strikes rarely gain their first magical effect. A skill already using magic can keep developing it."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "0f5eb226952955dde550203e81d0fe8156128e3e",
-      "branch": "chore/trial-1437",
-      "version": "0.1.11.167",
-      "lifetimeBuild": 1437,
-      "id": "b53c0d063ae022372c31",
-      "staged": "2026-12-30T06:21:55.242Z",
-      "downloads": [],
-      "whereToLook": "Watch the new Concentration math and break warning in combat, open books and shrines beside your pack, and hear distinct NPC voices.",
-      "whatsNew": [
-        "Refined Concentration: 10x MP cost and upkeep, +10 per Mind with food/rest/gear boosts, 1:1 unblocked drain, and elemental multipliers.",
-        "The Concentration bar now warns before a held spell is about to break, and broken Concentration holds until next turn.",
-        "Open books, shrines, and inscriptions with their picture beside your pack, and keep your card selected when pointing at cover.",
-        "Townsfolk and companions now refuse, repeat, and take leave in their own voice, and long journeys stay sound across a full life.",
-        "Fixed Whirling Edge card text fit and updated NPC agency tuning checks."
       ]
     },
     {
