@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
+      "branch": "chore/trial-1439",
+      "version": "0.1.11.169",
+      "lifetimeBuild": 1439,
+      "id": "6b562cffa9946d7cfaf1",
+      "staged": "2026-12-30T07:13:18.268Z",
+      "downloads": [],
+      "whereToLook": "Walk through town across a full game hour with no hitch, and listen for greetings and remarks spoken in each character's own voice.",
+      "whatsNew": [
+        "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
+        "Greetings, remarks, and opinions now speak in each character's own voice.",
+        "Expanded the chatter verification check to step across a full season."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e1b07961351a882d9ce507a766018e1ba85ba1ba",
       "branch": "chore/trial-1438",
       "version": "0.1.11.168",
@@ -119,24 +135,6 @@
         "Walk through the blighted city, explore its side rooms and finds, spend an evening inside, and climb its tower.",
         "Each companion now has a personal quest of their own to pursue alongside you.",
         "Heroes can now lengthen their lives, at a price."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "98a2411460f1450886138a4badd42d789bc15d32",
-      "branch": "chore/trial-1431",
-      "version": "0.1.11.161",
-      "lifetimeBuild": 1431,
-      "id": "705626b66bdddb220950",
-      "staged": "2026-12-30T03:23:34.956Z",
-      "downloads": [],
-      "whereToLook": "Spot rocks, walls, logs, and crates as real cover in combat, watch front-row allies catch rushing foes, and check cleaner job screens.",
-      "whatsNew": [
-        "Battlefields now show fight cover as rocks, walls, logs, barricades, and crates, with companions drawn cleanly behind their cover.",
-        "Foes now rush an unguarded back-row caster, while front-row friends and raised guards intercept rushing attackers.",
-        "Denial messages now name what was refused, card text stays whole and readable, and grass stays clear of the camera sightline.",
-        "Removed raw dice rolls and percentages from job screens for cleaner, plain-words feedback.",
-        "Restored milestone card upgrade bonuses and refreshed growth checks."
       ]
     },
     {

@@ -1,0 +1,163 @@
+{
+  "loader": "tri1439.loader.js",
+  "framework": "tri1439.framework.js.unityweb",
+  "wasm": "tri1439.wasm.unityweb",
+  "version": "0.1.11.169",
+  "lifetimeBuild": 1439,
+  "data": "tri1439.data.unityweb",
+  "dataBytes": 402447055,
+  "parts": [
+    "tri1439.data.unityweb.000.bin",
+    "tri1439.data.unityweb.001.bin",
+    "tri1439.data.unityweb.002.bin",
+    "tri1439.data.unityweb.003.bin",
+    "tri1439.data.unityweb.004.bin",
+    "tri1439.data.unityweb.005.bin",
+    "tri1439.data.unityweb.006.bin",
+    "tri1439.data.unityweb.007.bin",
+    "tri1439.data.unityweb.008.bin",
+    "tri1439.data.unityweb.009.bin",
+    "tri1439.data.unityweb.010.bin",
+    "tri1439.data.unityweb.011.bin",
+    "tri1439.data.unityweb.012.bin",
+    "tri1439.data.unityweb.013.bin",
+    "tri1439.data.unityweb.014.bin",
+    "tri1439.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24959695
+  ],
+  "partSha256": [
+    "98111690f2b2f1245660334c451e6d44108647c6dcb46c31e7a79252dad4dc1e",
+    "87bc89e78b7123ea0915cb6e069982b509873aa15f50656add92c08b6c7478cf",
+    "f2c98981b1a9a6099033256e14e6b4f42ebb0ae7e8b9f293db532fa5fe9cdf1c",
+    "7e34e091ef4663c76fd1079376378dec8f344984532397a1435f77a3d0d77076",
+    "8235e9c7a1030e97a52b3c54535b8291b057c63456b01e6116303df47565a625",
+    "97e0496c1d9a119a2ef9f2b55b9ba92f84331045b66c7db06ad6f868967bab2a",
+    "1eba13b1caf1aa7371420f379e8656710450cbc1e5127483a168f46ee4cff210",
+    "c8cdab318329bd9a6984821a667785d2573e62768030055cd2e846eb9b0036e1",
+    "9cfe99bf2ec9a922beb45c90e8a0a2bebe32b34b658a20885fa29f4c695b1839",
+    "78ffe88469194037c3521e2b57689a77eb9f1f8f395272eb34564f760e8f86db",
+    "71a031efd0cc7ee4bbba13dc6fcdb0813fa9fa49edfc335698997c3d1d6458fb",
+    "69fa5fd8b2bfda1edf10e981d512b553bd1cc31b720f82050fe4f8a2c8927c2b",
+    "b46d8aab1815779290b1f9623a272b1dcdfc61950cbe7cea57bc2e3d527c5c34",
+    "80db073f1992fd0f9a9195509552c8476c689109f6510ebfe8873a66a6f3031c",
+    "245da68a5551be597d86f8d77cd66888302d766679033e170d425a8f34920cfc",
+    "72efc45f14b2f3119670f9f52a987def3c78285d1c92cf798516b6170e61432f"
+  ],
+  "id": "6b562cffa9946d7cfaf1",
+  "channel": "dev",
+  "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
+  "branch": "chore/trial-1439",
+  "staged": "2026-12-30T07:13:18.268Z",
+  "downloads": [],
+  "whereToLook": "Walk through town across a full game hour with no hitch, and listen for greetings and remarks spoken in each character's own voice.",
+  "whatsNew": [
+    "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
+    "Greetings, remarks, and opinions now speak in each character's own voice.",
+    "Expanded the chatter verification check to step across a full season."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "6b562cffa9946d7cfaf1",
+    "rawSha256": "e283b38239e1ffa504cd55760c6afccbca4aed303036648e743e3435c2c9b388",
+    "dataBytes": 402447055,
+    "parts": [
+      {
+        "sha256": "98111690f2b2f1245660334c451e6d44108647c6dcb46c31e7a79252dad4dc1e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "87bc89e78b7123ea0915cb6e069982b509873aa15f50656add92c08b6c7478cf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f2c98981b1a9a6099033256e14e6b4f42ebb0ae7e8b9f293db532fa5fe9cdf1c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7e34e091ef4663c76fd1079376378dec8f344984532397a1435f77a3d0d77076",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8235e9c7a1030e97a52b3c54535b8291b057c63456b01e6116303df47565a625",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "97e0496c1d9a119a2ef9f2b55b9ba92f84331045b66c7db06ad6f868967bab2a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1eba13b1caf1aa7371420f379e8656710450cbc1e5127483a168f46ee4cff210",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c8cdab318329bd9a6984821a667785d2573e62768030055cd2e846eb9b0036e1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9cfe99bf2ec9a922beb45c90e8a0a2bebe32b34b658a20885fa29f4c695b1839",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "78ffe88469194037c3521e2b57689a77eb9f1f8f395272eb34564f760e8f86db",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "71a031efd0cc7ee4bbba13dc6fcdb0813fa9fa49edfc335698997c3d1d6458fb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "69fa5fd8b2bfda1edf10e981d512b553bd1cc31b720f82050fe4f8a2c8927c2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b46d8aab1815779290b1f9623a272b1dcdfc61950cbe7cea57bc2e3d527c5c34",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80db073f1992fd0f9a9195509552c8476c689109f6510ebfe8873a66a6f3031c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "245da68a5551be597d86f8d77cd66888302d766679033e170d425a8f34920cfc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "72efc45f14b2f3119670f9f52a987def3c78285d1c92cf798516b6170e61432f",
+        "bytes": 24959695,
+        "shared": false
+      }
+    ]
+  }
+}

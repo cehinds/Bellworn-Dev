@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "e1b07961351a882d9ce507a766018e1ba85ba1ba",
-  "branch": "chore/trial-1438",
-  "version": "0.1.11.168",
-  "lifetimeBuild": 1438,
-  "id": "4c6fe51bf547157b516c",
-  "staged": "2026-12-30T06:49:15.140Z",
+  "source": "d821a0042e2bb547fce3c0d538f7a34a4d73a100",
+  "branch": "chore/trial-1439",
+  "version": "0.1.11.169",
+  "lifetimeBuild": 1439,
+  "id": "6b562cffa9946d7cfaf1",
+  "staged": "2026-12-30T07:13:18.268Z",
   "downloads": [],
-  "whereToLook": "Level up a skill. Pick a small guaranteed improvement or take a different path through its related tags.",
+  "whereToLook": "Walk through town across a full game hour with no hitch, and listen for greetings and remarks spoken in each character's own voice.",
   "whatsNew": [
-    "The default upgrade screen offers two to four choices shaped by the skill and its previous upgrades.",
-    "Switch weapons and matching basic cards keep compatible stat boosts. Paired effects travel together.",
-    "Martial strikes rarely gain their first magical effect. A skill already using magic can keep developing it."
+    "Removed the frame hitch at each full game hour in town by spreading residents' schedule moves smoothly over time.",
+    "Greetings, remarks, and opinions now speak in each character's own voice.",
+    "Expanded the chatter verification check to step across a full season."
   ]
 }
