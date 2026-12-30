@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "98a2411460f1450886138a4badd42d789bc15d32",
+      "branch": "chore/trial-1431",
+      "version": "0.1.11.161",
+      "lifetimeBuild": 1431,
+      "id": "705626b66bdddb220950",
+      "staged": "2026-12-30T03:23:34.956Z",
+      "downloads": [],
+      "whereToLook": "Spot rocks, walls, logs, and crates as real cover in combat, watch front-row allies catch rushing foes, and check cleaner job screens.",
+      "whatsNew": [
+        "Battlefields now show fight cover as rocks, walls, logs, barricades, and crates, with companions drawn cleanly behind their cover.",
+        "Foes now rush an unguarded back-row caster, while front-row friends and raised guards intercept rushing attackers.",
+        "Denial messages now name what was refused, card text stays whole and readable, and grass stays clear of the camera sightline.",
+        "Removed raw dice rolls and percentages from job screens for cleaner, plain-words feedback.",
+        "Restored milestone card upgrade bonuses and refreshed growth checks."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5379a74f9ea09aafefe79805f2319c7d9fe1f8d5",
       "branch": "chore/trial-1430",
       "version": "0.1.11.160",
@@ -120,23 +138,6 @@
         "Passing shepherds, carters, fishers, miners & hunters can now ask to sit by your field campfire and share news of the long dusk.",
         "Road pedlars now sell treasure sketches pointing to hidden places near home.",
         "Combat Log now explains every blow in plain words, including openings, weaknesses, broken stances, and ward absorption vs Block."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "a98845488742e8533365c06676801274d591a0e9",
-      "branch": "chore/trial-1423",
-      "version": "0.1.11.153",
-      "lifetimeBuild": 1423,
-      "id": "c0b14eb8b3bbbe40c6d5",
-      "staged": "2026-12-29T22:38:53.426Z",
-      "downloads": [],
-      "whereToLook": "Climb jobs to Manager or Owner (heir/buyout/charter), check Town Hall Commerce Ledger, ask managers about staff, and check REALM offices.",
-      "whatsNew": [
-        "Fixed, you asked · Extended jobs to Manager & Owner (Heir, Buyout, or Start Your Own Business with open lot, charter & 3-4 signatures).",
-        "Added dynamic business health, revenue, traffic, taxes, trade disruptions & closures tracked in the Town Hall District Commerce Ledger.",
-        "Added NpcWorkforce (~90% adult town employment, staggered multi-worker shifts, monthly turnover, rapport-gated manager reveals & rumors).",
-        "Added 3 Civic & Faction Office tracks (Guild Master, Governor, King/Emperor/President) with duties, Code of Conduct & perks in REALM."
       ]
     },
     {
