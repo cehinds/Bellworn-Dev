@@ -1,0 +1,164 @@
+{
+  "loader": "tri1428.loader.js",
+  "framework": "tri1428.framework.js.unityweb",
+  "wasm": "tri1428.wasm.unityweb",
+  "version": "0.1.11.158",
+  "lifetimeBuild": 1428,
+  "data": "tri1428.data.unityweb",
+  "dataBytes": 402218250,
+  "parts": [
+    "tri1428.data.unityweb.000.bin",
+    "tri1428.data.unityweb.001.bin",
+    "tri1428.data.unityweb.002.bin",
+    "tri1428.data.unityweb.003.bin",
+    "tri1428.data.unityweb.004.bin",
+    "tri1428.data.unityweb.005.bin",
+    "tri1428.data.unityweb.006.bin",
+    "tri1428.data.unityweb.007.bin",
+    "tri1428.data.unityweb.008.bin",
+    "tri1428.data.unityweb.009.bin",
+    "tri1428.data.unityweb.010.bin",
+    "tri1428.data.unityweb.011.bin",
+    "tri1428.data.unityweb.012.bin",
+    "tri1428.data.unityweb.013.bin",
+    "tri1428.data.unityweb.014.bin",
+    "tri1428.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24730890
+  ],
+  "partSha256": [
+    "b7edf89229a6358cf0828ea7628e4fff2435bcbae1e479cb58ce9e1fe7c96106",
+    "bf1f69bf0b286c45e417a3b01d20e4e1b9ef5c304216ab29cad13e1899d812b1",
+    "1aa1911575f59a559fe352185249325a644c991c5a72dfec9570eafa7a29222a",
+    "3177813f9afddfde2c9851cb26e226ce99038db452ce04eed0f986ec45f5b90a",
+    "addb440270dcbc9c5d9bd77dae8af347dc46d2b538d6c35cbb3e703a28fb2a31",
+    "f5710e2141b95529cbcc7ac553f9ebab0beff48a90f3063259a242191230c91b",
+    "7a8821c923939a4982054bee56bacaca2b7598d666d14ae1438af13ec53e9ed0",
+    "66db2b6eefe30e04b4506be34f3907e6304fa99526e662e43a4b75ef466b4bdf",
+    "558b7832bc0507bcab2fccd2ccc150696437ef1a3906f4300dfa46cb804ccdd5",
+    "bc2c3369443d5e83f29a2fc8a09911d61704fde886c1a431f74e25d1ae8e63bf",
+    "08c43bc28a8c48334fb2b74da1ff07c952ad17f12d52b3b70f62fb9b20baa33d",
+    "0cac440e2a9e6f7746a034890492b5ffbd16bfffd4cd8f1936d415aee75cd1dc",
+    "f81871c7a7c3cf69321a1730535161535cb382ffbb8a32d08ba0bf0d2c34c9b8",
+    "49ad05bb368ef957f5da7fadff23e771fb9a9e15cff74e3d14ef1373962183f6",
+    "ee0b427684400cd4716ac424f37f69a3c43c7fbf1ca4de20cce6fbdacb3f3140",
+    "a4c5ab2a9c5195404d00e00fa3b75bd6ef48d6543c9784902c53d00d5617643e"
+  ],
+  "id": "ae78f1fdecd1d1fae708",
+  "channel": "dev",
+  "source": "3ff8b089e309978936361bea00b49323cad8268e",
+  "branch": "chore/trial-1428",
+  "staged": "2026-12-30T01:33:32.659Z",
+  "downloads": [],
+  "whereToLook": "Open YOUR DECK to see the new 3-column 5-tab view, sit on any inn stool or bench, and check Partial and Full Cover shields in combat.",
+  "whatsNew": [
+    "Fixed character creation so starting skills and spells match only your chosen picks, removing unchosen Snowlight and Ember Ward leaks.",
+    "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
+    "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
+    "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "ae78f1fdecd1d1fae708",
+    "rawSha256": "127b51c64b42bd5f2e1749b7f970020546a776b8046a6356e6ab628a2cc53219",
+    "dataBytes": 402218250,
+    "parts": [
+      {
+        "sha256": "b7edf89229a6358cf0828ea7628e4fff2435bcbae1e479cb58ce9e1fe7c96106",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bf1f69bf0b286c45e417a3b01d20e4e1b9ef5c304216ab29cad13e1899d812b1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1aa1911575f59a559fe352185249325a644c991c5a72dfec9570eafa7a29222a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3177813f9afddfde2c9851cb26e226ce99038db452ce04eed0f986ec45f5b90a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "addb440270dcbc9c5d9bd77dae8af347dc46d2b538d6c35cbb3e703a28fb2a31",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f5710e2141b95529cbcc7ac553f9ebab0beff48a90f3063259a242191230c91b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7a8821c923939a4982054bee56bacaca2b7598d666d14ae1438af13ec53e9ed0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "66db2b6eefe30e04b4506be34f3907e6304fa99526e662e43a4b75ef466b4bdf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "558b7832bc0507bcab2fccd2ccc150696437ef1a3906f4300dfa46cb804ccdd5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc2c3369443d5e83f29a2fc8a09911d61704fde886c1a431f74e25d1ae8e63bf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "08c43bc28a8c48334fb2b74da1ff07c952ad17f12d52b3b70f62fb9b20baa33d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0cac440e2a9e6f7746a034890492b5ffbd16bfffd4cd8f1936d415aee75cd1dc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f81871c7a7c3cf69321a1730535161535cb382ffbb8a32d08ba0bf0d2c34c9b8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "49ad05bb368ef957f5da7fadff23e771fb9a9e15cff74e3d14ef1373962183f6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ee0b427684400cd4716ac424f37f69a3c43c7fbf1ca4de20cce6fbdacb3f3140",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a4c5ab2a9c5195404d00e00fa3b75bd6ef48d6543c9784902c53d00d5617643e",
+        "bytes": 24730890,
+        "shared": false
+      }
+    ]
+  }
+}

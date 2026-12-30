@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "07287f6f03d9308805509de781ad7b845d41069e",
-  "branch": "chore/trial-1427",
-  "version": "0.1.11.157",
-  "lifetimeBuild": 1427,
-  "id": "8166464ea1d6707f6fdb",
-  "staged": "2026-12-30T01:08:05.972Z",
+  "source": "3ff8b089e309978936361bea00b49323cad8268e",
+  "branch": "chore/trial-1428",
+  "version": "0.1.11.158",
+  "lifetimeBuild": 1428,
+  "id": "ae78f1fdecd1d1fae708",
+  "staged": "2026-12-30T01:33:32.659Z",
   "downloads": [],
-  "whereToLook": "Hold (A) or press (Y) to inspect any card, watch your new Concentration Bar in combat, and check the cleaner right-side AUTO toggle.",
+  "whereToLook": "Open YOUR DECK to see the new 3-column 5-tab view, sit on any inn stool or bench, and check Partial and Full Cover shields in combat.",
   "whatsNew": [
-    "Added a Concentration Bar scaled by Mind, hidden Intellect/Wisdom, and passive Concentration, with stacking drain, refill, and rare tags.",
-    "Hold (A) or press (Y)/[V] to inspect cards anywhere, with dedicated Concentration, Burn, and Chill icons across cards and combat.",
-    "Moved AUTO battle under the combat log above RT actions, moved Sound into the menu, and made Skip contextual next to the diamond.",
-    "Added Remove mark to the MY MARK map popup and (X)/[Del] quick-remove, clearing active waypoints cleanly.",
-    "Campfires now show the fire and visitor beside the camp menu, foes press advantages, and nations change with blight and endings."
+    "Fixed character creation so starting skills and spells match only your chosen picks, removing unchosen Snowlight and Ember Ward leaks.",
+    "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
+    "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
+    "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
   ]
 }

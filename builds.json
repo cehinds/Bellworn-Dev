@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "3ff8b089e309978936361bea00b49323cad8268e",
+      "branch": "chore/trial-1428",
+      "version": "0.1.11.158",
+      "lifetimeBuild": 1428,
+      "id": "ae78f1fdecd1d1fae708",
+      "staged": "2026-12-30T01:33:32.659Z",
+      "downloads": [],
+      "whereToLook": "Open YOUR DECK to see the new 3-column 5-tab view, sit on any inn stool or bench, and check Partial and Full Cover shields in combat.",
+      "whatsNew": [
+        "Fixed character creation so starting skills and spells match only your chosen picks, removing unchosen Snowlight and Ember Ward leaks.",
+        "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
+        "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
+        "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "07287f6f03d9308805509de781ad7b845d41069e",
       "branch": "chore/trial-1427",
       "version": "0.1.11.157",
@@ -121,21 +138,6 @@
         "Added separate Class Level/XP, Class Tree prepared ability slots, 5 ability categories, Known Trainer learning & every-5-level milestones.",
         "Added organic background skill XP (weapons, gear, endurance, crafting, tools, speech) with percentage-split class & subclass XP flow.",
         "Added dynamic companion stay duration (~12h/sunset vs overnight), hidden stay meter (hunger/HP/rest/callouts) & paid/ration stay extension."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "50aa650428ee1eb680d4772764095134b9220e0b",
-      "branch": "chore/trial-1420",
-      "version": "0.1.11.150",
-      "lifetimeBuild": 1420,
-      "id": "2bea934e7a3c9a2166c2",
-      "staged": "2026-12-29T21:15:52.410Z",
-      "downloads": [],
-      "whereToLook": "Open Combat Actions (LT + Up) in any battle to use universal Attack (1 SP), Defend (1 SP), and Smash (2 SP) with live previews.",
-      "whatsNew": [
-        "Fixed, you asked · Added universal basic combat actions Attack (1 SP, 2+ dmg), Defend (1 SP, +2+ Block) & Smash (2 SP, 5+ blunt dmg).",
-        "Every character always has Attack, Defend & Smash in Combat Actions (LT + Up) with live stat/status previews and full combat log support."
       ]
     },
     {
