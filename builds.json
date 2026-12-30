@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "0f5eb226952955dde550203e81d0fe8156128e3e",
+      "branch": "chore/trial-1437",
+      "version": "0.1.11.167",
+      "lifetimeBuild": 1437,
+      "id": "b53c0d063ae022372c31",
+      "staged": "2026-12-30T06:21:55.242Z",
+      "downloads": [],
+      "whereToLook": "Watch the new Concentration math and break warning in combat, open books and shrines beside your pack, and hear distinct NPC voices.",
+      "whatsNew": [
+        "Refined Concentration: 10x MP cost and upkeep, +10 per Mind with food/rest/gear boosts, 1:1 unblocked drain, and elemental multipliers.",
+        "The Concentration bar now warns before a held spell is about to break, and broken Concentration holds until next turn.",
+        "Open books, shrines, and inscriptions with their picture beside your pack, and keep your card selected when pointing at cover.",
+        "Townsfolk and companions now refuse, repeat, and take leave in their own voice, and long journeys stay sound across a full life.",
+        "Fixed Whirling Edge card text fit and updated NPC agency tuning checks."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "c83d8eeb6a3d1b2a5bbbc9c804ab216b4f7a1181",
       "branch": "chore/trial-1436",
       "version": "0.1.11.166",
@@ -121,23 +139,6 @@
         "Town streets show livelier routines, arguments, friends knocking at barred doors, and townsfolk in their own clothes with names overhead.",
         "Added distinct sounds for storms, meals, work, knocks, friends, and mute foes, with clearer thunder on small speakers.",
         "Refined foe pressing guards against cover, wait-for watches, and old-save replay, plus small playtest fixes."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
-      "branch": "chore/trial-1429",
-      "version": "0.1.11.159",
-      "lifetimeBuild": 1429,
-      "id": "bf5cd9c5c66b1eb951c2",
-      "staged": "2026-12-30T01:56:08.679Z",
-      "downloads": [],
-      "whereToLook": "Upgrade cards to see weighted rarity tiers, inspect a mutated card's tree to downcast or fork it, and furnish your own home.",
-      "whatsNew": [
-        "Card upgrades now match each card's real role with Common, Uncommon, Rare, and Masterwork rarity tiers and badges.",
-        "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
-        "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
-        "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
       ]
     },
     {

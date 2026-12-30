@@ -1,0 +1,165 @@
+{
+  "loader": "tri1437.loader.js",
+  "framework": "tri1437.framework.js.unityweb",
+  "wasm": "tri1437.wasm.unityweb",
+  "version": "0.1.11.167",
+  "lifetimeBuild": 1437,
+  "data": "tri1437.data.unityweb",
+  "dataBytes": 402437144,
+  "parts": [
+    "tri1437.data.unityweb.000.bin",
+    "tri1437.data.unityweb.001.bin",
+    "tri1437.data.unityweb.002.bin",
+    "tri1437.data.unityweb.003.bin",
+    "tri1437.data.unityweb.004.bin",
+    "tri1437.data.unityweb.005.bin",
+    "tri1437.data.unityweb.006.bin",
+    "tri1437.data.unityweb.007.bin",
+    "tri1437.data.unityweb.008.bin",
+    "tri1437.data.unityweb.009.bin",
+    "tri1437.data.unityweb.010.bin",
+    "tri1437.data.unityweb.011.bin",
+    "tri1437.data.unityweb.012.bin",
+    "tri1437.data.unityweb.013.bin",
+    "tri1437.data.unityweb.014.bin",
+    "tri1437.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24949784
+  ],
+  "partSha256": [
+    "daada2d9a301a87eafd6885ed0dd9c50eb69ea1d2166791f3508527b4ffe365d",
+    "4b883a8d593e9499575aab08882063682e590afe755370680265b790fd92ee8f",
+    "5df1dee479f66a997f2a605d510a39b7270b045455e92658da027e46036f42d7",
+    "ce7296da2fa743585b21fb6fc7358aea7197c9ad4c1dc63fd20d5a6fddcbe7d3",
+    "0a7f9f1be19a990ca8e72b0de00d31dbf144fe0a844bede42a79bcd11405aa5a",
+    "b08b11ebb9c8baae94e5f2cd231a7b9a4c48c0e416c27ae909e56dd796a91758",
+    "42d9e13835e34d627c87c7bf86b8ac039a16cc43b01cd471dd596c661ce48922",
+    "601094aa05a9eeb36d7f5adb850c91c944303dd0d6c9e0e08e5f401e53b02ad5",
+    "a7e4cfabc8c5b87bf527000ed26788957f571d8b9f65e026d3fed35db35b40fa",
+    "801b5ef13967a70a5911f3fa5428afc2260d1b124a2679e0c8fb0ee2652a976f",
+    "b795231403b29fe9e022c0bfb4994be391435ad4af28d45b7e24fd14c9430929",
+    "0f2dd91a961078de82c172feae9d2b134ed00ef3bc5ab19a5dedca27dc270344",
+    "1ef0861ff2489147b4edbc14b94c52aad6d99976a08a39c7d12471f8fc446d5f",
+    "a2ee54962295ac647eba3c6c340c46bdaa2f55b4ea018bcc8151ddc85f35caa5",
+    "b56849af464db20ba10ededce44a5b467ea9d7a1ba6d6588ed934e8ac962902f",
+    "c8b6faaab7937ff5bc148771434e990302be82b408e2b15cc29f8ac87b64617f"
+  ],
+  "id": "b53c0d063ae022372c31",
+  "channel": "dev",
+  "source": "0f5eb226952955dde550203e81d0fe8156128e3e",
+  "branch": "chore/trial-1437",
+  "staged": "2026-12-30T06:21:55.242Z",
+  "downloads": [],
+  "whereToLook": "Watch the new Concentration math and break warning in combat, open books and shrines beside your pack, and hear distinct NPC voices.",
+  "whatsNew": [
+    "Refined Concentration: 10x MP cost and upkeep, +10 per Mind with food/rest/gear boosts, 1:1 unblocked drain, and elemental multipliers.",
+    "The Concentration bar now warns before a held spell is about to break, and broken Concentration holds until next turn.",
+    "Open books, shrines, and inscriptions with their picture beside your pack, and keep your card selected when pointing at cover.",
+    "Townsfolk and companions now refuse, repeat, and take leave in their own voice, and long journeys stay sound across a full life.",
+    "Fixed Whirling Edge card text fit and updated NPC agency tuning checks."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "b53c0d063ae022372c31",
+    "rawSha256": "5c7a54b27cf278bed7f6f3a6d920454fb269ee665b1f899ecd1be6344b538251",
+    "dataBytes": 402437144,
+    "parts": [
+      {
+        "sha256": "daada2d9a301a87eafd6885ed0dd9c50eb69ea1d2166791f3508527b4ffe365d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4b883a8d593e9499575aab08882063682e590afe755370680265b790fd92ee8f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5df1dee479f66a997f2a605d510a39b7270b045455e92658da027e46036f42d7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ce7296da2fa743585b21fb6fc7358aea7197c9ad4c1dc63fd20d5a6fddcbe7d3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0a7f9f1be19a990ca8e72b0de00d31dbf144fe0a844bede42a79bcd11405aa5a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b08b11ebb9c8baae94e5f2cd231a7b9a4c48c0e416c27ae909e56dd796a91758",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "42d9e13835e34d627c87c7bf86b8ac039a16cc43b01cd471dd596c661ce48922",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "601094aa05a9eeb36d7f5adb850c91c944303dd0d6c9e0e08e5f401e53b02ad5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a7e4cfabc8c5b87bf527000ed26788957f571d8b9f65e026d3fed35db35b40fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "801b5ef13967a70a5911f3fa5428afc2260d1b124a2679e0c8fb0ee2652a976f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b795231403b29fe9e022c0bfb4994be391435ad4af28d45b7e24fd14c9430929",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0f2dd91a961078de82c172feae9d2b134ed00ef3bc5ab19a5dedca27dc270344",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1ef0861ff2489147b4edbc14b94c52aad6d99976a08a39c7d12471f8fc446d5f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a2ee54962295ac647eba3c6c340c46bdaa2f55b4ea018bcc8151ddc85f35caa5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b56849af464db20ba10ededce44a5b467ea9d7a1ba6d6588ed934e8ac962902f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c8b6faaab7937ff5bc148771434e990302be82b408e2b15cc29f8ac87b64617f",
+        "bytes": 24949784,
+        "shared": false
+      }
+    ]
+  }
+}

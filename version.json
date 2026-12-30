@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "c83d8eeb6a3d1b2a5bbbc9c804ab216b4f7a1181",
-  "branch": "chore/trial-1436",
-  "version": "0.1.11.166",
-  "lifetimeBuild": 1436,
-  "id": "49209359ba0af196f058",
-  "staged": "2026-12-30T05:51:24.509Z",
+  "source": "0f5eb226952955dde550203e81d0fe8156128e3e",
+  "branch": "chore/trial-1437",
+  "version": "0.1.11.167",
+  "lifetimeBuild": 1437,
+  "id": "b53c0d063ae022372c31",
+  "staged": "2026-12-30T06:21:55.242Z",
   "downloads": [],
-  "whereToLook": "In a fight, hold a spell and look above the hero: Concentration and exertion stand there, with only health and fatigue at the top left.",
+  "whereToLook": "Watch the new Concentration math and break warning in combat, open books and shrines beside your pack, and hear distinct NPC voices.",
   "whatsNew": [
-    "Concentration, with its sign, and exertion now stand above the hero in a fight.",
-    "Only health and fatigue are left at the top left of a fight.",
-    "Several spells can be held at once, at a steeply rising cost.",
-    "Cast a spell stronger or weaker right on its card, without a second window.",
-    "Reputation and stewardship are told in plain words, and legends last longer in a full world."
+    "Refined Concentration: 10x MP cost and upkeep, +10 per Mind with food/rest/gear boosts, 1:1 unblocked drain, and elemental multipliers.",
+    "The Concentration bar now warns before a held spell is about to break, and broken Concentration holds until next turn.",
+    "Open books, shrines, and inscriptions with their picture beside your pack, and keep your card selected when pointing at cover.",
+    "Townsfolk and companions now refuse, repeat, and take leave in their own voice, and long journeys stay sound across a full life.",
+    "Fixed Whirling Edge card text fit and updated NPC agency tuning checks."
   ]
 }
