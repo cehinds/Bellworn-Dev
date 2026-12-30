@@ -1,17 +1,18 @@
 {
   "channel": "dev",
-  "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
-  "branch": "chore/trial-1429",
-  "version": "0.1.11.159",
-  "lifetimeBuild": 1429,
-  "id": "bf5cd9c5c66b1eb951c2",
-  "staged": "2026-12-30T01:56:08.679Z",
+  "source": "5379a74f9ea09aafefe79805f2319c7d9fe1f8d5",
+  "branch": "chore/trial-1430",
+  "version": "0.1.11.160",
+  "lifetimeBuild": 1430,
+  "id": "e0a08a1ad2edbab0073d",
+  "staged": "2026-12-30T02:47:40.128Z",
   "downloads": [],
-  "whereToLook": "Upgrade cards to see weighted rarity tiers, inspect a mutated card's tree to downcast or fork it, and furnish your own home.",
+  "whereToLook": "Watch national colors on road travellers and borders, follow smoke and crows to off-road finds, and listen for new storm and town sounds.",
   "whatsNew": [
-    "Card upgrades now match each card's real role with Common, Uncommon, Rare, and Masterwork rarity tiers and badges.",
-    "Added a procedural TagFamilyGraph mutation engine at Rank 3+, including Good Company's Guardian Clone and Wayfinder path.",
-    "Inspect mutated cards to view their full Mutation Tree, downcast to prior states in combat, or copy prior states into a tome.",
-    "Buy furniture at the market to pick up, rotate, and furnish your own home across journeys, and leave a new star after healing."
+    "Road travellers belong to nations with colored borders, fallen nations stay off the land, and companions speak at borders and in fights.",
+    "Discover off-road finds marked by smoke and crows at trail ends, and open bells, markers, and flames right where they stand.",
+    "Town streets show livelier routines, arguments, friends knocking at barred doors, and townsfolk in their own clothes with names overhead.",
+    "Added distinct sounds for storms, meals, work, knocks, friends, and mute foes, with clearer thunder on small speakers.",
+    "Refined foe pressing guards against cover, wait-for watches, and old-save replay, plus small playtest fixes."
   ]
 }

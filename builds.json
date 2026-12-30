@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5379a74f9ea09aafefe79805f2319c7d9fe1f8d5",
+      "branch": "chore/trial-1430",
+      "version": "0.1.11.160",
+      "lifetimeBuild": 1430,
+      "id": "e0a08a1ad2edbab0073d",
+      "staged": "2026-12-30T02:47:40.128Z",
+      "downloads": [],
+      "whereToLook": "Watch national colors on road travellers and borders, follow smoke and crows to off-road finds, and listen for new storm and town sounds.",
+      "whatsNew": [
+        "Road travellers belong to nations with colored borders, fallen nations stay off the land, and companions speak at borders and in fights.",
+        "Discover off-road finds marked by smoke and crows at trail ends, and open bells, markers, and flames right where they stand.",
+        "Town streets show livelier routines, arguments, friends knocking at barred doors, and townsfolk in their own clothes with names overhead.",
+        "Added distinct sounds for storms, meals, work, knocks, friends, and mute foes, with clearer thunder on small speakers.",
+        "Refined foe pressing guards against cover, wait-for watches, and old-save replay, plus small playtest fixes."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "79e87d721ceab99e629f260c6e35817459bc46b4",
       "branch": "chore/trial-1429",
       "version": "0.1.11.159",
@@ -119,25 +137,6 @@
         "Added dynamic business health, revenue, traffic, taxes, trade disruptions & closures tracked in the Town Hall District Commerce Ledger.",
         "Added NpcWorkforce (~90% adult town employment, staggered multi-worker shifts, monthly turnover, rapport-gated manager reveals & rumors).",
         "Added 3 Civic & Faction Office tracks (Guild Master, Governor, King/Emperor/President) with duties, Code of Conduct & perks in REALM."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "31241d802c1b3bb0447e4b86275d542a24b862e9",
-      "branch": "chore/trial-1422",
-      "version": "0.1.11.152",
-      "lifetimeBuild": 1422,
-      "id": "f47344646297803e9595",
-      "staged": "2026-12-29T22:19:04.153Z",
-      "downloads": [],
-      "whereToLook": "Look for a stone with a chalk drawing beside the roads near town, and ask a shopkeeper, smith or healer for work.",
-      "whatsNew": [
-        "Others chalk marks on stones: most help, some lie. Fallen bells lie in the ash; lift one, win, and the ash draws back.",
-        "Five new great quests: the covered cart, the debt, the heir's toy, the town nobody names and the hill that walks.",
-        "Work shifts for shopkeepers, smiths, healers and others, for pay and better prices. Pedlars sell hints about places nearby.",
-        "Sign the old marker outside a boss's door and the next fall to that boss wakes you there.",
-        "Live true to your hero's past and earn a second try in some talks. Smash now breaks a guarded foe's stance.",
-        "The last talk and five endings are built in but can't be reached yet: the late story is still off in a normal journey."
       ]
     },
     {

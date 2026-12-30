@@ -1,0 +1,165 @@
+{
+  "loader": "tri1430.loader.js",
+  "framework": "tri1430.framework.js.unityweb",
+  "wasm": "tri1430.wasm.unityweb",
+  "version": "0.1.11.160",
+  "lifetimeBuild": 1430,
+  "data": "tri1430.data.unityweb",
+  "dataBytes": 402403177,
+  "parts": [
+    "tri1430.data.unityweb.000.bin",
+    "tri1430.data.unityweb.001.bin",
+    "tri1430.data.unityweb.002.bin",
+    "tri1430.data.unityweb.003.bin",
+    "tri1430.data.unityweb.004.bin",
+    "tri1430.data.unityweb.005.bin",
+    "tri1430.data.unityweb.006.bin",
+    "tri1430.data.unityweb.007.bin",
+    "tri1430.data.unityweb.008.bin",
+    "tri1430.data.unityweb.009.bin",
+    "tri1430.data.unityweb.010.bin",
+    "tri1430.data.unityweb.011.bin",
+    "tri1430.data.unityweb.012.bin",
+    "tri1430.data.unityweb.013.bin",
+    "tri1430.data.unityweb.014.bin",
+    "tri1430.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24915817
+  ],
+  "partSha256": [
+    "b5300d575091cc74172219be265ff3a282f49eadf3b88396acb65d6f8b4effe1",
+    "d5411de29012cbf18c4c3e67e9520b4dfceced7f8569365f52ea20b13fae4504",
+    "f8657574d2cba5600fa9c6c22c49b12c32af46909371df4960c81974582cda95",
+    "9481987853138b588a413ebb0b98400406ae775d746700ef5c2bb9fc7c58eff8",
+    "f86b87b9d91e3aebf9b3d7edc982632c4e66cf5eecfe6ba4469ecc5fe172f6ab",
+    "f82106842fab9c84e6bd4740b0216f6cca493d357bf7da5b3df18414ff11fba0",
+    "9dbf17ac85f6e118bb056109a32dec8c6b2ce05cd85f4483e70991cd174b2c39",
+    "3d30c9d8c2373d4e51b3756c3927bb2f3af0c2bf4d3a6cd112540fad9ffec78c",
+    "5dc04b666e616468efe9ddd3a233175176ba90babc90669ec8b8cfcef6e2c9e8",
+    "259ad2eb9d72915e867c400d5f046cc18a745f1228f133ebd497779c060d4b0b",
+    "1b684b85081b4adf3144689b28ff8c701cd56a6c52bdd08d272fa3d077c58109",
+    "0527e2b5d943a7efd2772eb92f81c8309de72d3182209b971aa8480159058c6f",
+    "bc47034ec4ac591f42fbfbeca645de9c326767394eda67ea0295e4237b34f009",
+    "8ef463b5482316d43d3c3517a2d2239c3edf33b542722f5cdda0dcf767716d42",
+    "6047815f85b193c82d094ffe54d041436cc2a2c44779b8b532d2c1299f8eb05a",
+    "d2cc8a98460adfc7af75786b7e22b9a8b9dbf25a7cba07a19aabc813ac8b2408"
+  ],
+  "id": "e0a08a1ad2edbab0073d",
+  "channel": "dev",
+  "source": "5379a74f9ea09aafefe79805f2319c7d9fe1f8d5",
+  "branch": "chore/trial-1430",
+  "staged": "2026-12-30T02:47:40.128Z",
+  "downloads": [],
+  "whereToLook": "Watch national colors on road travellers and borders, follow smoke and crows to off-road finds, and listen for new storm and town sounds.",
+  "whatsNew": [
+    "Road travellers belong to nations with colored borders, fallen nations stay off the land, and companions speak at borders and in fights.",
+    "Discover off-road finds marked by smoke and crows at trail ends, and open bells, markers, and flames right where they stand.",
+    "Town streets show livelier routines, arguments, friends knocking at barred doors, and townsfolk in their own clothes with names overhead.",
+    "Added distinct sounds for storms, meals, work, knocks, friends, and mute foes, with clearer thunder on small speakers.",
+    "Refined foe pressing guards against cover, wait-for watches, and old-save replay, plus small playtest fixes."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "e0a08a1ad2edbab0073d",
+    "rawSha256": "631c55c5bc0e7a8c9d2f1a18b3e2e941ef02b9ba5d334e9595c7e86658aae547",
+    "dataBytes": 402403177,
+    "parts": [
+      {
+        "sha256": "b5300d575091cc74172219be265ff3a282f49eadf3b88396acb65d6f8b4effe1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d5411de29012cbf18c4c3e67e9520b4dfceced7f8569365f52ea20b13fae4504",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f8657574d2cba5600fa9c6c22c49b12c32af46909371df4960c81974582cda95",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9481987853138b588a413ebb0b98400406ae775d746700ef5c2bb9fc7c58eff8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f86b87b9d91e3aebf9b3d7edc982632c4e66cf5eecfe6ba4469ecc5fe172f6ab",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f82106842fab9c84e6bd4740b0216f6cca493d357bf7da5b3df18414ff11fba0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9dbf17ac85f6e118bb056109a32dec8c6b2ce05cd85f4483e70991cd174b2c39",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3d30c9d8c2373d4e51b3756c3927bb2f3af0c2bf4d3a6cd112540fad9ffec78c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5dc04b666e616468efe9ddd3a233175176ba90babc90669ec8b8cfcef6e2c9e8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "259ad2eb9d72915e867c400d5f046cc18a745f1228f133ebd497779c060d4b0b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1b684b85081b4adf3144689b28ff8c701cd56a6c52bdd08d272fa3d077c58109",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0527e2b5d943a7efd2772eb92f81c8309de72d3182209b971aa8480159058c6f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc47034ec4ac591f42fbfbeca645de9c326767394eda67ea0295e4237b34f009",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8ef463b5482316d43d3c3517a2d2239c3edf33b542722f5cdda0dcf767716d42",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6047815f85b193c82d094ffe54d041436cc2a2c44779b8b532d2c1299f8eb05a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d2cc8a98460adfc7af75786b7e22b9a8b9dbf25a7cba07a19aabc813ac8b2408",
+        "bytes": 24915817,
+        "shared": false
+      }
+    ]
+  }
+}
