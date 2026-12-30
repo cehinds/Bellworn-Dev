@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "98a2411460f1450886138a4badd42d789bc15d32",
-  "branch": "chore/trial-1431",
-  "version": "0.1.11.161",
-  "lifetimeBuild": 1431,
-  "id": "705626b66bdddb220950",
-  "staged": "2026-12-30T03:23:34.956Z",
+  "source": "dce9d368b1336fec32515120b5276461e7236d46",
+  "branch": "chore/trial-1432",
+  "version": "0.1.11.162",
+  "lifetimeBuild": 1432,
+  "id": "f4d20feabe16d4184ac9",
+  "staged": "2026-12-30T03:48:57.477Z",
   "downloads": [],
-  "whereToLook": "Spot rocks, walls, logs, and crates as real cover in combat, watch front-row allies catch rushing foes, and check cleaner job screens.",
+  "whereToLook": "Walk the blighted city and climb its tower, take on companion personal quests, and weigh the cost of longer life.",
   "whatsNew": [
-    "Battlefields now show fight cover as rocks, walls, logs, barricades, and crates, with companions drawn cleanly behind their cover.",
-    "Foes now rush an unguarded back-row caster, while front-row friends and raised guards intercept rushing attackers.",
-    "Denial messages now name what was refused, card text stays whole and readable, and grass stays clear of the camera sightline.",
-    "Removed raw dice rolls and percentages from job screens for cleaner, plain-words feedback.",
-    "Restored milestone card upgrade bonuses and refreshed growth checks."
+    "Walk through the blighted city, explore its side rooms and finds, spend an evening inside, and climb its tower.",
+    "Each companion now has a personal quest of their own to pursue alongside you.",
+    "Heroes can now lengthen their lives, at a price."
   ]
 }

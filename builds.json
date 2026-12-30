@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "dce9d368b1336fec32515120b5276461e7236d46",
+      "branch": "chore/trial-1432",
+      "version": "0.1.11.162",
+      "lifetimeBuild": 1432,
+      "id": "f4d20feabe16d4184ac9",
+      "staged": "2026-12-30T03:48:57.477Z",
+      "downloads": [],
+      "whereToLook": "Walk the blighted city and climb its tower, take on companion personal quests, and weigh the cost of longer life.",
+      "whatsNew": [
+        "Walk through the blighted city, explore its side rooms and finds, spend an evening inside, and climb its tower.",
+        "Each companion now has a personal quest of their own to pursue alongside you.",
+        "Heroes can now lengthen their lives, at a price."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "98a2411460f1450886138a4badd42d789bc15d32",
       "branch": "chore/trial-1431",
       "version": "0.1.11.161",
@@ -122,22 +138,6 @@
         "Nations whose last town is abandoned now fall, so the crowns can call a crusade. The last three nations always stand.",
         "Survivors at home and the lost person can join you for good. Ask what they hope for; sent away, they wait at the inn.",
         "Tell people from elsewhere about your homeland. Read a book to its end and some people will want to hear of it."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "bd8ed4000ecbed2bb07d76de71d356bdfe98cd8d",
-      "branch": "chore/trial-1424",
-      "version": "0.1.11.154",
-      "lifetimeBuild": 1424,
-      "id": "48a6b65bc1710d70a3b1",
-      "staged": "2026-12-29T23:01:28.254Z",
-      "downloads": [],
-      "whereToLook": "Light a field fire to meet passing strangers, buy treasure sketches from road pedlars, and read the clearer plain-words combat log.",
-      "whatsNew": [
-        "Passing shepherds, carters, fishers, miners & hunters can now ask to sit by your field campfire and share news of the long dusk.",
-        "Road pedlars now sell treasure sketches pointing to hidden places near home.",
-        "Combat Log now explains every blow in plain words, including openings, weaknesses, broken stances, and ward absorption vs Block."
       ]
     },
     {
