@@ -1,0 +1,165 @@
+{
+  "loader": "tri1434.loader.js",
+  "framework": "tri1434.framework.js.unityweb",
+  "wasm": "tri1434.wasm.unityweb",
+  "version": "0.1.11.164",
+  "lifetimeBuild": 1434,
+  "data": "tri1434.data.unityweb",
+  "dataBytes": 402422405,
+  "parts": [
+    "tri1434.data.unityweb.000.bin",
+    "tri1434.data.unityweb.001.bin",
+    "tri1434.data.unityweb.002.bin",
+    "tri1434.data.unityweb.003.bin",
+    "tri1434.data.unityweb.004.bin",
+    "tri1434.data.unityweb.005.bin",
+    "tri1434.data.unityweb.006.bin",
+    "tri1434.data.unityweb.007.bin",
+    "tri1434.data.unityweb.008.bin",
+    "tri1434.data.unityweb.009.bin",
+    "tri1434.data.unityweb.010.bin",
+    "tri1434.data.unityweb.011.bin",
+    "tri1434.data.unityweb.012.bin",
+    "tri1434.data.unityweb.013.bin",
+    "tri1434.data.unityweb.014.bin",
+    "tri1434.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24935045
+  ],
+  "partSha256": [
+    "317b1cba5139c0c5dd95bc1b5adb01cf14d415a4322a0b27de7abd9b87420158",
+    "5b9364b86102fa7484d5941124b076454361c68c0b7f52185dd202da61bb040e",
+    "ff517864b0ae8f3073a9779bcb6f979d563adbf7c4c195a9146760896c432460",
+    "e186f3208c570cf07bc3c433e13ba1b3bd9b4945f1c7dcd7b92fa82c074702ce",
+    "1e27ac60212fedb2cfbf1cc5c858198b50261fa33509ff0aed6d815997eb57c3",
+    "064de5641e8ad977071806f3a2d4e2ba763d87017115e803557d974bd22081d3",
+    "bd2d4e32d48f55c5eab0b55ef330cfc858c6f564248dde22f9ac95f75b4e09c0",
+    "efa071eface402a732bb0bad40e30e202483d0a4db490d8cd9d8209c21df9cd2",
+    "7f67efcccc14a2806f4139470413601287c1fbe09339116e7e26c3125f2327c3",
+    "b25bacb0a0646945f4e36a91f6d04baf9e16e50849fe7319982105a0e601c470",
+    "f58068db130ed6e3b1bae8583329150ec22550397b3826c9777f1f30a6bf098d",
+    "7b6a750229866c7ad8269b346ae9e9730553058a10d9af53ddf25d58630450a2",
+    "feca23bb7a7ba5ce9ac686ca1f19052c10816ad360bc51a55458599141c4dc18",
+    "9baf0545eb4ae66419f8d32022e0e46ab28bd5dc5ba2da5416b861edde12b4c6",
+    "7f53d761f63cff7da5a0121f8a7ee93cebfd0dc52cabe9c9c0025b8c13137f1d",
+    "feb29d9c94b3eff5fc71dda96f37b1cfd898622dcdba2a8cad30ec5439e2fdf8"
+  ],
+  "id": "ec137d80b355cfc528dd",
+  "channel": "dev",
+  "source": "bdcea096978209b945241b7645166ea92f0d204e",
+  "branch": "chore/trial-1434",
+  "staged": "2026-12-30T04:47:41.282Z",
+  "downloads": [],
+  "whereToLook": "Follow the Abbey search with your guide, then report back. Check reaction cards to see who takes the hit.",
+  "whatsNew": [
+    "Find your current story from the Journal and open Town Hall services before small talk.",
+    "Explore a large dungeon and watch for collapsing caves.",
+    "See warnings at rebuilt villages and return to check on a repaired wall.",
+    "Follow missing star stones between towns and recover confiscated quest stones.",
+    "Reaction cards distinguish damage to you from damage spared to allies. Older patrol saves keep their next Strike."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "ec137d80b355cfc528dd",
+    "rawSha256": "eeec3626abdf6e7a0a2cdb95d84347a00dee03440d53ab59458ac1f61a60a8c2",
+    "dataBytes": 402422405,
+    "parts": [
+      {
+        "sha256": "317b1cba5139c0c5dd95bc1b5adb01cf14d415a4322a0b27de7abd9b87420158",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5b9364b86102fa7484d5941124b076454361c68c0b7f52185dd202da61bb040e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ff517864b0ae8f3073a9779bcb6f979d563adbf7c4c195a9146760896c432460",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e186f3208c570cf07bc3c433e13ba1b3bd9b4945f1c7dcd7b92fa82c074702ce",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1e27ac60212fedb2cfbf1cc5c858198b50261fa33509ff0aed6d815997eb57c3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "064de5641e8ad977071806f3a2d4e2ba763d87017115e803557d974bd22081d3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bd2d4e32d48f55c5eab0b55ef330cfc858c6f564248dde22f9ac95f75b4e09c0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "efa071eface402a732bb0bad40e30e202483d0a4db490d8cd9d8209c21df9cd2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7f67efcccc14a2806f4139470413601287c1fbe09339116e7e26c3125f2327c3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b25bacb0a0646945f4e36a91f6d04baf9e16e50849fe7319982105a0e601c470",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f58068db130ed6e3b1bae8583329150ec22550397b3826c9777f1f30a6bf098d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7b6a750229866c7ad8269b346ae9e9730553058a10d9af53ddf25d58630450a2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "feca23bb7a7ba5ce9ac686ca1f19052c10816ad360bc51a55458599141c4dc18",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9baf0545eb4ae66419f8d32022e0e46ab28bd5dc5ba2da5416b861edde12b4c6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7f53d761f63cff7da5a0121f8a7ee93cebfd0dc52cabe9c9c0025b8c13137f1d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "feb29d9c94b3eff5fc71dda96f37b1cfd898622dcdba2a8cad30ec5439e2fdf8",
+        "bytes": 24935045,
+        "shared": false
+      }
+    ]
+  }
+}

@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "bdcea096978209b945241b7645166ea92f0d204e",
+      "branch": "chore/trial-1434",
+      "version": "0.1.11.164",
+      "lifetimeBuild": 1434,
+      "id": "ec137d80b355cfc528dd",
+      "staged": "2026-12-30T04:47:41.282Z",
+      "downloads": [],
+      "whereToLook": "Follow the Abbey search with your guide, then report back. Check reaction cards to see who takes the hit.",
+      "whatsNew": [
+        "Find your current story from the Journal and open Town Hall services before small talk.",
+        "Explore a large dungeon and watch for collapsing caves.",
+        "See warnings at rebuilt villages and return to check on a repaired wall.",
+        "Follow missing star stones between towns and recover confiscated quest stones.",
+        "Reaction cards distinguish damage to you from damage spared to allies. Older patrol saves keep their next Strike."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "915e7230d57ca89031fd725fb0c1295411b84137",
       "branch": "chore/trial-1433",
       "version": "0.1.11.163",
@@ -120,24 +138,6 @@
         "Moved AUTO battle under the combat log above RT actions, moved Sound into the menu, and made Skip contextual next to the diamond.",
         "Added Remove mark to the MY MARK map popup and (X)/[Del] quick-remove, clearing active waypoints cleanly.",
         "Campfires now show the fire and visitor beside the camp menu, foes press advantages, and nations change with blight and endings."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "fb3b527697b88e92dd20fe44ee14049448fc9e84",
-      "branch": "chore/trial-1426",
-      "version": "0.1.11.156",
-      "lifetimeBuild": 1426,
-      "id": "bed377aac7c0342115de",
-      "staged": "2026-12-30T00:37:41.573Z",
-      "downloads": [],
-      "whereToLook": "Cast Evening Coat or Good Company in combat, shove foes off ledges or into fire, and watch companions speak up on the road.",
-      "whatsNew": [
-        "Active concentration cards stay out-of-play as Extend or Release cards; Evening Coat and Good Company now upcast cleanly.",
-        "Shove foes off ledges, into campfires, or into open water with clearer row previews and plain-words combat log entries.",
-        "Quarrelling pieces of the star can now make peace through dedicated quests, and companions answer guards and locals in their own voice.",
-        "Hearing now locates off-screen sounds smoothly by angle, and first-sight music rises once at great landmarks.",
-        "Fixed Journal objective pins on local maps, indoor compass directions on save load, uncertain danger forecasts, and Discard prompts."
       ]
     },
     {
