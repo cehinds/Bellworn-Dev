@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "0f5eb226952955dde550203e81d0fe8156128e3e",
-  "branch": "chore/trial-1437",
-  "version": "0.1.11.167",
-  "lifetimeBuild": 1437,
-  "id": "b53c0d063ae022372c31",
-  "staged": "2026-12-30T06:21:55.242Z",
+  "source": "e1b07961351a882d9ce507a766018e1ba85ba1ba",
+  "branch": "chore/trial-1438",
+  "version": "0.1.11.168",
+  "lifetimeBuild": 1438,
+  "id": "4c6fe51bf547157b516c",
+  "staged": "2026-12-30T06:49:15.140Z",
   "downloads": [],
-  "whereToLook": "Watch the new Concentration math and break warning in combat, open books and shrines beside your pack, and hear distinct NPC voices.",
+  "whereToLook": "Level up a skill. Pick a small guaranteed improvement or take a different path through its related tags.",
   "whatsNew": [
-    "Refined Concentration: 10x MP cost and upkeep, +10 per Mind with food/rest/gear boosts, 1:1 unblocked drain, and elemental multipliers.",
-    "The Concentration bar now warns before a held spell is about to break, and broken Concentration holds until next turn.",
-    "Open books, shrines, and inscriptions with their picture beside your pack, and keep your card selected when pointing at cover.",
-    "Townsfolk and companions now refuse, repeat, and take leave in their own voice, and long journeys stay sound across a full life.",
-    "Fixed Whirling Edge card text fit and updated NPC agency tuning checks."
+    "The default upgrade screen offers two to four choices shaped by the skill and its previous upgrades.",
+    "Switch weapons and matching basic cards keep compatible stat boosts. Paired effects travel together.",
+    "Martial strikes rarely gain their first magical effect. A skill already using magic can keep developing it."
   ]
 }

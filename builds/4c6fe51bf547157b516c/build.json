@@ -1,0 +1,163 @@
+{
+  "loader": "tri1438.loader.js",
+  "framework": "tri1438.framework.js.unityweb",
+  "wasm": "tri1438.wasm.unityweb",
+  "version": "0.1.11.168",
+  "lifetimeBuild": 1438,
+  "data": "tri1438.data.unityweb",
+  "dataBytes": 402436952,
+  "parts": [
+    "tri1438.data.unityweb.000.bin",
+    "tri1438.data.unityweb.001.bin",
+    "tri1438.data.unityweb.002.bin",
+    "tri1438.data.unityweb.003.bin",
+    "tri1438.data.unityweb.004.bin",
+    "tri1438.data.unityweb.005.bin",
+    "tri1438.data.unityweb.006.bin",
+    "tri1438.data.unityweb.007.bin",
+    "tri1438.data.unityweb.008.bin",
+    "tri1438.data.unityweb.009.bin",
+    "tri1438.data.unityweb.010.bin",
+    "tri1438.data.unityweb.011.bin",
+    "tri1438.data.unityweb.012.bin",
+    "tri1438.data.unityweb.013.bin",
+    "tri1438.data.unityweb.014.bin",
+    "tri1438.data.unityweb.015.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    24949592
+  ],
+  "partSha256": [
+    "ff84c61dab0e932e2a7abc57659cf67e6d286d0e6ea87aec9a51e6800285542f",
+    "af83393cce0bb1c43d2e98bf7747ce6abd11065226e29f56d22ff453b07831d9",
+    "d6019044e6aa3a24bb2288d2044006269ab71be655dbd3cc199c1c1267ff1b10",
+    "716d55b80c173cb3a0b163cb875cfbe3a11375fd6036cdce93d75cad2c744b7f",
+    "a59319b32a6fe9fafc038afe318f307a8d0fe2fa47fdfe1d8822c307224de288",
+    "f22f8226d142cb15e16e6a08f472590cd7914839b3fdfd19466779db27910222",
+    "0339213ba25777dac4f6f1a99539538db675daa1b42ad6fa525491cbe436dd8e",
+    "08abeb6ccd4177f68c3a26b99c2565afe224fe79b1e3c66d87387e06d485ad2b",
+    "dcd486685fab113187b931f38d3314454cbcab27b60e63a2ae29b5b4b86bc8d9",
+    "6e0c79eb922c26cff954ce67d0f57968a629f054dfc373c6293f8636573dc4f5",
+    "fc5d7435a49a34b13d655e509c6018e57db195babc2a78826034bd061e2a11e8",
+    "6fe2ee1bd1100b02ebae3d7ce57d65b54832c828b1a19c45e6f6fb1d0f22b44a",
+    "b09f06a508aa30e770cba310c136bb52f0cad02cfe787e786f2f12166020b06d",
+    "bd678059d359025a3e86de96bca4b2aa5c4d7cad12ef8876b66dd14678c7c6cd",
+    "fd71a586e0ebca74035e06c041e77f8c8269ac04ca118fc814d19dd00746ca44",
+    "902b16a790daa0f7ba176f0deecea57a7c84388636558087c6fce55507ba24ee"
+  ],
+  "id": "4c6fe51bf547157b516c",
+  "channel": "dev",
+  "source": "e1b07961351a882d9ce507a766018e1ba85ba1ba",
+  "branch": "chore/trial-1438",
+  "staged": "2026-12-30T06:49:15.140Z",
+  "downloads": [],
+  "whereToLook": "Level up a skill. Pick a small guaranteed improvement or take a different path through its related tags.",
+  "whatsNew": [
+    "The default upgrade screen offers two to four choices shaped by the skill and its previous upgrades.",
+    "Switch weapons and matching basic cards keep compatible stat boosts. Paired effects travel together.",
+    "Martial strikes rarely gain their first magical effect. A skill already using magic can keep developing it."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "4c6fe51bf547157b516c",
+    "rawSha256": "c62719d67c2f31a03776fb13eae1e3a7dcefea10d1f7745ec71b5e16723d9567",
+    "dataBytes": 402436952,
+    "parts": [
+      {
+        "sha256": "ff84c61dab0e932e2a7abc57659cf67e6d286d0e6ea87aec9a51e6800285542f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "af83393cce0bb1c43d2e98bf7747ce6abd11065226e29f56d22ff453b07831d9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d6019044e6aa3a24bb2288d2044006269ab71be655dbd3cc199c1c1267ff1b10",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "716d55b80c173cb3a0b163cb875cfbe3a11375fd6036cdce93d75cad2c744b7f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a59319b32a6fe9fafc038afe318f307a8d0fe2fa47fdfe1d8822c307224de288",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f22f8226d142cb15e16e6a08f472590cd7914839b3fdfd19466779db27910222",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0339213ba25777dac4f6f1a99539538db675daa1b42ad6fa525491cbe436dd8e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "08abeb6ccd4177f68c3a26b99c2565afe224fe79b1e3c66d87387e06d485ad2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dcd486685fab113187b931f38d3314454cbcab27b60e63a2ae29b5b4b86bc8d9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6e0c79eb922c26cff954ce67d0f57968a629f054dfc373c6293f8636573dc4f5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fc5d7435a49a34b13d655e509c6018e57db195babc2a78826034bd061e2a11e8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6fe2ee1bd1100b02ebae3d7ce57d65b54832c828b1a19c45e6f6fb1d0f22b44a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b09f06a508aa30e770cba310c136bb52f0cad02cfe787e786f2f12166020b06d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bd678059d359025a3e86de96bca4b2aa5c4d7cad12ef8876b66dd14678c7c6cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fd71a586e0ebca74035e06c041e77f8c8269ac04ca118fc814d19dd00746ca44",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "902b16a790daa0f7ba176f0deecea57a7c84388636558087c6fce55507ba24ee",
+        "bytes": 24949592,
+        "shared": false
+      }
+    ]
+  }
+}
