@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5cc8efdb640a4ef725769ada142f91145a8fae1d",
+      "branch": "chore/trial-1443",
+      "version": "0.1.11.173",
+      "lifetimeBuild": 1443,
+      "id": "4336234d1fc590f80a79",
+      "staged": "2026-12-30T10:34:40.438Z",
+      "downloads": [],
+      "whereToLook": "Cross the Blighted City bridge and look for the ruined watchtower between the two lamps.",
+      "whatsNew": [
+        "The bridge now leads to a stone archway under a broken tower crown.",
+        "If you resume after taking the bread quietly, Dain remembers that you have already passed the wolves.",
+        "Select a class with the keyboard or controller to see its ability card without hiding the selected name.",
+        "The soft backdrop behind indoor rooms continues down past the cutaway walls.",
+        "The High Bridge stairs now have stone walls that follow each step.",
+        "Town signs and the calendar agree on weekdays. A loan never falls due while the bank is closed."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "99bf45b6c57ab0020b1fedb234f29d725433118a",
       "branch": "chore/trial-1442",
       "version": "0.1.11.172",
@@ -120,23 +139,6 @@
         "Several spells can be held at once, at a steeply rising cost.",
         "Cast a spell stronger or weaker right on its card, without a second window.",
         "Reputation and stewardship are told in plain words, and legends last longer in a full world."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b20593e3b55ef79c707cdfc876a2f124d08a4707",
-      "branch": "chore/trial-1435",
-      "version": "0.1.11.165",
-      "lifetimeBuild": 1435,
-      "id": "d92a38637b5b825f3fae",
-      "staged": "2026-12-30T05:30:02.132Z",
-      "downloads": [],
-      "whereToLook": "Check the cleaner plain-words player text across menus, open world spots beside your pack, and see promised routs hold on big hits.",
-      "whatsNew": [
-        "Removed leftover raw percentages and numeric thresholds from player-facing text for cleaner plain words.",
-        "Made the remaining odd menus work consistently like the rest, and opened remaining world objects cleanly beside the pack.",
-        "Promised combat routs now hold reliably even when a blow lands harder than previewed.",
-        "Counted caves, lost books, and legends separately in village state checks."
       ]
     },
     {
