@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "37342137679d5360ebae09aa23f0d6d0dc470a99",
-  "branch": "chore/trial-1449",
-  "version": "0.1.11.179",
-  "lifetimeBuild": 1449,
-  "id": "151b7cfdbf3cab769acf",
-  "staged": "2026-12-30T13:42:24.382Z",
+  "source": "76be165e84c6eedc5a39c9bc83c4d3051b3809dc",
+  "branch": "chore/trial-1450",
+  "version": "0.1.11.180",
+  "lifetimeBuild": 1450,
+  "id": "e762ef07f11a35e0c8cb",
+  "staged": "2026-12-30T14:25:16.378Z",
   "downloads": [],
-  "whereToLook": "Step out of the Brindle Hart onto West Gate Road. After the meeting with Rallis, open the finished entry for Mother Vesper.",
+  "whereToLook": "On a steep road, turn the camera uphill as your companions come over the rise.",
   "whatsNew": [
-    "Town walls follow the edge of the city again. The way past the inn and across the square is clear.",
-    "The journal remembers your guild appointment once. When the meeting ends, the entry records who you were to meet and when."
+    "As a hillside dips out of view, your companions’ boots and shadows follow the slope. Their weapons and packs move with them.",
+    "A companion directly between you and the hero steps out of view while the hillside is cut away."
   ]
 }

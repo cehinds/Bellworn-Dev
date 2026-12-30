@@ -1,0 +1,170 @@
+{
+  "loader": "tri1450.loader.js",
+  "framework": "tri1450.framework.js.unityweb",
+  "wasm": "tri1450.wasm.unityweb",
+  "version": "0.1.11.180",
+  "lifetimeBuild": 1450,
+  "data": "tri1450.data.unityweb",
+  "dataBytes": 403489922,
+  "parts": [
+    "tri1450.data.unityweb.000.bin",
+    "tri1450.data.unityweb.001.bin",
+    "tri1450.data.unityweb.002.bin",
+    "tri1450.data.unityweb.003.bin",
+    "tri1450.data.unityweb.004.bin",
+    "tri1450.data.unityweb.005.bin",
+    "tri1450.data.unityweb.006.bin",
+    "tri1450.data.unityweb.007.bin",
+    "tri1450.data.unityweb.008.bin",
+    "tri1450.data.unityweb.009.bin",
+    "tri1450.data.unityweb.010.bin",
+    "tri1450.data.unityweb.011.bin",
+    "tri1450.data.unityweb.012.bin",
+    "tri1450.data.unityweb.013.bin",
+    "tri1450.data.unityweb.014.bin",
+    "tri1450.data.unityweb.015.bin",
+    "tri1450.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    836738
+  ],
+  "partSha256": [
+    "387cf35b767de0778e6a00f5bfdd51ececbc3745bb9a3cad0a30893213989ea3",
+    "f3c3daf6690a2413e1f5002ded071f93bdff7258b0e935d97b5a42c7cc4820e6",
+    "65cced60c490304033368a313a2f5ad202712c0792a7480e2d0705a8c9e84dd4",
+    "3464eaef54a6a8ef683435b5110e53992a2bbfc7fc4d2ee1caa5e1ab89af4cc9",
+    "9e6719b58d4dd33d532c1a14ce943853897080a1b169636d1349965f0958f412",
+    "60dcbc07daaa238b9c8ea1c85783e8176966dad3629928ca24da61442cbcfdd0",
+    "443a79fc27e98c006adc2e7ec495a3cdc5d095fbbddd28b588c227b1b5445632",
+    "28842676d5a26053d7508622aa0964b358b8b0f4391bedb3e243dfc8a3d71cc7",
+    "2ef6663b139e58033c55485c8ecc0016847996bf9703d220435e83beca7175d1",
+    "88c707f6a1212b02c22faacd1066d45a6e9e4ff31c98e5c08ebe9370f38dee64",
+    "d687cc9cfb2a1c68f3a58d8fdadb29fe77177963223ef617c48082b2c360c7d5",
+    "4245cb58812ab5980d066e20128b0035c5fce40bc2a8db82b5faa9fefa7a30a4",
+    "2fa65a79ddb13cda17284e8b450c0f325b8fba8aeadae270bb4b6573067abf7e",
+    "bbf83c79a649db597a720fd04aad2fe3d11033b785b04d6820d2ac5520106f3f",
+    "b925e3e8a363e93e61fe3c4cde21e637a4a1c4f2219609208b1d749f1ab743a1",
+    "504898d79e708239dc75d6dcc08c9e17285289dee898a6b50e3b047215981fb4",
+    "e7a49c9f3e6a15d4e14aa122a022a38efc59fe4080ff4e2a5cb1afa35a6f735d"
+  ],
+  "id": "e762ef07f11a35e0c8cb",
+  "channel": "dev",
+  "source": "76be165e84c6eedc5a39c9bc83c4d3051b3809dc",
+  "branch": "chore/trial-1450",
+  "staged": "2026-12-30T14:25:16.378Z",
+  "downloads": [],
+  "whereToLook": "On a steep road, turn the camera uphill as your companions come over the rise.",
+  "whatsNew": [
+    "As a hillside dips out of view, your companions’ boots and shadows follow the slope. Their weapons and packs move with them.",
+    "A companion directly between you and the hero steps out of view while the hillside is cut away."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "e762ef07f11a35e0c8cb",
+    "rawSha256": "8b49993476293a983217564aace95dc37806589e82d4e24b6a9f50316adffdf5",
+    "dataBytes": 403489922,
+    "parts": [
+      {
+        "sha256": "387cf35b767de0778e6a00f5bfdd51ececbc3745bb9a3cad0a30893213989ea3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f3c3daf6690a2413e1f5002ded071f93bdff7258b0e935d97b5a42c7cc4820e6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "65cced60c490304033368a313a2f5ad202712c0792a7480e2d0705a8c9e84dd4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3464eaef54a6a8ef683435b5110e53992a2bbfc7fc4d2ee1caa5e1ab89af4cc9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9e6719b58d4dd33d532c1a14ce943853897080a1b169636d1349965f0958f412",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "60dcbc07daaa238b9c8ea1c85783e8176966dad3629928ca24da61442cbcfdd0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "443a79fc27e98c006adc2e7ec495a3cdc5d095fbbddd28b588c227b1b5445632",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "28842676d5a26053d7508622aa0964b358b8b0f4391bedb3e243dfc8a3d71cc7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2ef6663b139e58033c55485c8ecc0016847996bf9703d220435e83beca7175d1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "88c707f6a1212b02c22faacd1066d45a6e9e4ff31c98e5c08ebe9370f38dee64",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d687cc9cfb2a1c68f3a58d8fdadb29fe77177963223ef617c48082b2c360c7d5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4245cb58812ab5980d066e20128b0035c5fce40bc2a8db82b5faa9fefa7a30a4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2fa65a79ddb13cda17284e8b450c0f325b8fba8aeadae270bb4b6573067abf7e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bbf83c79a649db597a720fd04aad2fe3d11033b785b04d6820d2ac5520106f3f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b925e3e8a363e93e61fe3c4cde21e637a4a1c4f2219609208b1d749f1ab743a1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "504898d79e708239dc75d6dcc08c9e17285289dee898a6b50e3b047215981fb4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e7a49c9f3e6a15d4e14aa122a022a38efc59fe4080ff4e2a5cb1afa35a6f735d",
+        "bytes": 836738,
+        "shared": false
+      }
+    ]
+  }
+}

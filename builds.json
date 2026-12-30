@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "76be165e84c6eedc5a39c9bc83c4d3051b3809dc",
+      "branch": "chore/trial-1450",
+      "version": "0.1.11.180",
+      "lifetimeBuild": 1450,
+      "id": "e762ef07f11a35e0c8cb",
+      "staged": "2026-12-30T14:25:16.378Z",
+      "downloads": [],
+      "whereToLook": "On a steep road, turn the camera uphill as your companions come over the rise.",
+      "whatsNew": [
+        "As a hillside dips out of view, your companions’ boots and shadows follow the slope. Their weapons and packs move with them.",
+        "A companion directly between you and the hero steps out of view while the hillside is cut away."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "37342137679d5360ebae09aa23f0d6d0dc470a99",
       "branch": "chore/trial-1449",
       "version": "0.1.11.179",
@@ -121,25 +136,6 @@
         "The soft backdrop behind indoor rooms continues down past the cutaway walls.",
         "The High Bridge stairs now have stone walls that follow each step.",
         "Town signs and the calendar agree on weekdays. A loan never falls due while the bank is closed."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "99bf45b6c57ab0020b1fedb234f29d725433118a",
-      "branch": "chore/trial-1442",
-      "version": "0.1.11.172",
-      "lifetimeBuild": 1442,
-      "id": "c4dd4bf36bb5022fa529",
-      "staged": "2026-12-30T10:00:19.838Z",
-      "downloads": [],
-      "whereToLook": "Try slipping past the wolves at the bread cart, or return to the Blighted City and climb the high bridge.",
-      "whatsNew": [
-        "The Blighted City has its own ashen sky. The map opens again and the way to the flame is clear.",
-        "Your journal follows the choice to sneak away with the bread or fight the wolves.",
-        "Read the opening hours on public buildings. Choose how long to train and see which conversations take time.",
-        "Indoor cutaways have a softer backdrop in daylight and by the hearth on Medium and High.",
-        "Key and button icons appear in instructions. Character creation moves to Continue after a choice.",
-        "Heavy traps deal their full damage. Books stay on the same shelf after a fight."
       ]
     },
     {
