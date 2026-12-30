@@ -1,16 +1,19 @@
 {
   "channel": "dev",
-  "source": "60ce6c0fadda117bd1593fe562ac6e83cdd7f361",
-  "branch": "chore/trial-1440",
-  "version": "0.1.11.170",
-  "lifetimeBuild": 1440,
-  "id": "d93333cf4500fe2dfbc2",
-  "staged": "2026-12-30T09:11:00.925Z",
+  "source": "bbc6be9f8a2b67f63469896d8f458588cb4ecab9",
+  "branch": "chore/trial-1441",
+  "version": "0.1.11.171",
+  "lifetimeBuild": 1441,
+  "id": "01329ef7062c898ea01b",
+  "staged": "2026-12-30T09:32:51.950Z",
   "downloads": [],
-  "whereToLook": "Wake in the ward, find out who paid for your care and follow the directions to the Hall.",
+  "whereToLook": "Y acts on what is before you, the wolves stay at the cart, and the notice board, calendar and shelves are new.",
   "whatsNew": [
-    "The hero and close portraits keep their finer detail on crowded streets. Beds have shaped pillows and stitched covers.",
-    "Card upgrades explain what changes, including extra traps and longer banners and transformations.",
-    "Autosaves spread their work across frames to keep journeys moving."
+    "Y is the action button and gives the ambush signal; a ring on the ground shows from where. It never opens the map. LS only sprints.",
+    "Taking the food first no longer makes the wolves vanish, and the company sneaks along.",
+    "The notice board folds into quests, jobs, errands, rankings, exams and town news. The journal has a calendar.",
+    "Bookshelves: read, borrow, steal or leave a book. Key words in quest talk are blue.",
+    "Item messages stack above talks. Every finished goal shows the quest window. The quest mark is much smaller.",
+    "Floors upstairs stay whole. What you can't do is covered and says why. The closest thing in sight is offered first."
   ]
 }

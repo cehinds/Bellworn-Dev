@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "bbc6be9f8a2b67f63469896d8f458588cb4ecab9",
+      "branch": "chore/trial-1441",
+      "version": "0.1.11.171",
+      "lifetimeBuild": 1441,
+      "id": "01329ef7062c898ea01b",
+      "staged": "2026-12-30T09:32:51.950Z",
+      "downloads": [],
+      "whereToLook": "Y acts on what is before you, the wolves stay at the cart, and the notice board, calendar and shelves are new.",
+      "whatsNew": [
+        "Y is the action button and gives the ambush signal; a ring on the ground shows from where. It never opens the map. LS only sprints.",
+        "Taking the food first no longer makes the wolves vanish, and the company sneaks along.",
+        "The notice board folds into quests, jobs, errands, rankings, exams and town news. The journal has a calendar.",
+        "Bookshelves: read, borrow, steal or leave a book. Key words in quest talk are blue.",
+        "Item messages stack above talks. Every finished goal shows the quest window. The quest mark is much smaller.",
+        "Floors upstairs stay whole. What you can't do is covered and says why. The closest thing in sight is offered first."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "60ce6c0fadda117bd1593fe562ac6e83cdd7f361",
       "branch": "chore/trial-1440",
       "version": "0.1.11.170",
@@ -117,24 +136,6 @@
         "See warnings at rebuilt villages and return to check on a repaired wall.",
         "Follow missing star stones between towns and recover confiscated quest stones.",
         "Reaction cards distinguish damage to you from damage spared to allies. Older patrol saves keep their next Strike."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "915e7230d57ca89031fd725fb0c1295411b84137",
-      "branch": "chore/trial-1433",
-      "version": "0.1.11.163",
-      "lifetimeBuild": 1433,
-      "id": "1e6ea72cc3f836c2983f",
-      "staged": "2026-12-30T04:24:05.659Z",
-      "downloads": [],
-      "whereToLook": "Check plain-words cover and formation tooltips in combat, guard your old books, and watch how nations pace their wars.",
-      "whatsNew": [
-        "Cover and formation bonuses now read in plain words without raw percentages, and interrupted leader gifts do not fire.",
-        "Old books can now wear out, burn, or be stolen on the road.",
-        "Tied the three weaknesses to three leaders, and a star piece can now pay for an army.",
-        "Wars between nations now wait for room among major world events.",
-        "Fixed hero lifespan staying steady after fights."
       ]
     },
     {
