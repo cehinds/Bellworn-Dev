@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "5cc8efdb640a4ef725769ada142f91145a8fae1d",
-  "branch": "chore/trial-1443",
-  "version": "0.1.11.173",
-  "lifetimeBuild": 1443,
-  "id": "4336234d1fc590f80a79",
-  "staged": "2026-12-30T10:34:40.438Z",
+  "source": "e342f2632e4d354bf800cbb62c3cf18e7264e3fa",
+  "branch": "chore/trial-1444",
+  "version": "0.1.11.174",
+  "lifetimeBuild": 1444,
+  "id": "378673ed7c2550240cb2",
+  "staged": "2026-12-30T10:59:07.376Z",
   "downloads": [],
-  "whereToLook": "Cross the Blighted City bridge and look for the ruined watchtower between the two lamps.",
+  "whereToLook": "Take the bread past the wolves, save while sneaking, and return to the road with Continue.",
   "whatsNew": [
-    "The bridge now leads to a stone archway under a broken tower crown.",
-    "If you resume after taking the bread quietly, Dain remembers that you have already passed the wolves.",
-    "Select a class with the keyboard or controller to see its ability card without hiding the selected name.",
-    "The soft backdrop behind indoor rooms continues down past the cutaway walls.",
-    "The High Bridge stairs now have stone walls that follow each step.",
-    "Town signs and the calendar agree on weekdays. A loan never falls due while the bank is closed."
+    "Portraits keep finer hair and beard detail as a speaker turns.",
+    "Dain and the other leaders each have their own warning at the cart. Pick a way in and see the risks before you commit.",
+    "Your party stays low after Continue if you saved while slipping away with the bread. Wolves can still catch you.",
+    "Open Character with I, then the Class Tree with C. Use Tab or the controller bumpers to see each ability card.",
+    "Move aside warns that more blows can land. The bread cart discovery now fits in its panel.",
+    "Guild job notices keep their details when you switch between the folded list and its offers."
   ]
 }
