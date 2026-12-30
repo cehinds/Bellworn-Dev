@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b20593e3b55ef79c707cdfc876a2f124d08a4707",
+      "branch": "chore/trial-1435",
+      "version": "0.1.11.165",
+      "lifetimeBuild": 1435,
+      "id": "d92a38637b5b825f3fae",
+      "staged": "2026-12-30T05:30:02.132Z",
+      "downloads": [],
+      "whereToLook": "Check the cleaner plain-words player text across menus, open world spots beside your pack, and see promised routs hold on big hits.",
+      "whatsNew": [
+        "Removed leftover raw percentages and numeric thresholds from player-facing text for cleaner plain words.",
+        "Made the remaining odd menus work consistently like the rest, and opened remaining world objects cleanly beside the pack.",
+        "Promised combat routs now hold reliably even when a blow lands harder than previewed.",
+        "Counted caves, lost books, and legends separately in village state checks."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "bdcea096978209b945241b7645166ea92f0d204e",
       "branch": "chore/trial-1434",
       "version": "0.1.11.164",
@@ -120,24 +137,6 @@
         "Redesigned YOUR DECK with 5 tabs, side-by-side In Deck and In Reserve columns, Search and Filter pills, and a slide-out Details drawer.",
         "Added Partial and Full Cover shield badges on combat bars and formation previews, with Full-Cover non-Reach melee disadvantage.",
         "Every unobstructed stool, chair, and bench (including Inn Party Rooms) now offers Sit with Rest, Mental Training, Repair, and Deck."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "07287f6f03d9308805509de781ad7b845d41069e",
-      "branch": "chore/trial-1427",
-      "version": "0.1.11.157",
-      "lifetimeBuild": 1427,
-      "id": "8166464ea1d6707f6fdb",
-      "staged": "2026-12-30T01:08:05.972Z",
-      "downloads": [],
-      "whereToLook": "Hold (A) or press (Y) to inspect any card, watch your new Concentration Bar in combat, and check the cleaner right-side AUTO toggle.",
-      "whatsNew": [
-        "Added a Concentration Bar scaled by Mind, hidden Intellect/Wisdom, and passive Concentration, with stacking drain, refill, and rare tags.",
-        "Hold (A) or press (Y)/[V] to inspect cards anywhere, with dedicated Concentration, Burn, and Chill icons across cards and combat.",
-        "Moved AUTO battle under the combat log above RT actions, moved Sound into the menu, and made Skip contextual next to the diamond.",
-        "Added Remove mark to the MY MARK map popup and (X)/[Del] quick-remove, clearing active waypoints cleanly.",
-        "Campfires now show the fire and visitor beside the camp menu, foes press advantages, and nations change with blight and endings."
       ]
     },
     {

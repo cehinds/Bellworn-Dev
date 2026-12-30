@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "bdcea096978209b945241b7645166ea92f0d204e",
-  "branch": "chore/trial-1434",
-  "version": "0.1.11.164",
-  "lifetimeBuild": 1434,
-  "id": "ec137d80b355cfc528dd",
-  "staged": "2026-12-30T04:47:41.282Z",
+  "source": "b20593e3b55ef79c707cdfc876a2f124d08a4707",
+  "branch": "chore/trial-1435",
+  "version": "0.1.11.165",
+  "lifetimeBuild": 1435,
+  "id": "d92a38637b5b825f3fae",
+  "staged": "2026-12-30T05:30:02.132Z",
   "downloads": [],
-  "whereToLook": "Follow the Abbey search with your guide, then report back. Check reaction cards to see who takes the hit.",
+  "whereToLook": "Check the cleaner plain-words player text across menus, open world spots beside your pack, and see promised routs hold on big hits.",
   "whatsNew": [
-    "Find your current story from the Journal and open Town Hall services before small talk.",
-    "Explore a large dungeon and watch for collapsing caves.",
-    "See warnings at rebuilt villages and return to check on a repaired wall.",
-    "Follow missing star stones between towns and recover confiscated quest stones.",
-    "Reaction cards distinguish damage to you from damage spared to allies. Older patrol saves keep their next Strike."
+    "Removed leftover raw percentages and numeric thresholds from player-facing text for cleaner plain words.",
+    "Made the remaining odd menus work consistently like the rest, and opened remaining world objects cleanly beside the pack.",
+    "Promised combat routs now hold reliably even when a blow lands harder than previewed.",
+    "Counted caves, lost books, and legends separately in village state checks."
   ]
 }
